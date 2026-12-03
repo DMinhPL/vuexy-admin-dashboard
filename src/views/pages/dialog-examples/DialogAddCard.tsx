@@ -111,9 +111,10 @@ const DialogAddCard = () => {
         maxWidth='sm'
         scroll='body'
         onClose={handleClose}
-        onBackdropClick={handleClose}
-        TransitionComponent={Transition}
         sx={{ '& .MuiDialog-paper': { overflow: 'visible' } }}
+        slots={{
+          transition: Transition
+        }}
       >
         <DialogContent
           sx={{
@@ -132,14 +133,14 @@ const DialogAddCard = () => {
             <Typography sx={{ color: 'text.secondary' }}>Add card for future billing</Typography>
           </Box>
           <Grid container spacing={6}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CardWrapper sx={{ '& .rccs': { m: '0 auto', display: { xs: 'none', sm: 'block' } } }}>
                 <Cards cvc={cvc} focused={focus} expiry={expiry} name={name} number={cardNumber} />
               </CardWrapper>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Grid container spacing={6}>
-                <Grid item xs={12}>
+                <Grid size={12}>
                   <CustomTextField
                     fullWidth
                     name='number'
@@ -152,7 +153,12 @@ const DialogAddCard = () => {
                     onFocus={e => setFocus(e.target.name as Focused)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     name='name'
@@ -165,7 +171,12 @@ const DialogAddCard = () => {
                     onFocus={e => setFocus(e.target.name as Focused)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={3}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 3
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     name='expiry'
@@ -178,7 +189,12 @@ const DialogAddCard = () => {
                     onFocus={e => setFocus(e.target.name as Focused)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={3}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 3
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     name='cvc'
@@ -191,7 +207,7 @@ const DialogAddCard = () => {
                     placeholder={Payment.fns.cardType(cardNumber) === 'amex' ? '1234' : '123'}
                   />
                 </Grid>
-                <Grid item xs={12}>
+                <Grid size={12}>
                   <FormControlLabel
                     control={<Switch defaultChecked />}
                     label='Save Card for future billing?'

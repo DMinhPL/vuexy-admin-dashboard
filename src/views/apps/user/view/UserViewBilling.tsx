@@ -173,12 +173,17 @@ const UserViewBilling = () => {
 
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader title='Current plan' />
           <CardContent>
             <Grid container spacing={4}>
-              <Grid item xs={12} md={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 6
+                }}
+              >
                 <Box sx={{ mb: 3 }}>
                   <Typography sx={{ fontWeight: 500 }}>Your Current Plan is Basic</Typography>
                   <Typography variant='body2'>A simple start for everyone</Typography>
@@ -196,7 +201,13 @@ const UserViewBilling = () => {
                 </div>
               </Grid>
 
-              <Grid item xs={12} md={6} sx={{ mt: [4, 4, 0] }}>
+              <Grid
+                sx={{ mt: [4, 4, 0] }}
+                size={{
+                  xs: 12,
+                  md: 6
+                }}
+              >
                 <Alert icon={false} severity='warning' sx={{ mb: 4 }}>
                   <AlertTitle
                     sx={{ fontWeight: 500, fontSize: '1.125rem', mb: theme => `${theme.spacing(2.5)} !important` }}
@@ -213,7 +224,7 @@ const UserViewBilling = () => {
                 <Typography sx={{ color: 'text.secondary' }}>6 days remaining</Typography>
               </Grid>
 
-              <Grid item xs={12} sx={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-start' }}>
+              <Grid sx={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-start' }} size={12}>
                 <Button variant='contained' onClick={handleUpgradePlansClickOpen} sx={{ mr: 4, mb: [2, 0] }}>
                   Upgrade Plan
                 </Button>
@@ -322,7 +333,7 @@ const UserViewBilling = () => {
         </Card>
       </Grid>
 
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader
             title='Payment Methods'
@@ -405,14 +416,14 @@ const UserViewBilling = () => {
               </DialogContentText>
               <form>
                 <Grid container spacing={6}>
-                  <Grid item xs={12}>
+                  <Grid size={12}>
                     <CardWrapper sx={{ '& .rccs': { m: '0 auto' } }}>
                       <Cards cvc={cvc} focused={focus} expiry={expiry} name={name} number={cardNumber} />
                     </CardWrapper>
                   </Grid>
-                  <Grid item xs={12}>
+                  <Grid size={12}>
                     <Grid container spacing={6}>
-                      <Grid item xs={12}>
+                      <Grid size={12}>
                         <CustomTextField
                           fullWidth
                           name='number'
@@ -425,7 +436,12 @@ const UserViewBilling = () => {
                           onFocus={e => setFocus(e.target.name as Focused)}
                         />
                       </Grid>
-                      <Grid item xs={12} sm={8}>
+                      <Grid
+                        size={{
+                          xs: 12,
+                          sm: 8
+                        }}
+                      >
                         <CustomTextField
                           fullWidth
                           name='name'
@@ -438,7 +454,12 @@ const UserViewBilling = () => {
                           onFocus={e => setFocus(e.target.name as Focused)}
                         />
                       </Grid>
-                      <Grid item xs={12} sm={4}>
+                      <Grid
+                        size={{
+                          xs: 12,
+                          sm: 4
+                        }}
+                      >
                         <CustomTextField
                           fullWidth
                           name='expiry'
@@ -451,7 +472,12 @@ const UserViewBilling = () => {
                           onFocus={e => setFocus(e.target.name as Focused)}
                         />
                       </Grid>
-                      <Grid item xs={12} sm={8}>
+                      <Grid
+                        size={{
+                          xs: 12,
+                          sm: 8
+                        }}
+                      >
                         <CustomTextField
                           select
                           fullWidth
@@ -464,7 +490,12 @@ const UserViewBilling = () => {
                           <MenuItem value='Active'>Active</MenuItem>
                         </CustomTextField>
                       </Grid>
-                      <Grid item xs={12} sm={4}>
+                      <Grid
+                        size={{
+                          xs: 12,
+                          sm: 4
+                        }}
+                      >
                         <CustomTextField
                           fullWidth
                           name='cvc'
@@ -477,7 +508,7 @@ const UserViewBilling = () => {
                           placeholder={Payment.fns.cardType(cardNumber) === 'amex' ? '1234' : '123'}
                         />
                       </Grid>
-                      <Grid item xs={12}>
+                      <Grid size={12}>
                         <FormControlLabel
                           control={<Switch defaultChecked />}
                           label='Save Card for future billing?'
@@ -507,7 +538,7 @@ const UserViewBilling = () => {
         </Card>
       </Grid>
 
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader
             title='Billing Address'
@@ -519,7 +550,12 @@ const UserViewBilling = () => {
           />
           <CardContent>
             <Grid container spacing={6}>
-              <Grid item xs={12} lg={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  lg: 6
+                }}
+              >
                 <TableContainer>
                   <Table size='small' sx={{ width: '95%' }}>
                     <TableBody
@@ -584,7 +620,12 @@ const UserViewBilling = () => {
                 </TableContainer>
               </Grid>
 
-              <Grid item xs={12} lg={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  lg: 6
+                }}
+              >
                 <TableContainer>
                   <Table size='small'>
                     <TableBody
@@ -670,10 +711,20 @@ const UserViewBilling = () => {
               </DialogContentText>
               <form>
                 <Grid container spacing={6}>
-                  <Grid item xs={12} sm={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 6
+                    }}
+                  >
                     <CustomTextField fullWidth defaultValue='Pixinvent' label='Company Name' placeholder='pixinvent' />
                   </Grid>
-                  <Grid item xs={12} sm={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 6
+                    }}
+                  >
                     <CustomTextField
                       fullWidth
                       type='email'
@@ -682,13 +733,23 @@ const UserViewBilling = () => {
                       defaultValue='gertrude@gmail.com'
                     />
                   </Grid>
-                  <Grid item xs={12} sm={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 6
+                    }}
+                  >
                     <CustomTextField fullWidth defaultValue='TAX-875623' label='Tax ID' placeholder='TAX-875623' />
                   </Grid>
-                  <Grid item xs={12} sm={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 6
+                    }}
+                  >
                     <CustomTextField fullWidth defaultValue='SDF754K77' label='VAT Number' placeholder='SDF754K77' />
                   </Grid>
-                  <Grid item xs={12}>
+                  <Grid size={12}>
                     <CustomTextField
                       fullWidth
                       multiline
@@ -698,7 +759,12 @@ const UserViewBilling = () => {
                       defaultValue='100 Water Plant Avenue, Building 1303 Wake Island'
                     />
                   </Grid>
-                  <Grid item xs={12} sm={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 6
+                    }}
+                  >
                     <CustomTextField
                       fullWidth
                       label='Contact'
@@ -706,7 +772,12 @@ const UserViewBilling = () => {
                       defaultValue='+1(609) 933-44-22'
                     />
                   </Grid>
-                  <Grid item xs={12} sm={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 6
+                    }}
+                  >
                     <CustomTextField select fullWidth id='country-select' defaultValue='usa' label='Country'>
                       <MenuItem value='usa'>USA</MenuItem>
                       <MenuItem value='uk'>UK</MenuItem>
@@ -715,10 +786,20 @@ const UserViewBilling = () => {
                       <MenuItem value='japan'>Japan</MenuItem>
                     </CustomTextField>
                   </Grid>
-                  <Grid item xs={12} sm={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 6
+                    }}
+                  >
                     <CustomTextField fullWidth defaultValue='Capholim' label='State' placeholder='California' />
                   </Grid>
-                  <Grid item xs={12} sm={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 6
+                    }}
+                  >
                     <CustomTextField
                       fullWidth
                       type='number'

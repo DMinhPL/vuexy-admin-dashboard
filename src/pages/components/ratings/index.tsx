@@ -18,7 +18,12 @@ import * as source from 'src/views/components/ratings/RatingsSourceCode'
 const Ratings = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Basic Ratings'
           code={{
@@ -33,7 +38,12 @@ const Ratings = () => {
           <RatingsBasic />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Customized Ratings'
           code={{
@@ -49,7 +59,12 @@ const Ratings = () => {
           <RatingsCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Half Ratings'
           code={{
@@ -63,7 +78,12 @@ const Ratings = () => {
           <RatingsHalf />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Sizes'
           code={{
@@ -77,7 +97,7 @@ const Ratings = () => {
           <RatingsSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Hover Feedback'
           code={{

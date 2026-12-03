@@ -56,9 +56,11 @@ const SnackbarConsecutive = () => {
         open={open}
         onClose={handleClose}
         autoHideDuration={3000}
-        TransitionProps={{ onExited: handleExited }}
         key={messageInfo ? messageInfo.key : undefined}
         message={messageInfo ? messageInfo.message : undefined}
+        slotProps={{
+          transition: { onExited: handleExited }
+        }}
       >
         <Alert
           elevation={3}

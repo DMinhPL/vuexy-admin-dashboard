@@ -22,8 +22,8 @@ const AutocompleteCountry = () => {
       id='autocomplete-country-select'
       options={countries as CountryType[]}
       getOptionLabel={option => option.label || ''}
-      renderOption={(props, option) => (
-        <Box component='li' sx={{ '& > img': { mr: 4, flexShrink: 0 } }} {...props}>
+      renderOption={({ key, ...props }, option) => (
+        <Box key={key} component='li' sx={{ '& > img': { mr: 4, flexShrink: 0 } }} {...props}>
           <img
             alt=''
             width='20'
@@ -38,9 +38,12 @@ const AutocompleteCountry = () => {
         <CustomTextField
           {...params}
           label='Choose a country'
-          inputProps={{
-            ...params.inputProps,
-            autoComplete: 'new-password'
+          slotProps={{
+            ...params.slotProps,
+            htmlInput: {
+              ...params.slotProps.htmlInput,
+              autoComplete: 'new-password'
+            }
           }}
         />
       )}

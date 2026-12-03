@@ -35,7 +35,7 @@ const columns: GridColDef[] = [
     editable: true,
     headerName: 'Date',
     field: 'start_date',
-    valueGetter: params => new Date(params.value)
+    valueGetter: value => new Date(value)
   },
   {
     flex: 0.15,

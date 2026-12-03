@@ -6,7 +6,7 @@ import Box from '@mui/material/Box'
 
 // ** Third Party Imports
 import toast from 'react-hot-toast'
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -14,7 +14,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersCallbacks = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersCallbacks = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [date, setDate] = useState<DateType>(new Date())
 
@@ -30,7 +30,7 @@ const PickersCallbacks = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           id='callback-open'
           dateFormat='MM/dd/yyyy'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           customInput={<CustomInput label='Open & Closed' />}
           onCalendarOpen={() => handlePickerCallback(`Selected Date: ${new Date(date || '').toLocaleDateString()}`)}
           onCalendarClose={() => handlePickerCallback(`Selected Date: ${new Date(date || '').toLocaleDateString()}`)}
@@ -41,7 +41,7 @@ const PickersCallbacks = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           selected={date}
           id='callback-blur'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           customInput={<CustomInput label='Blur' />}
           onBlur={() => handlePickerCallback('Picker Closed')}
         />
@@ -52,7 +52,7 @@ const PickersCallbacks = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           id='callback-change'
           popperPlacement={popperPlacement}
           customInput={<CustomInput label='onChange' />}
-          onChange={(date: Date) => {
+          onChange={(date: Date | null) => {
             setDate(date)
             handlePickerCallback(`Selected Date: ${new Date(date || '').toLocaleDateString()}`)
           }}

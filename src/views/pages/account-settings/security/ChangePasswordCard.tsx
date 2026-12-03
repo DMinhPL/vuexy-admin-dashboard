@@ -91,7 +91,12 @@ const ChangePasswordCard = () => {
       <CardContent>
         <form onSubmit={handleSubmit(onPasswordFormSubmit)}>
           <Grid container spacing={5}>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Controller
                 name='currentPassword'
                 control={control}
@@ -129,7 +134,12 @@ const ChangePasswordCard = () => {
             </Grid>
           </Grid>
           <Grid container spacing={5} sx={{ mt: 0 }}>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Controller
                 name='newPassword'
                 control={control}
@@ -162,7 +172,12 @@ const ChangePasswordCard = () => {
                 )}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Controller
                 name='confirmNewPassword'
                 control={control}
@@ -198,7 +213,7 @@ const ChangePasswordCard = () => {
                 )}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Typography variant='h6'>Password Requirements:</Typography>
               <Box component='ul' sx={{ pl: 6, mb: 0, '& li': { mb: 1.5, color: 'text.secondary' } }}>
                 <li>Minimum 8 characters long - the more, the better</li>
@@ -206,7 +221,7 @@ const ChangePasswordCard = () => {
                 <li>At least one number, symbol, or whitespace character</li>
               </Box>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Button variant='contained' type='submit' sx={{ mr: 4 }}>
                 Save Changes
               </Button>

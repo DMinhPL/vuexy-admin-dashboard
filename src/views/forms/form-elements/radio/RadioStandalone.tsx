@@ -19,14 +19,18 @@ const RadioStandalone = () => {
         onChange={handleChange}
         name='radio-button-demo'
         checked={selectedValue === 'a'}
-        inputProps={{ 'aria-label': 'A' }}
+        slotProps={{
+          input: { 'aria-label': 'A' }
+        }}
       />
       <Radio
         value='b'
         onChange={handleChange}
         name='radio-button-demo'
         checked={selectedValue === 'b'}
-        inputProps={{ 'aria-label': 'B' }}
+        slotProps={{
+          input: { 'aria-label': 'B' }
+        }}
       />
     </div>
   )

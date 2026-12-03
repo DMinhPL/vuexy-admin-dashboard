@@ -20,7 +20,12 @@ import * as source from 'src/views/components/badges/BadgesSourceCode'
 const Pagination = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Simple Badges'
           code={{
@@ -35,7 +40,12 @@ const Pagination = () => {
           <BadgesBasic />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Dot Badges'
           code={{
@@ -49,7 +59,12 @@ const Pagination = () => {
           <BadgesDot />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Badge Alignment'
           code={{
@@ -63,7 +78,12 @@ const Pagination = () => {
           <BadgesAlignment />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Maximum Value'
           code={{
@@ -77,7 +97,12 @@ const Pagination = () => {
           <BadgesMaxValue />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Badge Overlap'
           code={{
@@ -91,7 +116,12 @@ const Pagination = () => {
           <BadgesOverlap />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Badge visibility'
           code={{
@@ -105,7 +135,7 @@ const Pagination = () => {
           <BadgesVisibility />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Custom Light Badges'
           code={{

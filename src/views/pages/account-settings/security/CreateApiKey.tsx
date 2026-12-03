@@ -39,7 +39,12 @@ const CreateApiKeyCard = () => {
       <CardHeader title='Create an API key' />
       <CardContent>
         <Grid container spacing={6}>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <form onSubmit={handleSubmit(onSubmit)}>
               <CustomTextField
                 select
@@ -78,7 +83,13 @@ const CreateApiKeyCard = () => {
             </form>
           </Grid>
 
-          <Grid item md={6} xs={12} sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}
+            size={{
+              md: 6,
+              xs: 12
+            }}
+          >
             <Img alt='avatar' height={250} src='/images/pages/girl-with-laptop.png' />
           </Grid>
         </Grid>

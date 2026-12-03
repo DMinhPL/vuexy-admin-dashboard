@@ -125,7 +125,7 @@ const HelpCenterLandingHeader = ({ data, allArticles }: Props) => {
         }
         onInputChange={(event, value: string) => {
           setValue(value)
-          setOpen(!!(event.target as HTMLInputElement).value)
+          setOpen(!!(event?.target as HTMLInputElement | undefined)?.value)
         }}
         renderInput={(params: AutocompleteRenderInputParams) => (
           <CustomTextField
@@ -134,17 +134,20 @@ const HelpCenterLandingHeader = ({ data, allArticles }: Props) => {
             value={value}
             placeholder='Search a question...'
             onChange={(event: ChangeEvent<HTMLInputElement>) => setValue(event.target.value)}
-            InputProps={{
-              ...params.InputProps,
-              startAdornment: (
-                <InputAdornment position='start' sx={{ color: 'text.secondary' }}>
-                  <Icon fontSize='1.25rem' icon='tabler:search' />
-                </InputAdornment>
-              )
+            slotProps={{
+              ...params.slotProps,
+              input: {
+                ...params.slotProps.input,
+                startAdornment: (
+                  <InputAdornment position='start' sx={{ color: 'text.secondary' }}>
+                    <Icon fontSize='1.25rem' icon='tabler:search' />
+                  </InputAdornment>
+                )
+              }
             }}
           />
         )}
-        renderOption={(props, option: HelpCenterSubcategoryArticlesType | unknown) => {
+        renderOption={({ key, ...props }, option: HelpCenterSubcategoryArticlesType | unknown) => {
           return value.length ? (
             <ListItem
               {...props}

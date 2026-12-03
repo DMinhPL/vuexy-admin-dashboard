@@ -1,7 +1,18 @@
-import { createContext } from 'react'
+import { createContext, ReactNode } from 'react'
 import { AnyAbility } from '@casl/ability'
-import { createContextualCan } from '@casl/react'
+import { AbilityProvider as CaslAbilityProvider, Can } from '@casl/react'
 
 export const AbilityContext = createContext<AnyAbility>(undefined!)
 
-export default createContextualCan(AbilityContext.Consumer)
+interface AbilityProviderProps {
+  ability: AnyAbility
+  children: ReactNode
+}
+
+export const AbilityProvider = ({ ability, children }: AbilityProviderProps) => (
+  <CaslAbilityProvider value={ability}>
+    <AbilityContext.Provider value={ability}>{children}</AbilityContext.Provider>
+  </CaslAbilityProvider>
+)
+
+export default Can

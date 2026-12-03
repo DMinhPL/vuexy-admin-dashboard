@@ -12,7 +12,7 @@ import InputAdornment from '@mui/material/InputAdornment'
 import CustomTextField from 'src/@core/components/mui/text-field'
 
 // ** Third Party Imports
-import format from 'date-fns/format'
+import { format } from 'date-fns'
 import { ApexOptions } from 'apexcharts'
 import DatePicker from 'react-datepicker'
 
@@ -166,7 +166,6 @@ const ApexAreaChart = () => {
       <CardHeader
         title='Line Chart'
         subheader='Commercial networks'
-        subheaderTypographyProps={{ sx: { color: theme => `${theme.palette.text.disabled} !important` } }}
         sx={{
           flexDirection: ['column', 'row'],
           alignItems: ['flex-start', 'center'],
@@ -185,6 +184,9 @@ const ApexAreaChart = () => {
             customInput={<CustomInput start={startDate as Date | number} end={endDate as Date | number} />}
           />
         }
+        slotProps={{
+          subheader: { sx: { color: theme => `${theme.palette.text.disabled} !important` } }
+        }}
       />
       <CardContent>
         <ReactApexcharts type='area' height={400} options={options} series={series} />

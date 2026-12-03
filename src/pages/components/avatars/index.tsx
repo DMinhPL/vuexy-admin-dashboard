@@ -22,7 +22,12 @@ import * as source from 'src/views/components/avatars/AvatarsSourceCode'
 const Avatars = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CardSnippet
           title='Image Avatars'
           code={{
@@ -36,7 +41,12 @@ const Avatars = () => {
           <AvatarsImage />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CardSnippet
           title='Letter Avatars'
           code={{
@@ -52,7 +62,12 @@ const Avatars = () => {
           <AvatarsLetter />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CardSnippet
           title='Sizes'
           code={{
@@ -66,7 +81,12 @@ const Avatars = () => {
           <AvatarsSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CardSnippet
           title='Icon Avatars'
           code={{
@@ -80,7 +100,12 @@ const Avatars = () => {
           <AvatarsIcon />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CardSnippet
           title='Variants'
           code={{
@@ -95,7 +120,12 @@ const Avatars = () => {
           <AvatarsVariants />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CardSnippet
           title='Avatars With Badge'
           code={{
@@ -109,7 +139,12 @@ const Avatars = () => {
           <AvatarsWithBadge />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CardSnippet
           title='Grouped Avatars With PullUp'
           code={{
@@ -124,7 +159,12 @@ const Avatars = () => {
           <AvatarsGroupedPullUp />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CardSnippet
           title='Grouped Avatars With PullUp & Tooltip'
           code={{
@@ -139,7 +179,7 @@ const Avatars = () => {
           <AvatarsGroupedPullUpWithTooltip />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Grouped Avatars Alignment'
           code={{

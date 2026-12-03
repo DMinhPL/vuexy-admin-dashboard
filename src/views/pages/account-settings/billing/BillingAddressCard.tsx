@@ -39,7 +39,12 @@ const BillingAddressCard = () => {
       <CardContent>
         <form onSubmit={handleSubmit(onSubmit)}>
           <Grid container spacing={5}>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Controller
                 name='companyName'
                 control={control}
@@ -57,7 +62,12 @@ const BillingAddressCard = () => {
                 )}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Controller
                 control={control}
                 name='billingEmail'
@@ -76,13 +86,28 @@ const BillingAddressCard = () => {
                 )}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth label='TAX ID' placeholder='Enter TAX ID' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth label='VAT Number' placeholder='Enter VAT Number' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 type='number'
@@ -91,7 +116,12 @@ const BillingAddressCard = () => {
                 InputProps={{ startAdornment: <InputAdornment position='start'>US (+1)</InputAdornment> }}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField select fullWidth label='Country' defaultValue='australia'>
                 <MenuItem value='australia'>Australia</MenuItem>
                 <MenuItem value='canada'>Canada</MenuItem>
@@ -100,16 +130,26 @@ const BillingAddressCard = () => {
                 <MenuItem value='united-states'>United States</MenuItem>
               </CustomTextField>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField fullWidth label='Billing Address' placeholder='Billing Address' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth label='State' placeholder='California' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth type='number' label='Zip Code' placeholder='231465' />
             </Grid>
-            <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(6)} !important` }}>
+            <Grid sx={{ pt: theme => `${theme.spacing(6)} !important` }} size={12}>
               <Button type='submit' variant='contained' sx={{ mr: 4 }}>
                 Save Changes
               </Button>

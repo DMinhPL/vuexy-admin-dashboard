@@ -7,7 +7,7 @@ import MuiTreeView, { TreeViewProps } from '@mui/lab/TreeView'
 import Icon from 'src/@core/components/icon'
 
 // Styled TreeView component
-const TreeView = styled(MuiTreeView)<TreeViewProps>(({ theme }) => ({
+const TreeView = styled(MuiTreeView)<TreeViewProps<boolean | undefined>>(({ theme }) => ({
   minHeight: 264,
   '& .MuiTreeItem-iconContainer .close': {
     opacity: 0.3

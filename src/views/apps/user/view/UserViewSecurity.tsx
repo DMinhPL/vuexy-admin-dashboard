@@ -144,7 +144,7 @@ const UserViewSecurity = () => {
 
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader title='Change Password' />
           <CardContent>
@@ -159,7 +159,12 @@ const UserViewSecurity = () => {
 
             <form onSubmit={e => e.preventDefault()}>
               <Grid container spacing={4}>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     label='New Password'
@@ -185,7 +190,12 @@ const UserViewSecurity = () => {
                   />
                 </Grid>
 
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     placeholder='············'
@@ -214,7 +224,7 @@ const UserViewSecurity = () => {
                   />
                 </Grid>
 
-                <Grid item xs={12}>
+                <Grid size={12}>
                   <Button type='submit' variant='contained'>
                     Change Password
                   </Button>
@@ -225,11 +235,10 @@ const UserViewSecurity = () => {
         </Card>
       </Grid>
 
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader
             title='Two-step verification'
-            titleTypographyProps={{ sx: { mb: 2 } }}
             subheader='Keep your account secure with authentication step.'
             sx={{
               pb: 4,
@@ -239,6 +248,9 @@ const UserViewSecurity = () => {
                 color: 'text.secondary',
                 fontSize: theme => theme.typography.body1.fontSize
               }
+            }}
+            slotProps={{
+              title: { sx: { mb: 2 } }
             }}
           />
           <CardContent>
@@ -326,7 +338,7 @@ const UserViewSecurity = () => {
         </Card>
       </Grid>
 
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader title='Recent devices' />
 

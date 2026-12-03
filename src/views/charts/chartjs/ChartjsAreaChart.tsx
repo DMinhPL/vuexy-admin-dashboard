@@ -11,7 +11,7 @@ import InputAdornment from '@mui/material/InputAdornment'
 import CustomTextField from 'src/@core/components/mui/text-field'
 
 // ** Third Party Imports
-import format from 'date-fns/format'
+import { format } from 'date-fns'
 import { Line } from 'react-chartjs-2'
 import DatePicker from 'react-datepicker'
 import { ChartData, ChartOptions } from 'chart.js'

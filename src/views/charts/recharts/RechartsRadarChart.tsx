@@ -12,7 +12,7 @@ import {
   Tooltip,
   PolarGrid,
   RadarChart,
-  TooltipProps,
+  TooltipContentProps,
   PolarAngleAxis,
   PolarRadiusAxis,
   ResponsiveContainer
@@ -64,7 +64,7 @@ const data = [
   }
 ]
 
-const CustomTooltip = (data: TooltipProps<any, any>) => {
+const CustomTooltip = (data: TooltipContentProps<any, any>) => {
   const { active, payload } = data
 
   if (active && payload) {

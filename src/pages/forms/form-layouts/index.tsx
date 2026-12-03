@@ -17,28 +17,38 @@ const FormLayouts = () => {
   return (
     <DatePickerWrapper>
       <Grid container spacing={6}>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <FormLayoutsBasic />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <FormLayoutsIcons />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <FormLayoutsSeparator />
         </Grid>
-        <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(8)} !important` }}>
+        <Grid sx={{ pt: theme => `${theme.spacing(8)} !important` }} size={12}>
           <Typography variant='h5'>Form with Tabs</Typography>
         </Grid>
-        <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(4)} !important` }}>
+        <Grid sx={{ pt: theme => `${theme.spacing(4)} !important` }} size={12}>
           <FormLayoutsTabs />
         </Grid>
-        <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(8)} !important` }}>
+        <Grid sx={{ pt: theme => `${theme.spacing(8)} !important` }} size={12}>
           <Typography variant='h5'>Collapsible Sections</Typography>
         </Grid>
-        <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(4)} !important` }}>
+        <Grid sx={{ pt: theme => `${theme.spacing(4)} !important` }} size={12}>
           <FormLayoutsCollapsible />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <FormLayoutsAlignment />
         </Grid>
       </Grid>

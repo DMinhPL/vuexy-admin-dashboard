@@ -73,14 +73,20 @@ const Slides = ({ theme }: { theme: Theme }) => {
               Total 28.5% Conversion Rate
             </Typography>
             <Grid container>
-              <Grid item xs={12} sm={8} sx={{ order: [2, 1] }}>
+              <Grid
+                sx={{ order: [2, 1] }}
+                size={{
+                  xs: 12,
+                  sm: 8
+                }}
+              >
                 <Typography variant='h6' sx={{ mb: 4.5 }}>
                   {slide.title}
                 </Typography>
                 <Grid container spacing={4}>
                   {Object.keys(slide.details).map((key: string, index: number) => {
                     return (
-                      <Grid item key={index} xs={6}>
+                      <Grid key={index} size={6}>
                         <Box sx={{ display: 'flex', alignItems: 'center' }}>
                           <CustomAvatar
                             color='primary'
@@ -104,9 +110,6 @@ const Slides = ({ theme }: { theme: Theme }) => {
                 </Grid>
               </Grid>
               <Grid
-                item
-                xs={12}
-                sm={4}
                 sx={{
                   order: [1, 2],
                   textAlign: 'center',
@@ -120,6 +123,10 @@ const Slides = ({ theme }: { theme: Theme }) => {
                       transform: 'translateY(-50%)'
                     }
                   }
+                }}
+                size={{
+                  xs: 12,
+                  sm: 4
                 }}
               >
                 <img src={slide.img} alt={slide.title} />

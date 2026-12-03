@@ -21,7 +21,7 @@ const SnackbarAlert = () => {
     setOpen(true)
   }
 
-  const handleClose = (event?: Event | SyntheticEvent, reason?: string) => {
+  const handleClose = (event?: Event | SyntheticEvent | null, reason?: string) => {
     if (reason === 'clickaway') {
       return
     }

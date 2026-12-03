@@ -72,14 +72,17 @@ const AutocompleteAsynchronousRequest = () => {
         <CustomTextField
           {...params}
           label='Asynchronous'
-          InputProps={{
-            ...params.InputProps,
-            endAdornment: (
-              <Fragment>
-                {loading ? <CircularProgress size={20} /> : null}
-                {params.InputProps.endAdornment}
-              </Fragment>
-            )
+          slotProps={{
+            ...params.slotProps,
+            input: {
+              ...params.slotProps.input,
+              endAdornment: (
+                <Fragment>
+                  {loading ? <CircularProgress size={20} /> : null}
+                  {params.slotProps.input.endAdornment}
+                </Fragment>
+              )
+            }
           }}
         />
       )}

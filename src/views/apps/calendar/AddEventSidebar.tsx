@@ -123,8 +123,8 @@ const AddEventSidebar = (props: AddEventSidebarType) => {
     handleSidebarClose()
   }
 
-  const handleStartDate = (date: Date) => {
-    if (date > values.endDate) {
+  const handleStartDate = (date: Date | null) => {
+    if (date && date > values.endDate) {
       setValues({ ...values, startDate: new Date(date), endDate: new Date(date) })
     }
   }
@@ -236,7 +236,7 @@ const AddEventSidebar = (props: AddEventSidebarType) => {
               color: 'text.primary',
               backgroundColor: 'action.selected',
               '&:hover': {
-                backgroundColor: theme => `rgba(${theme.palette.customColors.main}, 0.16)`
+                backgroundColor: theme => `rgba(${theme.palette.customColors.mainRgb}, 0.16)`
               }
             }}
           >
@@ -290,7 +290,7 @@ const AddEventSidebar = (props: AddEventSidebarType) => {
                 showTimeSelect={!values.allDay}
                 dateFormat={!values.allDay ? 'yyyy-MM-dd hh:mm' : 'yyyy-MM-dd'}
                 customInput={<PickersComponent label='Start Date' registername='startDate' />}
-                onChange={(date: Date) => setValues({ ...values, startDate: new Date(date) })}
+                onChange={(date: Date | null) => date && setValues({ ...values, startDate: new Date(date) })}
                 onSelect={handleStartDate}
               />
             </Box>
@@ -300,12 +300,12 @@ const AddEventSidebar = (props: AddEventSidebarType) => {
                 id='event-end-date'
                 endDate={values.endDate as EventDateType}
                 selected={values.endDate as EventDateType}
-                minDate={values.startDate as EventDateType}
+                minDate={(values.startDate as EventDateType) ?? undefined}
                 startDate={values.startDate as EventDateType}
                 showTimeSelect={!values.allDay}
                 dateFormat={!values.allDay ? 'yyyy-MM-dd hh:mm' : 'yyyy-MM-dd'}
                 customInput={<PickersComponent label='End Date' registername='endDate' />}
-                onChange={(date: Date) => setValues({ ...values, endDate: new Date(date) })}
+                onChange={(date: Date | null) => date && setValues({ ...values, endDate: new Date(date) })}
               />
             </Box>
             <FormControl sx={{ mb: 4 }}>

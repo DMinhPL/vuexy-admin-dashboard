@@ -134,18 +134,18 @@ const recentDeviceData: RecentDeviceDataType[] = [
 const TabSecurity = () => {
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <ChangePasswordCard />
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <TwoFactorAuthentication />
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CreateApiKey />
       </Grid>
 
       {/* API Key List & Access Card*/}
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader title='API Key List & Access' />
           <CardContent>
@@ -188,7 +188,7 @@ const TabSecurity = () => {
       </Grid>
 
       {/* Recent Devices Card*/}
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader title='Recent Devices' />
           <TableContainer>

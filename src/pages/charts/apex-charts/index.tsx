@@ -45,34 +45,64 @@ const ApexCharts = () => {
             }
             subtitle={<Typography sx={{ color: 'text.secondary' }}>React Component for ApexCharts</Typography>}
           />
-          <Grid item xs={12}>
+          <Grid size={12}>
             <ApexAreaChart />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <ApexColumnChart />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <ApexScatterChart />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <ApexLineChart />
           </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <ApexBarChart />
           </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <ApexCandlestickChart />
           </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <ApexHeatmapChart />
           </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <ApexRadialBarChart />
           </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <ApexRadarChart />
           </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <ApexDonutChart />
           </Grid>
         </Grid>

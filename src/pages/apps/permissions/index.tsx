@@ -151,7 +151,7 @@ const PermissionsTable = () => {
   return (
     <>
       <Grid container spacing={6}>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <PageHeader
             title={
               <Typography variant='h4' sx={{ mb: 6 }}>
@@ -165,7 +165,7 @@ const PermissionsTable = () => {
             }
           />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card>
             <TableHeader value={value} handleFilter={handleFilter} />
             <DataGrid

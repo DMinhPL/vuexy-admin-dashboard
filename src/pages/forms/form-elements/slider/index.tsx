@@ -29,7 +29,12 @@ import * as source from 'src/views/forms/form-elements/slider/SliderSourceCode'
 const Sliders = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Basic Slider'
           code={{
@@ -45,7 +50,12 @@ const Sliders = () => {
           <SliderBasic />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           sx={{ px: 2 }}
           title='Controlled and Uncontrolled'
@@ -61,7 +71,12 @@ const Sliders = () => {
           <SliderControlledUncontrolled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Discrete Slider'
           code={{
@@ -76,7 +91,12 @@ const Sliders = () => {
           <SliderDiscrete />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Small Steps'
           code={{
@@ -91,7 +111,12 @@ const Sliders = () => {
           <SliderSmallSteps />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Custom Marks'
           code={{
@@ -106,7 +131,12 @@ const Sliders = () => {
           <SliderCustomMarks />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Restricted Values'
           code={{
@@ -122,7 +152,12 @@ const Sliders = () => {
           <SliderRestrictedValues />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Label Always Visible'
           sx={{ px: 2 }}
@@ -137,7 +172,12 @@ const Sliders = () => {
           <SliderLabelAlwaysVisible />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Range Slider'
           code={{
@@ -153,7 +193,12 @@ const Sliders = () => {
           <SliderRange />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Colors'
           code={{
@@ -168,7 +213,12 @@ const Sliders = () => {
           <SliderColors />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Customized Slider'
           code={{
@@ -183,7 +233,12 @@ const Sliders = () => {
           <SliderCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Custom Colors'
           code={{
@@ -198,7 +253,12 @@ const Sliders = () => {
           <SliderCustomColors />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Vertical Sliders'
           code={{
@@ -213,7 +273,12 @@ const Sliders = () => {
           <SliderVertical />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Removed Track'
           code={{
@@ -228,7 +293,12 @@ const Sliders = () => {
           <SliderRemovedTrack />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Inverted Track'
           code={{
@@ -243,7 +313,12 @@ const Sliders = () => {
           <SliderInvertedTrack />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Sizes'
           code={{
@@ -258,7 +333,12 @@ const Sliders = () => {
           <SliderSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Minimum Distance'
           code={{

@@ -4,6 +4,10 @@ import { forwardRef } from 'react'
 // ** MUI Imports
 import { styled } from '@mui/material/styles'
 import TextField, { TextFieldProps } from '@mui/material/TextField'
+import { SelectProps } from '@mui/material/Select'
+import { InputLabelProps } from '@mui/material/InputLabel'
+import { FormHelperTextProps } from '@mui/material/FormHelperText'
+import { InputBaseProps, InputBaseComponentProps } from '@mui/material/InputBase'
 
 const TextFieldStyled = styled(TextField)<TextFieldProps>(({ theme }) => ({
   alignItems: 'flex-start',
@@ -18,12 +22,12 @@ const TextFieldStyled = styled(TextField)<TextFieldProps>(({ theme }) => ({
   '& .MuiInputBase-root': {
     borderRadius: 8,
     backgroundColor: 'transparent !important',
-    border: `1px solid rgba(${theme.palette.customColors.main}, 0.2)`,
+    border: `1px solid rgba(${theme.palette.customColors.mainRgb}, 0.2)`,
     transition: theme.transitions.create(['border-color', 'box-shadow'], {
       duration: theme.transitions.duration.shorter
     }),
     '&:not(.Mui-focused):not(.Mui-disabled):not(.Mui-error):hover': {
-      borderColor: `rgba(${theme.palette.customColors.main}, 0.28)`
+      borderColor: `rgba(${theme.palette.customColors.mainRgb}, 0.28)`
     },
     '&:before, &:after': {
       display: 'none'
@@ -155,9 +159,35 @@ const TextFieldStyled = styled(TextField)<TextFieldProps>(({ theme }) => ({
   }
 }))
 
-const CustomTextField = forwardRef((props: TextFieldProps, ref) => {
+// MUI v9 removed the legacy TextField props in favour of `slotProps`.
+// CustomTextField still accepts them (used all over the template) and maps them onto `slotProps`,
+// so they reach the right slot instead of leaking onto the DOM.
+type AnyProps = Record<string, any>
+
+export type CustomTextFieldProps = TextFieldProps & {
+  InputProps?: Partial<InputBaseProps>
+  inputProps?: InputBaseComponentProps
+  InputLabelProps?: Partial<InputLabelProps>
+  SelectProps?: Partial<SelectProps>
+  FormHelperTextProps?: Partial<FormHelperTextProps>
+}
+
+const merge = (...parts: (AnyProps | undefined)[]) => Object.assign({}, ...parts.filter(Boolean))
+
+const CustomTextField = forwardRef<HTMLInputElement, CustomTextFieldProps>((props, ref) => {
   // ** Props
-  const { size = 'small', InputLabelProps, ...rest } = props
+  const {
+    size = 'small',
+    slotProps = {},
+    InputProps,
+    inputProps,
+    InputLabelProps,
+    SelectProps,
+    FormHelperTextProps,
+    ...rest
+  } = props
+
+  const slots = slotProps as AnyProps
 
   return (
     <TextFieldStyled
@@ -165,7 +195,14 @@ const CustomTextField = forwardRef((props: TextFieldProps, ref) => {
       inputRef={ref}
       {...rest}
       variant='filled'
-      InputLabelProps={{ ...InputLabelProps, shrink: true }}
+      slotProps={{
+        ...slots,
+        input: merge(InputProps, slots.input),
+        htmlInput: merge(inputProps, slots.htmlInput),
+        select: merge(SelectProps, slots.select),
+        formHelperText: merge(FormHelperTextProps, slots.formHelperText),
+        inputLabel: merge(InputLabelProps, slots.inputLabel, { shrink: true })
+      }}
     />
   )
 })

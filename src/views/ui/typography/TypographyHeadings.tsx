@@ -18,60 +18,96 @@ const TypographyHeadings = () => {
       <CardHeader title='Headings' />
       <CardContent>
         <Grid container spacing={6}>
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>H1</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='h1' sx={{ mb: 2 }}>
               Heading 1
             </Typography>
             <Typography variant='body2'>font-size: 38px / line-height: 52px / font-weight: 500</Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>H2</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='h2' sx={{ mb: 2 }}>
               Heading 2
             </Typography>
             <Typography variant='body2'>font-size: 32px / line-height: 44px / font-weight: 500</Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>H3</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='h3' sx={{ mb: 2 }}>
               Heading 3
             </Typography>
             <Typography variant='body2'>font-size: 26px / line-height: 36px / font-weight: 500</Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>H4</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='h4' sx={{ mb: 2 }}>
               Heading 4
             </Typography>
             <Typography variant='body2'>font-size: 22px / line-height: 30px / font-weight: 500</Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>H5</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='h5' sx={{ mb: 2 }}>
               Heading 5
             </Typography>
             <Typography variant='body2'>font-size: 18px / line-height: 24px / font-weight: 500</Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>H6</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='h6' sx={{ mb: 2 }}>
               Heading 6
             </Typography>

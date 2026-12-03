@@ -40,25 +40,25 @@ const DataGrid = () => {
           </Typography>
         }
       />
-      <Grid item xs={12}>
+      <Grid size={12}>
         <TableBasic />
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <TableEditable />
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <TableColumns />
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <TableBasicSort />
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <TableFilter />
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <TableSelection />
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <TableServerSide />
       </Grid>
     </Grid>

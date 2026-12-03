@@ -77,9 +77,10 @@ const DialogAddAddress = () => {
         maxWidth='md'
         scroll='body'
         onClose={() => setShow(false)}
-        TransitionComponent={Transition}
-        onBackdropClick={() => setShow(false)}
         sx={{ '& .MuiDialog-paper': { overflow: 'visible' } }}
+        slots={{
+          transition: Transition
+        }}
       >
         <DialogContent
           sx={{
@@ -98,7 +99,12 @@ const DialogAddAddress = () => {
             <Typography sx={{ color: 'text.secondary' }}>Add address for billing address</Typography>
           </Box>
           <Grid container spacing={6}>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Box
                 onClick={() => setAddressType('home')}
                 sx={{
@@ -122,7 +128,12 @@ const DialogAddAddress = () => {
                 </Typography>
               </Box>
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Box
                 onClick={() => setAddressType('office')}
                 sx={{
@@ -146,13 +157,23 @@ const DialogAddAddress = () => {
                 </Typography>
               </Box>
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField fullWidth label='First Name' placeholder='John' />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField fullWidth label='Last Name' placeholder='Doe' />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField
                 select
                 fullWidth
@@ -169,22 +190,32 @@ const DialogAddAddress = () => {
                 <MenuItem value='US'>US</MenuItem>
               </CustomTextField>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField fullWidth label='Address Line 1' placeholder='12, Business Park' />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField fullWidth label='Address Line 2' placeholder='Mall Road' />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField fullWidth label='Town' placeholder='Los Angeles' />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField fullWidth label='State / Province' placeholder='California' />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField fullWidth label='Zip Code' placeholder='99950' />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <FormControlLabel
                 sx={{ '& .MuiFormControlLabel-label': { color: 'text.secondary' } }}
                 control={<Switch defaultChecked />}

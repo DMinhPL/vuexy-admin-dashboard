@@ -19,10 +19,10 @@ const Slider = () => {
             '& .MuiSlider-thumb.Mui-active': {
               boxShadow: `0 0 0 10px ${hexToRGBA(theme.palette.primary.main, 0.16)}`
             },
-            '& .MuiSlider-thumbSizeSmall:hover, &.MuiSlider-sizeSmall .MuiSlider-thumb.Mui-focusVisible': {
+            '&.MuiSlider-sizeSmall > .MuiSlider-thumb:hover, &.MuiSlider-sizeSmall .MuiSlider-thumb.Mui-focusVisible': {
               boxShadow: `0 0 0 6px ${hexToRGBA(theme.palette.primary.main, 0.16)}`
             },
-            '& .MuiSlider-thumbSizeSmall.Mui-active': {
+            '&.MuiSlider-sizeSmall > .MuiSlider-thumb.Mui-active': {
               boxShadow: `0 0 0 8px ${hexToRGBA(theme.palette.primary.main, 0.16)} !important`
             }
           },
@@ -30,10 +30,10 @@ const Slider = () => {
             '& .MuiSlider-thumb.Mui-active': {
               boxShadow: `0 0 0 10px ${hexToRGBA(theme.palette.secondary.main, 0.16)}`
             },
-            '& .MuiSlider-thumbSizeSmall:hover, &.MuiSlider-sizeSmall .MuiSlider-thumb.Mui-focusVisible': {
+            '&.MuiSlider-sizeSmall > .MuiSlider-thumb:hover, &.MuiSlider-sizeSmall .MuiSlider-thumb.Mui-focusVisible': {
               boxShadow: `0 0 0 6px ${hexToRGBA(theme.palette.secondary.main, 0.16)}`
             },
-            '& .MuiSlider-thumbSizeSmall.Mui-active': {
+            '&.MuiSlider-sizeSmall > .MuiSlider-thumb.Mui-active': {
               boxShadow: `0 0 0 8px ${hexToRGBA(theme.palette.secondary.main, 0.16)} !important`
             }
           }
@@ -103,7 +103,7 @@ const Slider = () => {
           padding: theme.spacing(1, 2),
           backgroundColor:
             theme.palette.mode === 'light'
-              ? `rgba(${theme.palette.customColors.main}, 0.9)`
+              ? `rgba(${theme.palette.customColors.mainRgb}, 0.9)`
               : hexToRGBA(theme.palette.customColors.trackBg, 0.9),
           '&:before': {
             display: 'none'

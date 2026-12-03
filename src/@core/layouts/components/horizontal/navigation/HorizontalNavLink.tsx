@@ -87,9 +87,9 @@ const HorizontalNavLink = (props: Props) => {
       <Wrapper {...(!hasParent ? { component: 'div', sx: { py: settings.skin === 'bordered' ? 2.625 : 2.75 } } : {})}>
         <ListItem
           component={Link}
-          disabled={item.disabled}
+          aria-disabled={item.disabled || undefined}
           {...(item.disabled && { tabIndex: -1 })}
-          className={clsx({ active: isNavLinkActive() })}
+          className={clsx({ active: isNavLinkActive(), 'Mui-disabled': item.disabled })}
           target={item.openInNewTab ? '_blank' : undefined}
           href={item.path === undefined ? '/' : `${item.path}`}
           onClick={e => {

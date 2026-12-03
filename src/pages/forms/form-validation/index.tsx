@@ -40,13 +40,23 @@ const FormValidation = () => {
             </Typography>
           }
         />
-        <Grid item xs={12}>
+        <Grid size={12}>
           <FormValidationBasic />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <FormValidationSchema />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <FormValidationAsync />
         </Grid>
       </Grid>

@@ -84,7 +84,7 @@ const AboutOverivew = (props: Props) => {
 
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardContent>
             <Box sx={{ mb: 6 }}>
@@ -108,7 +108,7 @@ const AboutOverivew = (props: Props) => {
           </CardContent>
         </Card>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardContent>
             <div>

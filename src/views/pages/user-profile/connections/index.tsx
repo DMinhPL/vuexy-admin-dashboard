@@ -27,7 +27,14 @@ const Connections = ({ data }: { data: ConnectionsTabType[] }) => {
         Array.isArray(data) &&
         data.map((item, index) => {
           return (
-            <Grid key={index} item xs={12} sm={6} md={4}>
+            <Grid
+              key={index}
+              size={{
+                xs: 12,
+                sm: 6,
+                md: 4
+              }}
+            >
               <Card sx={{ position: 'relative' }}>
                 <OptionsMenu
                   iconButtonProps={{

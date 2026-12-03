@@ -50,7 +50,7 @@ const CustomRadioWithImages = () => {
           selected={selected}
           name='custom-radios-img'
           handleChange={handleChange}
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
         />
       ))}
     </Grid>

@@ -9,8 +9,8 @@ const AutocompleteCustomInput = () => {
       options={options}
       id='autocomplete-custom-input'
       renderInput={params => (
-        <div ref={params.InputProps.ref}>
-          <input type='text' {...params.inputProps} />
+        <div ref={params.slotProps.input.ref}>
+          <input type='text' {...params.slotProps.htmlInput} />
         </div>
       )}
       sx={{

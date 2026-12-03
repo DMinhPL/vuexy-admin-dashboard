@@ -23,7 +23,12 @@ import * as source from 'src/views/components/tabs/TabsSourceCode'
 const Tabs = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Default Tabs'
           code={{
@@ -35,7 +40,12 @@ const Tabs = () => {
           <TabsSimple />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Color'
           code={{
@@ -50,7 +60,12 @@ const Tabs = () => {
           <TabsColor />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Full Width Tabs'
           code={{
@@ -64,7 +79,12 @@ const Tabs = () => {
           <TabsFullWidth />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Centered Tabs'
           code={{
@@ -78,7 +98,12 @@ const Tabs = () => {
           <TabsCentered />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Icon Tabs'
           code={{
@@ -92,7 +117,12 @@ const Tabs = () => {
           <TabsIcon />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Customized Tabs'
           code={{
@@ -106,7 +136,12 @@ const Tabs = () => {
           <TabsCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Vertical Tabs'
           code={{
@@ -120,7 +155,12 @@ const Tabs = () => {
           <TabsVertical />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Customized Vertical Tabs'
           code={{
@@ -134,7 +174,12 @@ const Tabs = () => {
           <TabsCustomizedVertical />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Nav Tabs'
           code={{
@@ -148,7 +193,12 @@ const Tabs = () => {
           <TabsNav />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Forced Scroll Buttons'
           code={{

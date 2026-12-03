@@ -24,10 +24,15 @@ import * as source from 'src/views/components/progress/ProgressSourceCode'
 const Progress = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Typography variant='h5'>Circular</Typography>
       </Grid>
-      <Grid item lg={6} xs={12}>
+      <Grid
+        size={{
+          lg: 6,
+          xs: 12
+        }}
+      >
         <CardSnippet
           title='Indeterminate'
           code={{
@@ -41,7 +46,12 @@ const Progress = () => {
           <ProgressCircularIndeterminate />
         </CardSnippet>
       </Grid>
-      <Grid item lg={6} xs={12}>
+      <Grid
+        size={{
+          lg: 6,
+          xs: 12
+        }}
+      >
         <CardSnippet
           title='Colors'
           code={{
@@ -55,7 +65,12 @@ const Progress = () => {
           <ProgressCircularColors />
         </CardSnippet>
       </Grid>
-      <Grid item lg={6} xs={12}>
+      <Grid
+        size={{
+          lg: 6,
+          xs: 12
+        }}
+      >
         <CardSnippet
           title='With label'
           code={{
@@ -70,7 +85,12 @@ const Progress = () => {
           <ProgressCircularWithLabel />
         </CardSnippet>
       </Grid>
-      <Grid item lg={6} xs={12}>
+      <Grid
+        size={{
+          lg: 6,
+          xs: 12
+        }}
+      >
         <CardSnippet
           title='Customization'
           code={{
@@ -84,7 +104,7 @@ const Progress = () => {
           <ProgressCustomization />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Controlled and Uncontrolled'
           code={{
@@ -98,10 +118,15 @@ const Progress = () => {
           <ProgressCircularControlledUncontrolled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Typography variant='h5'>Linear</Typography>
       </Grid>
-      <Grid item lg={6} xs={12}>
+      <Grid
+        size={{
+          lg: 6,
+          xs: 12
+        }}
+      >
         <CardSnippet
           title='Indeterminate'
           code={{
@@ -115,7 +140,12 @@ const Progress = () => {
           <ProgressLinearIndeterminate />
         </CardSnippet>
       </Grid>
-      <Grid item lg={6} xs={12}>
+      <Grid
+        size={{
+          lg: 6,
+          xs: 12
+        }}
+      >
         <CardSnippet
           title='Buffer'
           code={{
@@ -130,7 +160,12 @@ const Progress = () => {
           <ProgressLinearBuffer />
         </CardSnippet>
       </Grid>
-      <Grid item lg={6} xs={12}>
+      <Grid
+        size={{
+          lg: 6,
+          xs: 12
+        }}
+      >
         <CardSnippet
           title='Colors'
           code={{
@@ -144,7 +179,12 @@ const Progress = () => {
           <ProgressLinearColors />
         </CardSnippet>
       </Grid>
-      <Grid item lg={6} xs={12}>
+      <Grid
+        size={{
+          lg: 6,
+          xs: 12
+        }}
+      >
         <CardSnippet
           title='Controlled and Uncontrolled'
           code={{
@@ -158,7 +198,12 @@ const Progress = () => {
           <ProgressLinearControlledUncontrolled />
         </CardSnippet>
       </Grid>
-      <Grid item lg={6} xs={12}>
+      <Grid
+        size={{
+          lg: 6,
+          xs: 12
+        }}
+      >
         <CardSnippet
           title='With Label'
           code={{
@@ -173,7 +218,12 @@ const Progress = () => {
           <ProgressLinearWithLabel />
         </CardSnippet>
       </Grid>
-      <Grid item lg={6} xs={12}>
+      <Grid
+        size={{
+          lg: 6,
+          xs: 12
+        }}
+      >
         <CardSnippet
           title='Customization'
           code={{

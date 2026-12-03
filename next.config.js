@@ -15,5 +15,10 @@ module.exports = {
     }
 
     return config
+  },
+  turbopack: {
+    resolveAlias: {
+      apexcharts: path.resolve(__dirname, './node_modules/apexcharts-clevision')
+    }
   }
 }

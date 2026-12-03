@@ -81,9 +81,10 @@ const DialogPricing = ({ data }: Props) => {
         scroll='body'
         maxWidth='lg'
         onClose={() => setShow(false)}
-        TransitionComponent={Transition}
-        onBackdropClick={() => setShow(false)}
         sx={{ '& .MuiDialog-paper': { overflow: 'visible' } }}
+        slots={{
+          transition: Transition
+        }}
       >
         <DialogContent
           sx={{

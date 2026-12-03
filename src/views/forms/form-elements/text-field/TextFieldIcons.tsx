@@ -24,11 +24,11 @@ const TextFieldIcons = () => {
         }}
       />
       <Box sx={{ display: 'inline-flex' }}>
-        <Grid container spacing={2} alignItems='center'>
-          <Grid item sx={{ '& svg': { mt: 6, color: 'action.active' } }}>
+        <Grid container spacing={2} sx={{ alignItems: 'center' }}>
+          <Grid sx={{ '& svg': { mt: 6, color: 'action.active' } }}>
             <Icon icon='tabler:user-circle' />
           </Grid>
-          <Grid item>
+          <Grid>
             <CustomTextField id='input-with-icon-grid' label='With a grid' />
           </Grid>
         </Grid>

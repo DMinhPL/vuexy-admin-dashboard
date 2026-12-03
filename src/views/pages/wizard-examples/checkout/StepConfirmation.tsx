@@ -79,7 +79,7 @@ const HorizontalList = styled(List)<ListProps>(({ theme }) => ({
 const StepConfirmation = () => {
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Box sx={{ display: 'flex', textAlign: 'center', alignItems: 'center', flexDirection: 'column' }}>
           <Typography variant='h4' sx={{ mb: 4 }}>
             Thank You! 😇
@@ -123,7 +123,7 @@ const StepConfirmation = () => {
           </Box>
         </Box>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <HorizontalList>
           <ListItem sx={{ flexDirection: 'column', alignItems: 'flex-start' }}>
             <Box sx={{ mb: 4, display: 'flex', alignItems: 'center' }}>
@@ -164,14 +164,25 @@ const StepConfirmation = () => {
           </ListItem>
         </HorizontalList>
       </Grid>
-      <Grid item xs={12} md={8} xl={9}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 8,
+          xl: 9
+        }}
+      >
         <StyledList>
           <ListItem>
             <ListItemAvatar sx={{ display: 'flex', '& img': { my: 1.25, mx: 3.25 } }}>
               <img height={70} src='/images/products/google-home.png' alt='Google Home' />
             </ListItemAvatar>
             <Grid container spacing={5}>
-              <Grid item xs={12} sm={8}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 8
+                }}
+              >
                 <ListItemText primary='Google - Google Home - White' />
                 <Box sx={{ display: 'flex', alignItems: 'center' }}>
                   <Typography sx={{ mr: 1, color: 'text.disabled' }}>Sold By:</Typography>
@@ -187,10 +198,11 @@ const StepConfirmation = () => {
                 </Box>
               </Grid>
               <Grid
-                item
-                sm={4}
-                xs={12}
                 sx={{ display: 'flex', alignItems: 'center', justifyContent: { xs: 'flex-start', sm: 'flex-end' } }}
+                size={{
+                  sm: 4,
+                  xs: 12
+                }}
               >
                 <Typography sx={{ color: 'primary.main' }}>$299</Typography>
                 <Typography sx={{ color: 'text.disabled', textDecoration: 'line-through' }}>/$359</Typography>
@@ -202,7 +214,12 @@ const StepConfirmation = () => {
               <img height={70} src='/images/products/iphone-11.png' alt='iphone 11' />
             </ListItemAvatar>
             <Grid container spacing={5}>
-              <Grid item xs={12} sm={8}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 8
+                }}
+              >
                 <ListItemText primary='Apple iPhone 11 (64GB, Black)' />
                 <Box sx={{ display: 'flex', alignItems: 'center' }}>
                   <Typography sx={{ mr: 1, color: 'text.disabled' }}>Sold By:</Typography>
@@ -218,10 +235,11 @@ const StepConfirmation = () => {
                 </Box>
               </Grid>
               <Grid
-                item
-                sm={4}
-                xs={12}
                 sx={{ display: 'flex', alignItems: 'center', justifyContent: { xs: 'flex-start', sm: 'flex-end' } }}
+                size={{
+                  sm: 4,
+                  xs: 12
+                }}
               >
                 <Typography sx={{ color: 'primary.main' }}>$899</Typography>
                 <Typography sx={{ color: 'text.disabled', textDecoration: 'line-through' }}>/$999</Typography>
@@ -230,7 +248,13 @@ const StepConfirmation = () => {
           </ListItem>
         </StyledList>
       </Grid>
-      <Grid item xs={12} md={4} xl={3}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 4,
+          xl: 3
+        }}
+      >
         <Box sx={{ mb: 4, borderRadius: 1, border: theme => `1px solid ${theme.palette.divider}` }}>
           <CardContent>
             <Typography sx={{ mb: 4 }} variant='h6'>

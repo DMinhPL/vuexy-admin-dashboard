@@ -167,7 +167,7 @@ const StepperLinearWithValidation = () => {
         return (
           <form key={0} onSubmit={handleAccountSubmit(onSubmit)}>
             <Grid container spacing={5}>
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Typography variant='body2' sx={{ fontWeight: 600, color: 'text.primary' }}>
                   {steps[0].title}
                 </Typography>
@@ -175,7 +175,12 @@ const StepperLinearWithValidation = () => {
                   {steps[0].subtitle}
                 </Typography>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='username'
                   control={accountControl}
@@ -194,7 +199,12 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='email'
                   control={accountControl}
@@ -214,7 +224,12 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='password'
                   control={accountControl}
@@ -247,7 +262,12 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='confirm-password'
                   control={accountControl}
@@ -282,7 +302,7 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sx={{ display: 'flex', justifyContent: 'space-between' }}>
+              <Grid sx={{ display: 'flex', justifyContent: 'space-between' }} size={12}>
                 <Button variant='tonal' color='secondary' disabled>
                   Back
                 </Button>
@@ -297,7 +317,7 @@ const StepperLinearWithValidation = () => {
         return (
           <form key={1} onSubmit={handlePersonalSubmit(onSubmit)}>
             <Grid container spacing={5}>
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Typography variant='body2' sx={{ fontWeight: 600, color: 'text.primary' }}>
                   {steps[1].title}
                 </Typography>
@@ -305,7 +325,12 @@ const StepperLinearWithValidation = () => {
                   {steps[1].subtitle}
                 </Typography>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='first-name'
                   control={personalControl}
@@ -324,7 +349,12 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='last-name'
                   control={personalControl}
@@ -343,7 +373,12 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='country'
                   control={personalControl}
@@ -368,7 +403,12 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='language'
                   control={personalControl}
@@ -398,7 +438,7 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sx={{ display: 'flex', justifyContent: 'space-between' }}>
+              <Grid sx={{ display: 'flex', justifyContent: 'space-between' }} size={12}>
                 <Button variant='tonal' color='secondary' onClick={handleBack}>
                   Back
                 </Button>
@@ -413,7 +453,7 @@ const StepperLinearWithValidation = () => {
         return (
           <form key={2} onSubmit={handleSocialSubmit(onSubmit)}>
             <Grid container spacing={5}>
-              <Grid item xs={12}>
+              <Grid size={12}>
                 <Typography variant='body2' sx={{ fontWeight: 600, color: 'text.primary' }}>
                   {steps[2].title}
                 </Typography>
@@ -421,7 +461,12 @@ const StepperLinearWithValidation = () => {
                   {steps[2].subtitle}
                 </Typography>
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='twitter'
                   control={socialControl}
@@ -440,7 +485,12 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='facebook'
                   control={socialControl}
@@ -459,7 +509,12 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='google'
                   control={socialControl}
@@ -478,7 +533,12 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sm={6}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 6
+                }}
+              >
                 <Controller
                   name='linkedIn'
                   control={socialControl}
@@ -497,7 +557,7 @@ const StepperLinearWithValidation = () => {
                   )}
                 />
               </Grid>
-              <Grid item xs={12} sx={{ display: 'flex', justifyContent: 'space-between' }}>
+              <Grid sx={{ display: 'flex', justifyContent: 'space-between' }} size={12}>
                 <Button variant='tonal' color='secondary' onClick={handleBack}>
                   Back
                 </Button>
@@ -569,7 +629,12 @@ const StepperLinearWithValidation = () => {
 
               return (
                 <Step key={index}>
-                  <StepLabel {...labelProps} StepIconComponent={StepperCustomDot}>
+                  <StepLabel
+                    {...labelProps}
+                    slots={{
+                      stepIcon: StepperCustomDot
+                    }}
+                  >
                     <div className='step-label'>
                       <Typography className='step-number'>{`0${index + 1}`}</Typography>
                       <div>

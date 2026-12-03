@@ -60,7 +60,7 @@ const Swiper = () => {
             </Typography>
           }
         />
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Default'
             code={{
@@ -71,7 +71,7 @@ const Swiper = () => {
             <SwiperDefault direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Loop'
             code={{
@@ -82,7 +82,7 @@ const Swiper = () => {
             <SwiperLoop direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Multiple Slides'
             code={{
@@ -93,7 +93,7 @@ const Swiper = () => {
             <SwiperMultipleSlides direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Spacing'
             code={{
@@ -104,7 +104,7 @@ const Swiper = () => {
             <SwiperSpacing direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='FreeMode'
             code={{
@@ -115,7 +115,7 @@ const Swiper = () => {
             <SwiperFreeMode direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Centered'
             code={{
@@ -126,7 +126,7 @@ const Swiper = () => {
             <SwiperCentered direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Vertical'
             code={{
@@ -137,7 +137,7 @@ const Swiper = () => {
             <SwiperVertical />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Controls'
             code={{
@@ -148,7 +148,7 @@ const Swiper = () => {
             <SwiperControls direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Thumbnails'
             code={{
@@ -159,7 +159,7 @@ const Swiper = () => {
             <SwiperThumbnails direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Fader'
             code={{
@@ -170,7 +170,7 @@ const Swiper = () => {
             <SwiperFader direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Zoom'
             code={{
@@ -181,7 +181,7 @@ const Swiper = () => {
             <SwiperZoom direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Auto Switch'
             code={{
@@ -192,7 +192,7 @@ const Swiper = () => {
             <SwiperAutoSwitch direction={direction} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Mutation Observer'
             code={{

@@ -29,7 +29,12 @@ interface Props {
 const ConnectionsTeams = ({ connections, teams }: Props) => {
   return (
     <>
-      <Grid item md={6} xs={12}>
+      <Grid
+        size={{
+          md: 6,
+          xs: 12
+        }}
+      >
         <Card>
           <CardHeader
             title='Connections'
@@ -86,7 +91,12 @@ const ConnectionsTeams = ({ connections, teams }: Props) => {
           </CardContent>
         </Card>
       </Grid>
-      <Grid item md={6} xs={12}>
+      <Grid
+        size={{
+          md: 6,
+          xs: 12
+        }}
+      >
         <Card>
           <CardHeader
             title='Teams'

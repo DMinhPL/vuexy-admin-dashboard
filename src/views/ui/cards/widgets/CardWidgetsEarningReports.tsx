@@ -144,9 +144,8 @@ const CardWidgetsEarningReports = () => {
       <CardContent>
         <Grid container spacing={6}>
           <StyledGrid
-            item
-            sm={5}
-            xs={12}
+            size={{ xs: 12, sm: 5 }}
+
             sx={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', justifyContent: 'flex-end' }}
           >
             <Box sx={{ mb: 3, rowGap: 1, columnGap: 2.5, display: 'flex', flexWrap: 'wrap', alignItems: 'center' }}>
@@ -155,14 +154,20 @@ const CardWidgetsEarningReports = () => {
             </Box>
             <Typography variant='body2'>You informed of this week compared to last week</Typography>
           </StyledGrid>
-          <StyledGrid item xs={12} sm={7}>
+          <StyledGrid size={{ xs: 12, sm: 7 }}>
             <ReactApexcharts type='bar' height={163} series={series} options={options} />
           </StyledGrid>
         </Grid>
         <Box sx={{ mt: 6, borderRadius: 1, p: theme.spacing(4, 5), border: `1px solid ${theme.palette.divider}` }}>
           <Grid container spacing={6}>
             {data.map((item: DataType, index: number) => (
-              <Grid item xs={12} sm={4} key={index}>
+              <Grid
+                key={index}
+                size={{
+                  xs: 12,
+                  sm: 4
+                }}
+              >
                 <Box sx={{ mb: 2.5, display: 'flex', alignItems: 'center' }}>
                   <CustomAvatar
                     skin='light'

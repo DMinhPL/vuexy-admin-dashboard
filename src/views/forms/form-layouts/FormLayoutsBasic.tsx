@@ -58,10 +58,10 @@ const FormLayoutsBasic = () => {
       <CardContent>
         <form onSubmit={e => e.preventDefault()}>
           <Grid container spacing={5}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField fullWidth label='Name' placeholder='Leonard Carter' />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField
                 fullWidth
                 type='email'
@@ -70,7 +70,7 @@ const FormLayoutsBasic = () => {
                 helperText='You can use letters, numbers & periods'
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField
                 fullWidth
                 label='Password'
@@ -96,7 +96,7 @@ const FormLayoutsBasic = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField
                 fullWidth
                 label='Confirm Password'
@@ -125,7 +125,7 @@ const FormLayoutsBasic = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Box
                 sx={{
                   gap: 5,

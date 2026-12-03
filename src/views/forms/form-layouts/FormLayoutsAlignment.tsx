@@ -54,13 +54,13 @@ const FormLayoutsAlignment = () => {
       <CardContent sx={{ minHeight: 500, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
         <Form onSubmit={e => e.preventDefault()}>
           <Grid container spacing={5}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Typography variant='h5'>Sign In</Typography>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField fullWidth label='Username' placeholder='carterLeonard' />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField
                 fullWidth
                 label='Password'
@@ -84,10 +84,10 @@ const FormLayoutsAlignment = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(2)} !important` }}>
+            <Grid sx={{ pt: theme => `${theme.spacing(2)} !important` }} size={12}>
               <FormControlLabel label='Remember me' control={<Checkbox name='form-layouts-alignment-checkbox' />} />
             </Grid>
-            <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(2)} !important` }}>
+            <Grid sx={{ pt: theme => `${theme.spacing(2)} !important` }} size={12}>
               <Button type='submit' variant='contained' sx={{ width: '100%' }}>
                 Login
               </Button>

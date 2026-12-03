@@ -148,21 +148,33 @@ const UserProfileRight = (props: UserProfileRightType) => {
                       </ListItemIcon>
                       <ListItemText
                         sx={{ textTransform: 'lowercase' }}
-                        primaryTypographyProps={{ variant: 'body1' }}
                         primary={`${store.selectedChat.contact.fullName.replace(/\s/g, '_')}@email.com`}
+                        slotProps={{
+                          primary: { variant: 'body1' }
+                        }}
                       />
                     </ListItem>
                     <ListItem sx={{ px: 2 }}>
                       <ListItemIcon sx={{ mr: 2 }}>
                         <Icon icon='tabler:phone-call' fontSize='1.5rem' />
                       </ListItemIcon>
-                      <ListItemText primaryTypographyProps={{ variant: 'body1' }} primary='+1(123) 456 - 7890' />
+                      <ListItemText
+                        primary='+1(123) 456 - 7890'
+                        slotProps={{
+                          primary: { variant: 'body1' }
+                        }}
+                      />
                     </ListItem>
                     <ListItem sx={{ px: 2 }}>
                       <ListItemIcon sx={{ mr: 2 }}>
                         <Icon icon='tabler:clock' fontSize='1.5rem' />
                       </ListItemIcon>
-                      <ListItemText primaryTypographyProps={{ variant: 'body1' }} primary='Mon - Fri 10AM - 8PM' />
+                      <ListItemText
+                        primary='Mon - Fri 10AM - 8PM'
+                        slotProps={{
+                          primary: { variant: 'body1' }
+                        }}
+                      />
                     </ListItem>
                   </List>
                 </Box>
@@ -191,7 +203,12 @@ const UserProfileRight = (props: UserProfileRightType) => {
                         <ListItemIcon sx={{ mr: 2 }}>
                           <Icon icon='tabler:badge' fontSize='1.5rem' />
                         </ListItemIcon>
-                        <ListItemText primary='Add Tag' primaryTypographyProps={{ variant: 'body1' }} />
+                        <ListItemText
+                          primary='Add Tag'
+                          slotProps={{
+                            primary: { variant: 'body1' }
+                          }}
+                        />
                       </ListItemButton>
                     </ListItem>
                     <ListItem disablePadding>
@@ -199,7 +216,12 @@ const UserProfileRight = (props: UserProfileRightType) => {
                         <ListItemIcon sx={{ mr: 2 }}>
                           <Icon icon='tabler:star' fontSize='1.5rem' />
                         </ListItemIcon>
-                        <ListItemText primary='Important Contact' primaryTypographyProps={{ variant: 'body1' }} />
+                        <ListItemText
+                          primary='Important Contact'
+                          slotProps={{
+                            primary: { variant: 'body1' }
+                          }}
+                        />
                       </ListItemButton>
                     </ListItem>
                     <ListItem disablePadding>
@@ -207,7 +229,12 @@ const UserProfileRight = (props: UserProfileRightType) => {
                         <ListItemIcon sx={{ mr: 2 }}>
                           <Icon icon='tabler:photo' fontSize='1.5rem' />
                         </ListItemIcon>
-                        <ListItemText primary='Shared Media' primaryTypographyProps={{ variant: 'body1' }} />
+                        <ListItemText
+                          primary='Shared Media'
+                          slotProps={{
+                            primary: { variant: 'body1' }
+                          }}
+                        />
                       </ListItemButton>
                     </ListItem>
                     <ListItem disablePadding>
@@ -215,7 +242,12 @@ const UserProfileRight = (props: UserProfileRightType) => {
                         <ListItemIcon sx={{ mr: 2 }}>
                           <Icon icon='tabler:trash' fontSize='1.5rem' />
                         </ListItemIcon>
-                        <ListItemText primary='Delete Contact' primaryTypographyProps={{ variant: 'body1' }} />
+                        <ListItemText
+                          primary='Delete Contact'
+                          slotProps={{
+                            primary: { variant: 'body1' }
+                          }}
+                        />
                       </ListItemButton>
                     </ListItem>
                     <ListItem disablePadding>
@@ -223,7 +255,12 @@ const UserProfileRight = (props: UserProfileRightType) => {
                         <ListItemIcon sx={{ mr: 2 }}>
                           <Icon icon='tabler:ban' fontSize='1.5rem' />
                         </ListItemIcon>
-                        <ListItemText primary='Block Contact' primaryTypographyProps={{ variant: 'body1' }} />
+                        <ListItemText
+                          primary='Block Contact'
+                          slotProps={{
+                            primary: { variant: 'body1' }
+                          }}
+                        />
                       </ListItemButton>
                     </ListItem>
                   </List>

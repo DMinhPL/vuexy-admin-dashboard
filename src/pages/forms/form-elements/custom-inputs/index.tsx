@@ -18,7 +18,12 @@ import * as source from 'src/views/forms/form-elements/custom-inputs/CustomInput
 const CustomInputs = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} lg={6}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 6
+        }}
+      >
         <CardSnippet
           title='Custom Radios'
           code={{
@@ -29,7 +34,12 @@ const CustomInputs = () => {
           <CustomRadioBasic />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} lg={6}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 6
+        }}
+      >
         <CardSnippet
           title='Custom Checkboxes'
           code={{
@@ -40,7 +50,12 @@ const CustomInputs = () => {
           <CustomCheckboxBasic />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} lg={6}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 6
+        }}
+      >
         <CardSnippet
           title='Custom Radios with Icons'
           code={{
@@ -51,7 +66,12 @@ const CustomInputs = () => {
           <CustomRadioIcons />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} lg={6}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 6
+        }}
+      >
         <CardSnippet
           title='Custom Checkboxes with Icons'
           code={{
@@ -62,7 +82,12 @@ const CustomInputs = () => {
           <CustomCheckboxIcons />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} lg={6}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 6
+        }}
+      >
         <CardSnippet
           title='Custom Radios with Images'
           code={{
@@ -73,7 +98,12 @@ const CustomInputs = () => {
           <CustomRadioImg />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} lg={6}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 6
+        }}
+      >
         <CardSnippet
           title='Custom Checkboxes with Images'
           code={{

@@ -1,9 +1,7 @@
 declare module '@mui/material/styles' {
   interface Palette {
     customColors: {
-      dark: string
-      main: string
-      light: string
+      mainRgb: string
       bodyBg: string
       trackBg: string
       avatarBg: string
@@ -14,9 +12,7 @@ declare module '@mui/material/styles' {
   }
   interface PaletteOptions {
     customColors?: {
-      dark?: string
-      main?: string
-      light?: string
+      mainRgb?: string
       bodyBg?: string
       trackBg?: string
       avatarBg?: string

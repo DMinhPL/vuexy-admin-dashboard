@@ -25,10 +25,15 @@ import * as source from 'src/views/components/button-group/ButtonGroupSourceCode
 const ButtonGroup = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Typography variant='h6'>Button Group</Typography>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Basic Button Group'
           code={{
@@ -43,7 +48,12 @@ const ButtonGroup = () => {
           <ButtonGroupBasic />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Button Group Sizes'
           code={{
@@ -58,7 +68,12 @@ const ButtonGroup = () => {
           <ButtonGroupSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Vertical Button Group'
           code={{
@@ -73,7 +88,12 @@ const ButtonGroup = () => {
           <ButtonGroupVertical />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Split Button'
           code={{
@@ -88,7 +108,12 @@ const ButtonGroup = () => {
           <ButtonGroupSplit />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Button Group Colors'
           code={{
@@ -102,10 +127,15 @@ const ButtonGroup = () => {
           <ButtonGroupColors />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Typography variant='h6'>Toggle Button</Typography>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Simple Toggle Button'
           code={{
@@ -120,7 +150,12 @@ const ButtonGroup = () => {
           <ButtonToggleSimple />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Multiple Toggle Button'
           code={{
@@ -134,7 +169,12 @@ const ButtonGroup = () => {
           <ButtonToggleMultiple />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Toggle Button Sizes'
           code={{
@@ -148,7 +188,12 @@ const ButtonGroup = () => {
           <ButtonToggleSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Vertical Toggle Button'
           code={{
@@ -162,7 +207,7 @@ const ButtonGroup = () => {
           <ButtonToggleVertical />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Enforce Value Set'
           code={{
@@ -176,7 +221,7 @@ const ButtonGroup = () => {
           <ButtonToggleEnforceValue />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Customized Toggle Button'
           code={{
@@ -190,7 +235,12 @@ const ButtonGroup = () => {
           <ButtonToggleCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Toggle Button Colors'
           code={{

@@ -45,7 +45,12 @@ const StepPropertyArea = () => {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField
           fullWidth
           type='number'
@@ -56,7 +61,12 @@ const StepPropertyArea = () => {
           }}
         />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField
           fullWidth
           type='number'
@@ -67,7 +77,12 @@ const StepPropertyArea = () => {
           }}
         />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField
           fullWidth
           type='number'
@@ -78,16 +93,26 @@ const StepPropertyArea = () => {
           }}
         />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <DatePicker
           selected={date}
           placeholderText='YYY-MM-DD'
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           customInput={<CustomInput label='Available From' />}
         />
       </Grid>
 
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <FormControl>
           <FormLabel id='possession-status-radio' sx={{ fontSize: theme => theme.typography.body2.fontSize }}>
             Possession Status
@@ -102,7 +127,12 @@ const StepPropertyArea = () => {
           </RadioGroup>
         </FormControl>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <FormControl>
           <FormLabel id='transaction-radio' sx={{ fontSize: theme => theme.typography.body2.fontSize }}>
             Transaction Type
@@ -113,7 +143,12 @@ const StepPropertyArea = () => {
           </RadioGroup>
         </FormControl>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <FormControl>
           <FormLabel id='main-road-radio' sx={{ fontSize: theme => theme.typography.body2.fontSize }}>
             Is Property Facing Main Road?
@@ -124,7 +159,12 @@ const StepPropertyArea = () => {
           </RadioGroup>
         </FormControl>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <FormControl>
           <FormLabel id='gated-colony-radio' sx={{ fontSize: theme => theme.typography.body2.fontSize }}>
             Gated Colony?

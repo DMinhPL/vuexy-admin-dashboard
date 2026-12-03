@@ -46,7 +46,12 @@ const FaqFooter = () => {
       </Typography>
 
       <Grid container spacing={6}>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <StyledBox1>
             <CustomAvatar skin='light' variant='rounded' sx={{ mb: 2.5, height: 38, width: 38 }}>
               <Icon fontSize='1.75rem' icon='tabler:phone' />
@@ -64,7 +69,12 @@ const FaqFooter = () => {
           </StyledBox1>
         </Grid>
 
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <StyledBox2>
             <CustomAvatar skin='light' variant='rounded' sx={{ mb: 2.5, height: 38, width: 38 }}>
               <Icon fontSize='1.75rem' icon='tabler:mail' />

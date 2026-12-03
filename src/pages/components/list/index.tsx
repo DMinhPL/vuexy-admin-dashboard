@@ -23,7 +23,12 @@ import * as source from 'src/views/components/list/ListSourceCode'
 const Lists = () => {
   return (
     <Grid className='match-height' container spacing={6}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           id='simple-list'
           title='Simple List'
@@ -36,7 +41,12 @@ const Lists = () => {
           <ListSimple />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Nested List'
           code={{
@@ -47,7 +57,12 @@ const Lists = () => {
           <ListNested />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Dense List'
           code={{
@@ -61,7 +76,12 @@ const Lists = () => {
           <ListDense />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='List with Secondary Text'
           code={{
@@ -75,7 +95,12 @@ const Lists = () => {
           <ListSecondary />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Selected List Item'
           code={{
@@ -89,7 +114,12 @@ const Lists = () => {
           <ListItemSelected />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='List with Checkbox'
           code={{
@@ -100,7 +130,12 @@ const Lists = () => {
           <ListWithCheckbox />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='List with Switch'
           code={{
@@ -111,7 +146,12 @@ const Lists = () => {
           <ListWithSwitch />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Sticky Subheader'
           code={{
@@ -125,7 +165,12 @@ const Lists = () => {
           <ListStickySubheader />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Users List'
           code={{
@@ -136,7 +181,12 @@ const Lists = () => {
           <ListUsers />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Progress List'
           code={{

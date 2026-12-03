@@ -50,7 +50,13 @@ const PreviewCard = ({ data }: Props) => {
       <Card>
         <CardContent sx={{ p: [`${theme.spacing(6)} !important`, `${theme.spacing(10)} !important`] }}>
           <Grid container>
-            <Grid item sm={6} xs={12} sx={{ mb: { sm: 0, xs: 4 } }}>
+            <Grid
+              sx={{ mb: { sm: 0, xs: 4 } }}
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Box sx={{ display: 'flex', flexDirection: 'column' }}>
                 <Box sx={{ mb: 6, display: 'flex', alignItems: 'center' }}>
                   <svg width={34} viewBox='0 0 32 22' fill='none' xmlns='http://www.w3.org/2000/svg'>
@@ -92,7 +98,12 @@ const PreviewCard = ({ data }: Props) => {
                 </div>
               </Box>
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <Box sx={{ display: 'flex', justifyContent: { xs: 'flex-start', sm: 'flex-end' } }}>
                 <Table sx={{ maxWidth: '210px' }}>
                   <TableBody sx={{ '& .MuiTableCell-root': { py: `${theme.spacing(1.5)} !important` } }}>
@@ -131,7 +142,13 @@ const PreviewCard = ({ data }: Props) => {
 
         <CardContent sx={{ p: [`${theme.spacing(6)} !important`, `${theme.spacing(10)} !important`] }}>
           <Grid container>
-            <Grid item xs={12} sm={6} sx={{ mb: { lg: 0, xs: 4 } }}>
+            <Grid
+              sx={{ mb: { lg: 0, xs: 4 } }}
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <Typography variant='h6' sx={{ mb: 6 }}>
                 Invoice To:
               </Typography>
@@ -141,7 +158,13 @@ const PreviewCard = ({ data }: Props) => {
               <Typography sx={{ mb: 1.5, color: 'text.secondary' }}>{data.invoice.contact}</Typography>
               <Typography sx={{ mb: 1.5, color: 'text.secondary' }}>{data.invoice.companyEmail}</Typography>
             </Grid>
-            <Grid item xs={12} sm={6} sx={{ display: 'flex', justifyContent: ['flex-start', 'flex-end'] }}>
+            <Grid
+              sx={{ display: 'flex', justifyContent: ['flex-start', 'flex-end'] }}
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <div>
                 <Typography variant='h6' sx={{ mb: 6 }}>
                   Bill To:
@@ -254,7 +277,14 @@ const PreviewCard = ({ data }: Props) => {
 
         <CardContent sx={{ p: [`${theme.spacing(6)} !important`, `${theme.spacing(10)} !important`] }}>
           <Grid container>
-            <Grid item xs={12} sm={7} lg={9} sx={{ order: { sm: 1, xs: 2 } }}>
+            <Grid
+              sx={{ order: { sm: 1, xs: 2 } }}
+              size={{
+                xs: 12,
+                sm: 7,
+                lg: 9
+              }}
+            >
               <Box sx={{ mb: 2, display: 'flex', alignItems: 'center' }}>
                 <Typography sx={{ mr: 2, fontWeight: 500, color: 'text.secondary' }}>Salesperson:</Typography>
                 <Typography sx={{ color: 'text.secondary' }}>Tommy Shelby</Typography>
@@ -262,7 +292,14 @@ const PreviewCard = ({ data }: Props) => {
 
               <Typography sx={{ color: 'text.secondary' }}>Thanks for your business</Typography>
             </Grid>
-            <Grid item xs={12} sm={5} lg={3} sx={{ mb: { sm: 0, xs: 4 }, order: { sm: 2, xs: 1 } }}>
+            <Grid
+              sx={{ mb: { sm: 0, xs: 4 }, order: { sm: 2, xs: 1 } }}
+              size={{
+                xs: 12,
+                sm: 5,
+                lg: 3
+              }}
+            >
               <CalcWrapper>
                 <Typography sx={{ color: 'text.secondary' }}>Subtotal:</Typography>
                 <Typography sx={{ fontWeight: 500, color: 'text.secondary' }}>$1800</Typography>

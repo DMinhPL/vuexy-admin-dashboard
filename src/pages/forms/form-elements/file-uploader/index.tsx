@@ -40,7 +40,7 @@ const FileUploader = () => {
           }
           subtitle={<Typography sx={{ color: 'text.secondary' }}>Simple HTML5 drag-drop zone with React.js</Typography>}
         />
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Upload Multiple Files'
             code={{
@@ -51,7 +51,7 @@ const FileUploader = () => {
             <FileUploaderMultiple />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Upload Single Files'
             code={{
@@ -62,7 +62,7 @@ const FileUploader = () => {
             <FileUploaderSingle />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Upload Files with Restrictions'
             code={{

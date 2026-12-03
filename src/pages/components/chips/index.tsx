@@ -24,7 +24,12 @@ import * as source from 'src/views/components/chips/ChipsSourceCode'
 const Pagination = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Chip Variants'
           code={{
@@ -38,7 +43,12 @@ const Pagination = () => {
           <ChipsVariants />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Disabled Chips'
           code={{
@@ -52,7 +62,12 @@ const Pagination = () => {
           <ChipsDisabled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Colors'
           code={{
@@ -66,7 +81,12 @@ const Pagination = () => {
           <ChipsColors />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='onDelete'
           code={{
@@ -81,7 +101,12 @@ const Pagination = () => {
           <ChipsOnDelete />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Chip Sizes'
           code={{
@@ -95,7 +120,12 @@ const Pagination = () => {
           <ChipsSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Clickable Chip'
           code={{
@@ -110,7 +140,12 @@ const Pagination = () => {
           <ChipsClickable />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Chip with Avatar'
           code={{
@@ -124,7 +159,12 @@ const Pagination = () => {
           <ChipsAvatar />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Icon Chip'
           code={{
@@ -138,7 +178,7 @@ const Pagination = () => {
           <ChipsIcon />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Chips Array'
           code={{
@@ -150,7 +190,7 @@ const Pagination = () => {
           <ChipsArray />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Custom Light Chips'
           code={{
@@ -165,7 +205,7 @@ const Pagination = () => {
           <ChipsLight />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Custom Rounded'
           code={{

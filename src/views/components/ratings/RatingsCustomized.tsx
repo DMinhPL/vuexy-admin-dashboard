@@ -68,7 +68,16 @@ const RatingsCustomized = () => {
       </Box>
       <div>
         <Typography sx={{ fontWeight: 500 }}>Custom icon set</Typography>
-        <Rating name='customized-icons' defaultValue={2} max={4} IconContainerComponent={IconContainer} />
+        <Rating
+          name='customized-icons'
+          defaultValue={2}
+          max={4}
+          slotProps={{
+            icon: {
+              component: IconContainer
+            }
+          }}
+        />
       </div>
     </div>
   )

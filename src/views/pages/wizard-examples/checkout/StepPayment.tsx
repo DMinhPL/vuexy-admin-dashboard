@@ -66,7 +66,12 @@ const StepPayment = ({ handleNext }: { handleNext: () => void }) => {
 
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12} lg={8}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 8
+        }}
+      >
         <Alert severity='success' icon={<Icon icon='tabler:bookmarks' />} sx={{ mb: 4 }}>
           <AlertTitle>Back Offers</AlertTitle>
           <div>
@@ -87,19 +92,39 @@ const StepPayment = ({ handleNext }: { handleNext: () => void }) => {
             <Tab value='gc' label='Gift Card' />
           </TabList>
           <Grid container sx={{ mt: 6 }}>
-            <Grid item md={8} xs={12}>
+            <Grid
+              size={{
+                md: 8,
+                xs: 12
+              }}
+            >
               <TabPanel value='cc' sx={{ p: 0 }}>
                 <Grid container spacing={4}>
-                  <Grid item xs={12}>
+                  <Grid size={12}>
                     <CustomTextField fullWidth type='number' label='Card Number' placeholder='1356 3215 6548 7898' />
                   </Grid>
-                  <Grid item xs={12} sm={6}>
+                  <Grid
+                    size={{
+                      xs: 12,
+                      sm: 6
+                    }}
+                  >
                     <CustomTextField fullWidth label='Name' placeholder='John Doe' />
                   </Grid>
-                  <Grid item xs={6} sm={3}>
+                  <Grid
+                    size={{
+                      xs: 6,
+                      sm: 3
+                    }}
+                  >
                     <CustomTextField fullWidth label='Expiry Date' placeholder='MM/YY' />
                   </Grid>
-                  <Grid item xs={6} sm={3}>
+                  <Grid
+                    size={{
+                      xs: 6,
+                      sm: 3
+                    }}
+                  >
                     <CustomTextField
                       fullWidth
                       label='CVC'
@@ -117,10 +142,10 @@ const StepPayment = ({ handleNext }: { handleNext: () => void }) => {
                       }}
                     />
                   </Grid>
-                  <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(2)} !important` }}>
+                  <Grid sx={{ pt: theme => `${theme.spacing(2)} !important` }} size={12}>
                     <FormControlLabel control={<Switch defaultChecked />} label='Save Card for future billing?' />
                   </Grid>
-                  <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(2)} !important` }}>
+                  <Grid sx={{ pt: theme => `${theme.spacing(2)} !important` }} size={12}>
                     <Button variant='contained' sx={{ mr: 3.5 }} onClick={handleNext}>
                       Checkout
                     </Button>
@@ -142,13 +167,13 @@ const StepPayment = ({ handleNext }: { handleNext: () => void }) => {
               <TabPanel value='gc' sx={{ p: 0 }}>
                 <Typography sx={{ mb: 4, fontWeight: 500 }}>Enter Gift Card Details</Typography>
                 <Grid container spacing={4}>
-                  <Grid item xs={12}>
+                  <Grid size={12}>
                     <CustomTextField fullWidth type='number' label='Gift Card Number' placeholder='Gift Card Number' />
                   </Grid>
-                  <Grid item xs={12}>
+                  <Grid size={12}>
                     <CustomTextField fullWidth type='number' label='Gift Card Pin' placeholder='Gift Card Pin' />
                   </Grid>
-                  <Grid item xs={12}>
+                  <Grid size={12}>
                     <Button variant='contained' onClick={handleNext}>
                       Redeem Gift Card
                     </Button>
@@ -159,7 +184,12 @@ const StepPayment = ({ handleNext }: { handleNext: () => void }) => {
           </Grid>
         </TabContext>
       </Grid>
-      <Grid item xs={12} lg={4}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 4
+        }}
+      >
         <Box sx={{ borderRadius: 1, border: theme => `1px solid ${theme.palette.divider}` }}>
           <CardContent>
             <Typography sx={{ mb: 4 }} variant='h6'>

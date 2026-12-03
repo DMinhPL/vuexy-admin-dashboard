@@ -46,17 +46,32 @@ const StepAccountDetails = ({ handleNext }: { handleNext: () => void }) => {
       </Box>
 
       <Grid container spacing={5}>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <FormControl fullWidth>
             <CustomTextField fullWidth label='Username' placeholder='johndoe' />
           </FormControl>
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <FormControl fullWidth>
             <CustomTextField fullWidth type='email' label='Email' placeholder='john.doe@email.com' />
           </FormControl>
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField
             fullWidth
             label='Password'
@@ -74,7 +89,12 @@ const StepAccountDetails = ({ handleNext }: { handleNext: () => void }) => {
             }}
           />
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField
             fullWidth
             label='Confirm Password'
@@ -91,10 +111,10 @@ const StepAccountDetails = ({ handleNext }: { handleNext: () => void }) => {
             }}
           />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CustomTextField fullWidth label='Profile Link' placeholder='johndoe/profile' />
         </Grid>
-        <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(6)} !important` }}>
+        <Grid sx={{ pt: theme => `${theme.spacing(6)} !important` }} size={12}>
           <Box sx={{ display: 'flex', justifyContent: 'space-between' }}>
             <Button disabled variant='tonal' sx={{ '& svg': { mr: 2 } }}>
               <Icon fontSize='1.125rem' icon='tabler:arrow-left' />

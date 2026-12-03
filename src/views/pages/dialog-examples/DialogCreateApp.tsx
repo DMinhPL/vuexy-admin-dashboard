@@ -159,9 +159,10 @@ const DialogCreateApp = () => {
         scroll='body'
         maxWidth='md'
         onClose={handleClose}
-        onBackdropClick={handleClose}
-        TransitionComponent={Transition}
         sx={{ '& .MuiDialog-paper': { overflow: 'visible' } }}
+        slots={{
+          transition: Transition
+        }}
       >
         <DialogContent
           sx={{

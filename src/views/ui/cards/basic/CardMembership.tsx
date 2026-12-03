@@ -22,7 +22,12 @@ const CardMembership = () => {
   return (
     <Card>
       <Grid container spacing={6}>
-        <Grid item xs={12} sm={7}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 7
+          }}
+        >
           <CardContent sx={{ p: theme => `${theme.spacing(3.25, 5.75, 6.25)} !important` }}>
             <Typography variant='h5' sx={{ mb: 3.5 }}>
               Lifetime Membership
@@ -37,7 +42,12 @@ const CardMembership = () => {
               sx={{ mt: theme => `${theme.spacing(6.5)} !important`, mb: theme => `${theme.spacing(6.75)} !important` }}
             />
             <Grid container spacing={4}>
-              <Grid item xs={12} sm={5}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 5
+                }}
+              >
                 <StyledBox>
                   <Box
                     sx={{
@@ -56,7 +66,12 @@ const CardMembership = () => {
                   </Box>
                 </StyledBox>
               </Grid>
-              <Grid item xs={12} sm={7}>
+              <Grid
+                size={{
+                  xs: 12,
+                  sm: 7
+                }}
+              >
                 <Box
                   sx={{ mb: 6.75, display: 'flex', alignItems: 'center', '& svg': { color: 'primary.main', mr: 2.75 } }}
                 >
@@ -72,10 +87,11 @@ const CardMembership = () => {
           </CardContent>
         </Grid>
         <Grid
-          item
-          sm={5}
-          xs={12}
           sx={{ pt: ['0 !important', '1.5rem !important'], pl: ['1.5rem !important', '0 !important'] }}
+          size={{
+            sm: 5,
+            xs: 12
+          }}
         >
           <CardContent
             sx={{

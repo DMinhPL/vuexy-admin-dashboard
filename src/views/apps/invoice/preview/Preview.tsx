@@ -47,10 +47,22 @@ const InvoicePreview = ({ id }: InvoiceLayoutProps) => {
     return (
       <>
         <Grid container spacing={6}>
-          <Grid item xl={9} md={8} xs={12}>
+          <Grid
+            size={{
+              xl: 9,
+              md: 8,
+              xs: 12
+            }}
+          >
             <PreviewCard data={data} />
           </Grid>
-          <Grid item xl={3} md={4} xs={12}>
+          <Grid
+            size={{
+              xl: 3,
+              md: 4,
+              xs: 12
+            }}
+          >
             <PreviewActions
               id={id}
               toggleAddPaymentDrawer={toggleAddPaymentDrawer}
@@ -65,7 +77,7 @@ const InvoicePreview = ({ id }: InvoiceLayoutProps) => {
   } else if (error) {
     return (
       <Grid container spacing={6}>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Alert severity='error'>
             Invoice with the id: {id} does not exist. Please check the list of invoices:{' '}
             <Link href='/apps/invoice/list'>Invoice List</Link>

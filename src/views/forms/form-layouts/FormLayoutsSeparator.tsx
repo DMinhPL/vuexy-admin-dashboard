@@ -77,18 +77,33 @@ const FormLayoutsSeparator = () => {
       <form onSubmit={e => e.preventDefault()}>
         <CardContent>
           <Grid container spacing={5}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Typography variant='body2' sx={{ fontWeight: 600 }}>
                 1. Account Details
               </Typography>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth label='Username' placeholder='carterLeonard' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth type='email' label='Email' placeholder='carterleonard@gmail.com' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Password'
@@ -112,7 +127,12 @@ const FormLayoutsSeparator = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 value={values.password2}
@@ -136,21 +156,36 @@ const FormLayoutsSeparator = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Divider sx={{ mb: '0 !important' }} />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Typography variant='body2' sx={{ fontWeight: 600 }}>
                 2. Personal Info
               </Typography>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth label='First Name' placeholder='Leonard' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth label='Last Name' placeholder='Carter' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField select fullWidth label='Country' id='form-layouts-separator-select' defaultValue=''>
                 <MenuItem value='UK'>UK</MenuItem>
                 <MenuItem value='USA'>USA</MenuItem>
@@ -158,7 +193,12 @@ const FormLayoutsSeparator = () => {
                 <MenuItem value='Germany'>Germany</MenuItem>
               </CustomTextField>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 select
                 fullWidth
@@ -180,7 +220,12 @@ const FormLayoutsSeparator = () => {
                 <MenuItem value='Arabic'>Arabic</MenuItem>
               </CustomTextField>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <DatePicker
                 selected={date}
                 showYearDropdown
@@ -188,10 +233,15 @@ const FormLayoutsSeparator = () => {
                 placeholderText='MM-DD-YYYY'
                 customInput={<CustomInput />}
                 id='form-layouts-separator-date'
-                onChange={(date: Date) => setDate(date)}
+                onChange={(date: Date | null) => setDate(date)}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth type='number' label='Phone No.' placeholder='123-456-7890' />
             </Grid>
           </Grid>

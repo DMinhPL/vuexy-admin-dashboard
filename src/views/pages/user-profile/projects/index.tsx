@@ -49,7 +49,14 @@ const Projects = ({ data }: { data: ProjectsTabType[] }) => {
         Array.isArray(data) &&
         data.map((item, index) => {
           return (
-            <Grid key={index} item xs={12} md={6} lg={4}>
+            <Grid
+              key={index}
+              size={{
+                xs: 12,
+                md: 6,
+                lg: 4
+              }}
+            >
               <Card>
                 <CardHeader
                   avatar={<ProjectAvatar project={item} />}

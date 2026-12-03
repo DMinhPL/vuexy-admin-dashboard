@@ -134,7 +134,7 @@ const RowOptions = ({ id }: { id: number | string }) => {
           vertical: 'top',
           horizontal: 'right'
         }}
-        PaperProps={{ style: { minWidth: '8rem' } }}
+        slotProps={{ paper: { style: { minWidth: '8rem' } } }}
       >
         <MenuItem
           component={Link}
@@ -312,12 +312,19 @@ const UserList = ({ apiData }: InferGetStaticPropsType<typeof getStaticProps>) =
 
   return (
     <Grid container spacing={6.5}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         {apiData && (
           <Grid container spacing={6}>
             {apiData.statsHorizontalWithDetails.map((item: CardStatsHorizontalWithDetailsProps, index: number) => {
               return (
-                <Grid item xs={12} md={3} sm={6} key={index}>
+                <Grid
+                  key={index}
+                  size={{
+                    xs: 12,
+                    md: 3,
+                    sm: 6
+                  }}
+                >
                   <CardStatsHorizontalWithDetails {...item} />
                 </Grid>
               )
@@ -325,12 +332,17 @@ const UserList = ({ apiData }: InferGetStaticPropsType<typeof getStaticProps>) =
           </Grid>
         )}
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader title='Search Filters' />
           <CardContent>
             <Grid container spacing={6}>
-              <Grid item sm={4} xs={12}>
+              <Grid
+                size={{
+                  sm: 4,
+                  xs: 12
+                }}
+              >
                 <CustomTextField
                   select
                   fullWidth
@@ -349,7 +361,12 @@ const UserList = ({ apiData }: InferGetStaticPropsType<typeof getStaticProps>) =
                   <MenuItem value='subscriber'>Subscriber</MenuItem>
                 </CustomTextField>
               </Grid>
-              <Grid item sm={4} xs={12}>
+              <Grid
+                size={{
+                  sm: 4,
+                  xs: 12
+                }}
+              >
                 <CustomTextField
                   select
                   fullWidth
@@ -367,7 +384,12 @@ const UserList = ({ apiData }: InferGetStaticPropsType<typeof getStaticProps>) =
                   <MenuItem value='team'>Team</MenuItem>
                 </CustomTextField>
               </Grid>
-              <Grid item sm={4} xs={12}>
+              <Grid
+                size={{
+                  sm: 4,
+                  xs: 12
+                }}
+              >
                 <CustomTextField
                   select
                   fullWidth

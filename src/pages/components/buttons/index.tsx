@@ -24,7 +24,7 @@ import * as source from 'src/views/components/buttons/ButtonsSourceCode'
 const Buttons = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Contained'
           code={{
@@ -38,7 +38,7 @@ const Buttons = () => {
           <ButtonsContained />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Text'
           code={{
@@ -52,7 +52,7 @@ const Buttons = () => {
           <ButtonsText />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Outlined'
           code={{
@@ -66,7 +66,7 @@ const Buttons = () => {
           <ButtonsOutlined />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Tonal'
           code={{
@@ -80,7 +80,12 @@ const Buttons = () => {
           <ButtonsTonal />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Buttons With Icon and Label'
           code={{
@@ -95,7 +100,12 @@ const Buttons = () => {
           <ButtonsWithIconAndLabel />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Icon Buttons'
           code={{
@@ -110,7 +120,7 @@ const Buttons = () => {
           <ButtonsIcons />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Button Sizes'
           code={{
@@ -127,7 +137,7 @@ const Buttons = () => {
           <ButtonsSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Button Colors'
           code={{
@@ -141,7 +151,7 @@ const Buttons = () => {
           <ButtonsColors />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Customized Buttons'
           code={{
@@ -152,7 +162,7 @@ const Buttons = () => {
           <ButtonsCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Floating Action Button'
           code={{
@@ -167,7 +177,7 @@ const Buttons = () => {
           <ButtonsFab />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Floating Action Button Sizes'
           code={{

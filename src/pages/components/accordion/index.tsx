@@ -17,7 +17,12 @@ import * as source from 'src/views/components/accordion/AccordionSourceCode'
 const Accordion = () => {
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Simple Accordion'
           code={{
@@ -37,7 +42,12 @@ const Accordion = () => {
           <AccordionSimple />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Controlled Accordion'
           code={{
@@ -56,7 +66,12 @@ const Accordion = () => {
           <AccordionControlled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Customized Accordion'
           code={{
@@ -75,7 +90,12 @@ const Accordion = () => {
           <AccordionCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Additional Actions'
           code={{

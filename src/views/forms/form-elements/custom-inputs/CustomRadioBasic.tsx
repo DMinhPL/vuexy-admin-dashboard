@@ -50,7 +50,7 @@ const BasicCustomRadio = () => {
           selected={selected}
           name='custom-radios-basic'
           handleChange={handleChange}
-          gridProps={{ sm: 6, xs: 12 }}
+          gridProps={{ size: { sm: 6, xs: 12 } }}
         />
       ))}
     </Grid>

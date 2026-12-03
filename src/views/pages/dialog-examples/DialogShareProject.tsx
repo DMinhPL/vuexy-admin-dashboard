@@ -188,9 +188,10 @@ const DialogShareProject = () => {
         maxWidth='md'
         scroll='body'
         onClose={() => setShow(false)}
-        TransitionComponent={Transition}
-        onBackdropClick={() => setShow(false)}
         sx={{ '& .MuiDialog-paper': { overflow: 'visible' } }}
+        slots={{
+          transition: Transition
+        }}
       >
         <DialogContent
           sx={{
@@ -212,13 +213,13 @@ const DialogShareProject = () => {
             sx={{ mb: 6 }}
             id='add-members'
             options={options}
-            ListboxComponent={List}
+            slots={{ listbox: List }}
             getOptionLabel={option => option.name || ''}
             renderInput={params => (
               <CustomTextField {...params} label='Add Members' placeholder='Add project members...' />
             )}
-            renderOption={(props, option) => (
-              <ListItem {...props}>
+            renderOption={({ key, ...props }, option) => (
+              <ListItem key={key} {...props}>
                 <ListItemAvatar>
                   <Avatar src={`/images/avatars/${option.avatar}`} alt={option.name} sx={{ height: 28, width: 28 }} />
                 </ListItemAvatar>

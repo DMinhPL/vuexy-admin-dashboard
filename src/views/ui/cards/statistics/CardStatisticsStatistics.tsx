@@ -51,7 +51,13 @@ const data: DataType[] = [
 
 const renderStats = () => {
   return data.map((sale: DataType, index: number) => (
-    <Grid item xs={6} md={3} key={index}>
+    <Grid
+      key={index}
+      size={{
+        xs: 6,
+        md: 3
+      }}
+    >
       <Box key={index} sx={{ display: 'flex', alignItems: 'center' }}>
         <CustomAvatar skin='light' color={sale.color} sx={{ mr: 4, width: 42, height: 42 }}>
           <Icon icon={sale.icon} fontSize='1.5rem' />

@@ -1,5 +1,5 @@
 // ** JWT import
-import jwt from 'jsonwebtoken'
+import jwt from './fakeJwt'
 
 // ** Mock Adapter
 import mock from 'src/@fake-db/mock'
@@ -31,8 +31,8 @@ const users: UserDataType[] = [
 
 // ! These two secrets should be in .env file and not in any other file
 const jwtConfig = {
-  secret: process.env.NEXT_PUBLIC_JWT_SECRET,
-  expirationTime: process.env.NEXT_PUBLIC_JWT_EXPIRATION,
+  secret: process.env.NEXT_PUBLIC_JWT_SECRET || 'fake-jwt-secret',
+  expirationTime: process.env.NEXT_PUBLIC_JWT_EXPIRATION || '5m',
   refreshTokenSecret: process.env.NEXT_PUBLIC_JWT_REFRESH_TOKEN_SECRET
 }
 
@@ -118,51 +118,39 @@ mock.onGet('/auth/me').reply(config => {
   let response: ResponseType = [200, {}]
 
   // ** Checks if the token is valid or expired
-  jwt.verify(token, jwtConfig.secret as string, (err, decoded) => {
-    // ** If token is expired
-    if (err) {
-      // ** If onTokenExpiration === 'logout' then send 401 error
-      if (defaultAuthConfig.onTokenExpiration === 'logout') {
-        // ** 401 response will logout user from AuthContext file
-        response = [401, { error: { error: 'Invalid User' } }]
-      } else {
-        // ** If onTokenExpiration === 'refreshToken' then generate the new token
-        const oldTokenDecoded = jwt.decode(token, { complete: true })
+  const { error: err, payload: decoded } = jwt.verify(token, jwtConfig.secret as string)
 
-        // ** Get user id from old token
-        // @ts-ignore
-        const { id: userId } = oldTokenDecoded.payload
-
-        // ** Get user that matches id in token
-        const user = users.find(u => u.id === userId)
-
-        // ** Sign a new token
-        const accessToken = jwt.sign({ id: userId }, jwtConfig.secret as string, {
-          expiresIn: jwtConfig.expirationTime
-        })
-
-        // ** Set new token in localStorage
-        window.localStorage.setItem(defaultAuthConfig.storageTokenKeyName, accessToken)
-
-        const obj = { userData: { ...user, password: undefined } }
-
-        // ** return 200 with user data
-        response = [200, obj]
-      }
+  // ** If token is invalid or expired
+  if (err) {
+    // ** If onTokenExpiration === 'logout' then send 401 error
+    if (defaultAuthConfig.onTokenExpiration === 'logout' || !decoded) {
+      // ** 401 response will logout user from AuthContext file
+      response = [401, { error: { error: 'Invalid User' } }]
     } else {
-      // ** If token is valid do nothing
-      // @ts-ignore
+      // ** If onTokenExpiration === 'refreshToken' then generate the new token
       const userId = decoded.id
 
       // ** Get user that matches id in token
-      const userData = JSON.parse(JSON.stringify(users.find((u: UserDataType) => u.id === userId)))
+      const user = users.find(u => u.id === userId)
 
-      delete userData.password
+      // ** Sign a new token
+      const accessToken = jwt.sign({ id: userId }, jwtConfig.secret as string, {
+        expiresIn: jwtConfig.expirationTime
+      })
 
-      // ** return 200 with user data
-      response = [200, { userData }]
+      // ** Set new token in localStorage
+      window.localStorage.setItem(defaultAuthConfig.storageTokenKeyName, accessToken)
+
+      response = [200, { userData: { ...user, password: undefined } }]
     }
-  })
+  } else {
+    // ** Get user that matches id in token
+    const user = users.find((u: UserDataType) => u.id === decoded!.id)
+
+    response = user
+      ? [200, { userData: { ...user, password: undefined } }]
+      : [401, { error: { error: 'Invalid User' } }]
+  }
 
   return response
 })

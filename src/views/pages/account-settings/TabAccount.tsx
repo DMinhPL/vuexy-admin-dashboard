@@ -136,7 +136,7 @@ const TabAccount = () => {
   return (
     <Grid container spacing={6}>
       {/* Account Details Card */}
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader title='Profile Details' />
           <form>
@@ -165,7 +165,12 @@ const TabAccount = () => {
             <Divider />
             <CardContent>
               <Grid container spacing={5}>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     label='First Name'
@@ -174,7 +179,12 @@ const TabAccount = () => {
                     onChange={e => handleFormChange('firstName', e.target.value)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     label='Last Name'
@@ -183,7 +193,12 @@ const TabAccount = () => {
                     onChange={e => handleFormChange('lastName', e.target.value)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     type='email'
@@ -193,7 +208,12 @@ const TabAccount = () => {
                     onChange={e => handleFormChange('email', e.target.value)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     label='Organization'
@@ -202,7 +222,12 @@ const TabAccount = () => {
                     onChange={e => handleFormChange('organization', e.target.value)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     type='number'
@@ -213,7 +238,12 @@ const TabAccount = () => {
                     InputProps={{ startAdornment: <InputAdornment position='start'>US (+1)</InputAdornment> }}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     label='Address'
@@ -222,7 +252,12 @@ const TabAccount = () => {
                     onChange={e => handleFormChange('address', e.target.value)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     label='State'
@@ -231,7 +266,12 @@ const TabAccount = () => {
                     onChange={e => handleFormChange('state', e.target.value)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     type='number'
@@ -241,7 +281,12 @@ const TabAccount = () => {
                     onChange={e => handleFormChange('zipCode', e.target.value)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     select
                     fullWidth
@@ -259,7 +304,12 @@ const TabAccount = () => {
                     <MenuItem value='united-states'>United States</MenuItem>
                   </CustomTextField>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     select
                     fullWidth
@@ -277,7 +327,12 @@ const TabAccount = () => {
                     <MenuItem value='portuguese'>Portuguese</MenuItem>
                   </CustomTextField>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     select
                     fullWidth
@@ -307,7 +362,12 @@ const TabAccount = () => {
                     <MenuItem value='gmt-04-clp'>(GMT-04:00) Caracas, La Paz</MenuItem>
                   </CustomTextField>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     select
                     fullWidth
@@ -325,7 +385,7 @@ const TabAccount = () => {
                   </CustomTextField>
                 </Grid>
 
-                <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(6.5)} !important` }}>
+                <Grid sx={{ pt: theme => `${theme.spacing(6.5)} !important` }} size={12}>
                   <Button variant='contained' sx={{ mr: 4 }}>
                     Save Changes
                   </Button>
@@ -340,7 +400,7 @@ const TabAccount = () => {
       </Grid>
 
       {/* Delete Account Card */}
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader title='Delete Account' />
           <CardContent>

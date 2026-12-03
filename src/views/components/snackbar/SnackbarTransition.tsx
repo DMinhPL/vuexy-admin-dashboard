@@ -71,7 +71,9 @@ const SnackbarTransition = () => {
         message='I love snacks'
         autoHideDuration={3000}
         key={state.Transition.name}
-        TransitionComponent={state.Transition}
+        slots={{
+          transition: state.Transition
+        }}
       />
     </Fragment>
   )

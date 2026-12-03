@@ -19,7 +19,12 @@ import * as source from 'src/views/components/snackbar/SnackbarSourceCode'
 const Snackbar = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Simple Snackbar'
           code={{
@@ -33,7 +38,12 @@ const Snackbar = () => {
           <SnackbarSimple />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Alert Snackbar'
           code={{
@@ -47,7 +57,12 @@ const Snackbar = () => {
           <SnackbarAlert />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Positioned Snackbar'
           code={{
@@ -61,7 +76,12 @@ const Snackbar = () => {
           <SnackbarPositioned />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Consecutive Snackbars'
           code={{
@@ -73,7 +93,12 @@ const Snackbar = () => {
           <SnackbarConsecutive />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Change Transition'
           code={{
@@ -85,7 +110,12 @@ const Snackbar = () => {
           <SnackbarTransition />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Control Slide Direction'
           code={{

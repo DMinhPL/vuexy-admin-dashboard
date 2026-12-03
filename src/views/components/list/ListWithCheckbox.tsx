@@ -43,7 +43,9 @@ const ListWithCheckbox = () => {
               disableRipple
               onChange={handleToggle(0)}
               checked={checked.indexOf(0) !== -1}
-              inputProps={{ 'aria-labelledby': 'checkbox-list-label-0' }}
+              slotProps={{
+                input: { 'aria-labelledby': 'checkbox-list-label-0' }
+              }}
             />
           </ListItemSecondaryAction>
         </ListItemButton>
@@ -61,7 +63,9 @@ const ListWithCheckbox = () => {
               disableRipple
               onChange={handleToggle(1)}
               checked={checked.indexOf(1) !== -1}
-              inputProps={{ 'aria-labelledby': 'checkbox-list-label-1' }}
+              slotProps={{
+                input: { 'aria-labelledby': 'checkbox-list-label-1' }
+              }}
             />
           </ListItemSecondaryAction>
         </ListItemButton>
@@ -79,7 +83,9 @@ const ListWithCheckbox = () => {
               disableRipple
               onChange={handleToggle(2)}
               checked={checked.indexOf(2) !== -1}
-              inputProps={{ 'aria-labelledby': 'checkbox-list-label-2' }}
+              slotProps={{
+                input: { 'aria-labelledby': 'checkbox-list-label-2' }
+              }}
             />
           </ListItemSecondaryAction>
         </ListItemButton>

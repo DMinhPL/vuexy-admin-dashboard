@@ -18,7 +18,12 @@ import Icon from 'src/@core/components/icon'
 const StepPriceDetails = () => {
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField
           fullWidth
           type='number'
@@ -33,7 +38,12 @@ const StepPriceDetails = () => {
           }}
         />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField
           fullWidth
           type='number'
@@ -48,7 +58,12 @@ const StepPriceDetails = () => {
           }}
         />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField
           fullWidth
           type='number'
@@ -64,7 +79,12 @@ const StepPriceDetails = () => {
         />
       </Grid>
 
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField select fullWidth id='select-maintenance' label='Maintenance Period' defaultValue=''>
           <MenuItem value='Monthly'>Monthly</MenuItem>
           <MenuItem value='Quarterly'>Quarterly</MenuItem>
@@ -73,7 +93,12 @@ const StepPriceDetails = () => {
           <MenuItem value='Per Sqft.Monthly'>Per Sqft.Monthly</MenuItem>
         </CustomTextField>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField
           fullWidth
           type='number'
@@ -88,7 +113,12 @@ const StepPriceDetails = () => {
           }}
         />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField
           fullWidth
           type='number'
@@ -103,7 +133,12 @@ const StepPriceDetails = () => {
           }}
         />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <FormControl>
           <FormLabel id='price-radio' sx={{ fontSize: theme => theme.typography.body2.fontSize }}>
             Show Price As
@@ -114,7 +149,12 @@ const StepPriceDetails = () => {
           </RadioGroup>
         </FormControl>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <FormControl component='fieldset'>
           <FormLabel component='legend' sx={{ fontSize: theme => theme.typography.body2.fontSize }}>
             Price Includes
@@ -123,7 +163,7 @@ const StepPriceDetails = () => {
           <FormControlLabel control={<Checkbox />} label='Club Membership' />
         </FormControl>
       </Grid>
-      <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(2)} !important` }}>
+      <Grid sx={{ pt: theme => `${theme.spacing(2)} !important` }} size={12}>
         <FormControlLabel control={<Checkbox defaultChecked />} label='Stamp Duty & Registration charges excluded.' />
       </Grid>
     </Grid>

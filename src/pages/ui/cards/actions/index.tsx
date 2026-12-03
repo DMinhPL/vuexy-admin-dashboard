@@ -22,7 +22,7 @@ import CardActionCollapse from 'src/views/ui/cards/actions/CardActionCollapse'
 const CardActions = () => {
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader title='Card Actions' />
           <CardContent>
@@ -71,16 +71,36 @@ const CardActions = () => {
       </Grid>
 
       {/* Action Cards  */}
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardActionCollapse />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardActionRefresh />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardActionClose />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardActionAll />
       </Grid>
     </Grid>

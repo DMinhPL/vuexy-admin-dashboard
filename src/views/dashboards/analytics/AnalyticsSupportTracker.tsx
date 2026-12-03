@@ -148,7 +148,12 @@ const AnalyticsSupportTracker = () => {
       />
       <CardContent>
         <Grid container spacing={6}>
-          <Grid item xs={12} sm={5}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 5
+            }}
+          >
             <Typography variant='h1'>164</Typography>
             <Typography sx={{ mb: 6, color: 'text.secondary' }}>Total Tickets</Typography>
             {data.map((item: DataType, index: number) => (
@@ -173,7 +178,13 @@ const AnalyticsSupportTracker = () => {
               </Box>
             ))}
           </Grid>
-          <Grid item xs={12} sm={7} sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}
+            size={{
+              xs: 12,
+              sm: 7
+            }}
+          >
             <ReactApexcharts type='radialBar' height={325} options={options} series={[85]} />
           </Grid>
         </Grid>

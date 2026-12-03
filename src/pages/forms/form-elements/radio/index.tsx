@@ -21,7 +21,7 @@ import * as source from 'src/views/forms/form-elements/radio/RadioSourceCode'
 const Radios = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='RadioGroup'
           code={{
@@ -36,7 +36,7 @@ const Radios = () => {
           <RadioGroup />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Controlled and Uncontrolled'
           code={{
@@ -52,7 +52,12 @@ const Radios = () => {
           <RadioControlledUncontrolled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Standalone Radio Buttons'
           code={{
@@ -66,7 +71,12 @@ const Radios = () => {
           <RadioStandalone />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Colors'
           code={{
@@ -80,7 +90,12 @@ const Radios = () => {
           <RadioColor />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Sizes'
           code={{
@@ -94,7 +109,12 @@ const Radios = () => {
           <RadioSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Customized Radio'
           code={{
@@ -108,7 +128,12 @@ const Radios = () => {
           <RadioCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Label Placement'
           code={{
@@ -123,7 +148,12 @@ const Radios = () => {
           <RadioLabelPlacement />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Show Error'
           code={{

@@ -173,7 +173,12 @@ const StepperCustomHorizontal = () => {
       case 0:
         return (
           <Fragment>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Username'
@@ -182,7 +187,12 @@ const StepperCustomHorizontal = () => {
                 onChange={e => setUsername(e.target.value)}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 type='email'
@@ -192,7 +202,12 @@ const StepperCustomHorizontal = () => {
                 onChange={e => setEmail(e.target.value)}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Password'
@@ -216,7 +231,12 @@ const StepperCustomHorizontal = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 value={state.password2}
@@ -245,7 +265,12 @@ const StepperCustomHorizontal = () => {
       case 1:
         return (
           <Fragment key={step}>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='First Name'
@@ -254,7 +279,12 @@ const StepperCustomHorizontal = () => {
                 onChange={e => setFirstName(e.target.value)}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Last Name'
@@ -263,7 +293,12 @@ const StepperCustomHorizontal = () => {
                 onChange={e => setLastName(e.target.value)}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 select
                 fullWidth
@@ -280,7 +315,12 @@ const StepperCustomHorizontal = () => {
                 <MenuItem value='Germany'>Germany</MenuItem>
               </CustomTextField>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 select
                 fullWidth
@@ -306,7 +346,12 @@ const StepperCustomHorizontal = () => {
       case 2:
         return (
           <Fragment key={step}>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Twitter'
@@ -315,7 +360,12 @@ const StepperCustomHorizontal = () => {
                 placeholder='https://twitter.com/carterLeonard'
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Facebook'
@@ -324,7 +374,12 @@ const StepperCustomHorizontal = () => {
                 placeholder='https://facebook.com/carterLeonard'
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Google+'
@@ -333,7 +388,12 @@ const StepperCustomHorizontal = () => {
                 placeholder='https://plus.google.com/carterLeonard'
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='LinkedIn'
@@ -365,7 +425,7 @@ const StepperCustomHorizontal = () => {
       return (
         <form onSubmit={e => e.preventDefault()}>
           <Grid container spacing={5}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Typography variant='body2' sx={{ fontWeight: 600, color: 'text.primary' }}>
                 {steps[activeStep].title}
               </Typography>
@@ -374,7 +434,7 @@ const StepperCustomHorizontal = () => {
               </Typography>
             </Grid>
             {getStepContent(activeStep)}
-            <Grid item xs={12} sx={{ display: 'flex', justifyContent: 'space-between' }}>
+            <Grid sx={{ display: 'flex', justifyContent: 'space-between' }} size={12}>
               <Button variant='tonal' color='secondary' disabled={activeStep === 0} onClick={handleBack}>
                 Back
               </Button>
@@ -403,7 +463,11 @@ const StepperCustomHorizontal = () => {
 
               return (
                 <Step key={index}>
-                  <StepLabel StepIconComponent={StepperCustomDot}>
+                  <StepLabel
+                    slots={{
+                      stepIcon: StepperCustomDot
+                    }}
+                  >
                     <div className='step-label'>
                       <RenderAvatar
                         variant='rounded'

@@ -50,7 +50,12 @@ const PricingCTA = () => {
   return (
     <BoxWrapper>
       <Grid container spacing={5}>
-        <Grid item xs={12} md={8}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 8
+          }}
+        >
           <Typography variant='h3' sx={{ mb: 1.5, color: 'primary.main' }}>
             Still not convinced? Start with a 14-day FREE trial!
           </Typography>
@@ -59,7 +64,7 @@ const PricingCTA = () => {
           </Typography>
           <Button variant='contained'>Start 14-day FREE trial</Button>
         </Grid>
-        <GridStyled item xs={12} md={4}>
+        <GridStyled size={{ xs: 12, md: 4 }}>
           <Img alt='pricing-cta-avatar' src='/images/pages/girl-with-laptop.png' />
         </GridStyled>
       </Grid>

@@ -17,8 +17,8 @@ const AutocompleteCheckboxes = () => {
       id='autocomplete-checkboxes'
       getOptionLabel={option => option.title || ''}
       renderInput={params => <CustomTextField {...params} label='Checkboxes' placeholder='Favorites' />}
-      renderOption={(props, option, { selected }) => (
-        <li {...props}>
+      renderOption={({ key, ...props }, option, { selected }) => (
+        <li key={key} {...props}>
           <Checkbox checked={selected} sx={{ mr: 2 }} />
           {option.title}
         </li>

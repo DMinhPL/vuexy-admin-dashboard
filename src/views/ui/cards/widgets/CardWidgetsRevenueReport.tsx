@@ -234,9 +234,8 @@ const CardWidgetsRevenueReport = () => {
     <Card>
       <Grid container>
         <StyledGrid
-          item
-          sm={8}
-          xs={12}
+          size={{ xs: 12, sm: 8 }}
+
           sx={{
             '& .apexcharts-series[rel="1"]': { transform: 'translateY(-6px)' },
             '& .apexcharts-series[rel="2"]': { transform: 'translateY(-9px)' }
@@ -247,7 +246,12 @@ const CardWidgetsRevenueReport = () => {
             <ReactApexcharts type='bar' height={317} series={barSeries} options={barOptions} />
           </CardContent>
         </StyledGrid>
-        <Grid item xs={12} sm={4}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 4
+          }}
+        >
           <CardContent
             sx={{
               height: '100%',

@@ -103,23 +103,43 @@ const StepPersonalDetails = () => {
             name='custom-radios'
             icon={icons[index].icon}
             selected={selectedRadio}
-            gridProps={{ sm: 4, xs: 12 }}
+            gridProps={{ size: { sm: 4, xs: 12 } }}
             handleChange={handleRadioChange}
             iconProps={icons[index].iconProps}
           />
         ))}
       </Grid>
       <Grid container spacing={4}>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField fullWidth label='First Name' placeholder='John' />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField fullWidth label='Last Name' placeholder='Doe' />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField fullWidth label='Username' placeholder='john.doe' />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField
             fullWidth
             label='Password'
@@ -141,10 +161,20 @@ const StepPersonalDetails = () => {
             }}
           />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField fullWidth type='email' label='Email' placeholder='john.doe@email.com' />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField
             fullWidth
             label='Contact'

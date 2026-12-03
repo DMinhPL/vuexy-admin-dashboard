@@ -136,8 +136,8 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import subDays from 'date-fns/subDays'
-import addDays from 'date-fns/addDays'
+import { subDays } from 'date-fns'
+import { addDays } from 'date-fns'
 import DatePicker from 'react-datepicker'
 
 // ** Custom Component Imports
@@ -186,9 +186,9 @@ import { useState } from 'react'
 
 // ** MUI Imports
 import Box from '@mui/material/Box'
-import fr from 'date-fns/locale/fr'
-import ar from 'date-fns/locale/ar-SA'
-import en from 'date-fns/locale/en-US'
+import { fr } from 'date-fns/locale'
+import { arSA as ar } from 'date-fns/locale'
+import { enUS as en } from 'date-fns/locale'
 import { useTranslation } from 'react-i18next'
 import DatePicker, { registerLocale } from 'react-datepicker'
 
@@ -275,8 +275,8 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import subDays from 'date-fns/subDays'
-import addDays from 'date-fns/addDays'
+import { subDays } from 'date-fns'
+import { addDays } from 'date-fns'
 import DatePicker from 'react-datepicker'
 
 // ** Custom Component Imports
@@ -327,11 +327,11 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import addDays from 'date-fns/addDays'
-import subDays from 'date-fns/subDays'
-import setHours from 'date-fns/setHours'
+import { addDays } from 'date-fns'
+import { subDays } from 'date-fns'
+import { setHours } from 'date-fns'
 import DatePicker from 'react-datepicker'
-import setMinutes from 'date-fns/setMinutes'
+import { setMinutes } from 'date-fns'
 
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
@@ -577,8 +577,8 @@ import Box from '@mui/material/Box'
 import CustomTextField from 'src/@core/components/mui/text-field'
 
 // ** Third Party Imports
-import format from 'date-fns/format'
-import addDays from 'date-fns/addDays'
+import { format } from 'date-fns'
+import { addDays } from 'date-fns'
 import DatePicker from 'react-datepicker'
 
 const PickersRange = ({ popperPlacement }) => {
@@ -719,9 +719,9 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import addDays from 'date-fns/addDays'
-import setHours from 'date-fns/setHours'
-import setMinutes from 'date-fns/setMinutes'
+import { addDays } from 'date-fns'
+import { setHours } from 'date-fns'
+import { setMinutes } from 'date-fns'
 import DatePicker from 'react-datepicker'
 
 // ** Custom Component Imports
@@ -832,7 +832,7 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
@@ -840,7 +840,7 @@ import CustomInput from './PickersCustomInput'
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
 
-const PickersBasic = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersBasic = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [date, setDate] = useState<DateType>(new Date())
 
@@ -851,7 +851,7 @@ const PickersBasic = ({ popperPlacement }: { popperPlacement: ReactDatePickerPro
           selected={date}
           id='basic-input'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           placeholderText='Click to select a date'
           customInput={<CustomInput label='Basic' />}
         />
@@ -862,7 +862,7 @@ const PickersBasic = ({ popperPlacement }: { popperPlacement: ReactDatePickerPro
           selected={date}
           id='disabled-input'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           placeholderText='Click to select a date'
           customInput={<CustomInput label='Disabled' />}
         />
@@ -873,7 +873,7 @@ const PickersBasic = ({ popperPlacement }: { popperPlacement: ReactDatePickerPro
           selected={date}
           id='read-only-input'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           placeholderText='Click to select a date'
           customInput={<CustomInput readOnly label='Readonly' />}
         />
@@ -897,7 +897,7 @@ import Box from '@mui/material/Box'
 
 // ** Third Party Imports
 import toast from 'react-hot-toast'
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -905,7 +905,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersCallbacks = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersCallbacks = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [date, setDate] = useState<DateType>(new Date())
 
@@ -921,7 +921,7 @@ const PickersCallbacks = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           id='callback-open'
           dateFormat='MM/dd/yyyy'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           customInput={<CustomInput label='Open & Closed' />}
           onCalendarOpen={() => handlePickerCallback(Selected Date: {new Date(date || '').toLocaleDateString()})}
           onCalendarClose={() => handlePickerCallback(Selected Date: {new Date(date || '').toLocaleDateString()})}
@@ -932,7 +932,7 @@ const PickersCallbacks = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           selected={date}
           id='callback-blur'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           customInput={<CustomInput label='Blur' />}
           onBlur={() => handlePickerCallback('Picker Closed')}
         />
@@ -943,7 +943,7 @@ const PickersCallbacks = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           id='callback-change'
           popperPlacement={popperPlacement}
           customInput={<CustomInput label='onChange' />}
-          onChange={(date: Date) => {
+          onChange={(date: Date | null) => {
             setDate(date)
             handlePickerCallback(Selected Date: {new Date(date || '').toLocaleDateString()})
           }}
@@ -967,11 +967,11 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import addDays from 'date-fns/addDays'
-import subDays from 'date-fns/subDays'
-import setHours from 'date-fns/setHours'
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
-import setMinutes from 'date-fns/setMinutes'
+import { addDays } from 'date-fns'
+import { subDays } from 'date-fns'
+import { setHours } from 'date-fns'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
+import { setMinutes } from 'date-fns'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -979,7 +979,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [date, setDate] = useState<DateType>(new Date())
   const [dateExclude, setDateExclude] = useState<DateType>(new Date())
@@ -993,7 +993,7 @@ const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: ReactDate
           selected={date}
           id='include-dates'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           customInput={<CustomInput label='Include Dates' />}
           includeDates={[new Date(), addDays(new Date(), 1)]}
         />
@@ -1003,7 +1003,7 @@ const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: ReactDate
           id='exclude-dates'
           selected={dateExclude}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateExclude(date)}
+          onChange={(date: Date | null) => setDateExclude(date)}
           customInput={<CustomInput label='Exclude Dates' />}
           excludeDates={[subDays(new Date(), 1), subDays(new Date(), 2)]}
         />
@@ -1015,7 +1015,7 @@ const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: ReactDate
           id='include-time'
           dateFormat='MM/dd/yyyy h:mm aa'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setTime(date)}
+          onChange={(date: Date | null) => setTime(date)}
           customInput={<CustomInput label='Include Time' />}
           includeTimes={[
             setHours(setMinutes(new Date(), 0), 17),
@@ -1032,7 +1032,7 @@ const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: ReactDate
           selected={timeExclude}
           dateFormat='MM/dd/yyyy h:mm aa'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setTimeExclude(date)}
+          onChange={(date: Date | null) => setTimeExclude(date)}
           customInput={<CustomInput label='Exclude Time' />}
           excludeTimes={[
             setHours(setMinutes(new Date(), 0), 17),
@@ -1061,11 +1061,11 @@ import Box from '@mui/material/Box'
 
 // ** Third Party Imports
 import { Locale } from 'date-fns'
-import fr from 'date-fns/locale/fr'
-import ar from 'date-fns/locale/ar-SA'
-import en from 'date-fns/locale/en-US'
+import { fr } from 'date-fns/locale'
+import { arSA as ar } from 'date-fns/locale'
+import { enUS as en } from 'date-fns/locale'
 import { useTranslation } from 'react-i18next'
-import DatePicker, { registerLocale, ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { registerLocale, DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -1075,7 +1075,7 @@ import CustomInput from './PickersCustomInput'
 
 const langObj: { [key: string]: Locale } = { fr, ar, en }
 
-const PickersLocale = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersLocale = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [date, setDate] = useState<DateType>(new Date())
   const [time, setTime] = useState<DateType>(new Date())
@@ -1093,7 +1093,7 @@ const PickersLocale = ({ popperPlacement }: { popperPlacement: ReactDatePickerPr
           id='locale-picker'
           locale={i18n.language}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           customInput={<CustomInput label='Locale Dates' />}
         />
       </div>
@@ -1105,7 +1105,7 @@ const PickersLocale = ({ popperPlacement }: { popperPlacement: ReactDatePickerPr
           locale={i18n.language}
           dateFormat='MM/dd/yyyy h:mm aa'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setTime(date)}
+          onChange={(date: Date | null) => setTime(date)}
           customInput={<CustomInput label='Locale Time' />}
         />
       </div>
@@ -1127,9 +1127,9 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import subDays from 'date-fns/subDays'
-import addDays from 'date-fns/addDays'
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import { subDays } from 'date-fns'
+import { addDays } from 'date-fns'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -1137,7 +1137,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersCustomization = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersCustomization = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [dateFormat, setDateFormat] = useState<DateType>(new Date())
   const [dateHighlight, setDateHighlight] = useState<DateType>(new Date())
@@ -1150,7 +1150,7 @@ const PickersCustomization = ({ popperPlacement }: { popperPlacement: ReactDateP
           selected={dateFormat}
           dateFormat='MMMM d, yyyy'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateFormat(date)}
+          onChange={(date: Date | null) => setDateFormat(date)}
           customInput={<CustomInput label='Custom Date Format' />}
         />
       </div>
@@ -1159,7 +1159,7 @@ const PickersCustomization = ({ popperPlacement }: { popperPlacement: ReactDateP
           id='highlight-dates'
           selected={dateHighlight}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateHighlight(date)}
+          onChange={(date: Date | null) => setDateHighlight(date)}
           customInput={<CustomInput label='Highlight Dates' />}
           highlightDates={[subDays(new Date(), 7), addDays(new Date(), 7)]}
         />
@@ -1182,7 +1182,7 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -1193,7 +1193,7 @@ import CustomInput from './PickersCustomInput'
 const PickersMonthYearDropdowns = ({
   popperPlacement
 }: {
-  popperPlacement: ReactDatePickerProps['popperPlacement']
+  popperPlacement: DatePickerProps['popperPlacement']
 }) => {
   // ** States
   const [year, setYear] = useState<DateType>(new Date())
@@ -1209,7 +1209,7 @@ const PickersMonthYearDropdowns = ({
           id='month-dropdown'
           placeholderText='MM-DD-YYYY'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setMonth(date)}
+          onChange={(date: Date | null) => setMonth(date)}
           customInput={<CustomInput label='Month Dropdown' />}
         />
       </div>
@@ -1220,7 +1220,7 @@ const PickersMonthYearDropdowns = ({
           id='year-dropdown'
           placeholderText='MM-DD-YYYY'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setYear(date)}
+          onChange={(date: Date | null) => setYear(date)}
           customInput={<CustomInput label='Year Dropdown' />}
         />
       </div>
@@ -1232,7 +1232,7 @@ const PickersMonthYearDropdowns = ({
           id='month-year-dropdown'
           placeholderText='MM-DD-YYYY'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setMonthYear(date)}
+          onChange={(date: Date | null) => setMonthYear(date)}
           customInput={<CustomInput label='Month & Year Dropdown' />}
         />
       </div>
@@ -1254,7 +1254,7 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -1262,7 +1262,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersOptions = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [dateOpen, setDateOpen] = useState<DateType>(null)
   const [dateClear, setDateClear] = useState<DateType>(new Date())
@@ -1285,7 +1285,7 @@ const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerP
           selected={dateClear}
           popperPlacement={popperPlacement}
           customInput={<CustomInput label='Clear' />}
-          onChange={(date: Date) => setDateClear(date)}
+          onChange={(date: Date | null) => setDateClear(date)}
         />
       </div>
       <div>
@@ -1295,7 +1295,7 @@ const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerP
           id='picker-week-num'
           selected={dateWeekNum}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateWeekNum(date)}
+          onChange={(date: Date | null) => setDateWeekNum(date)}
           customInput={<CustomInput label='Week Numbers' />}
         />
       </div>
@@ -1305,7 +1305,7 @@ const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerP
           selected={dateFilter}
           filterDate={isWeekday}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateFilter(date)}
+          onChange={(date: Date | null) => setDateFilter(date)}
           customInput={<CustomInput label='Filter Dates' />}
         />
       </div>
@@ -1317,7 +1317,7 @@ const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerP
           id='picker-open-date'
           popperPlacement={popperPlacement}
           openToDate={new Date('1993/09/28')}
-          onChange={(date: Date) => setDateOpen(date)}
+          onChange={(date: Date | null) => setDateOpen(date)}
           customInput={<CustomInput label='Open To Date' />}
         />
       </div>
@@ -1327,7 +1327,7 @@ const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerP
           selected={dateTodayBtn}
           id='picker-date-today-btn'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateTodayBtn(date)}
+          onChange={(date: Date | null) => setDateTodayBtn(date)}
           customInput={<CustomInput label='Date Today Button' />}
         />
       </div>
@@ -1381,9 +1381,9 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import subDays from 'date-fns/subDays'
-import addDays from 'date-fns/addDays'
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import { subDays } from 'date-fns'
+import { addDays } from 'date-fns'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -1391,7 +1391,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersMinMax = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersMinMax = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [minDate, setMinDate] = useState<DateType>(new Date())
   const [maxDate, setMaxDate] = useState<DateType>(new Date())
@@ -1404,7 +1404,7 @@ const PickersMinMax = ({ popperPlacement }: { popperPlacement: ReactDatePickerPr
           selected={minDate}
           minDate={subDays(new Date(), 5)}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setMinDate(date)}
+          onChange={(date: Date | null) => setMinDate(date)}
           customInput={<CustomInput label='Min Date' />}
         />
       </div>
@@ -1414,7 +1414,7 @@ const PickersMinMax = ({ popperPlacement }: { popperPlacement: ReactDatePickerPr
           selected={maxDate}
           maxDate={addDays(new Date(), 5)}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setMaxDate(date)}
+          onChange={(date: Date | null) => setMaxDate(date)}
           customInput={<CustomInput label='Max Date' />}
         />
       </div>
@@ -1436,10 +1436,10 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import addDays from 'date-fns/addDays'
-import setHours from 'date-fns/setHours'
-import setMinutes from 'date-fns/setMinutes'
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import { addDays } from 'date-fns'
+import { setHours } from 'date-fns'
+import { setMinutes } from 'date-fns'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -1447,7 +1447,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersSpecificRange = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersSpecificRange = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [date, setDate] = useState<DateType>(new Date())
   const [time, setTime] = useState<DateType>(new Date())
@@ -1461,7 +1461,7 @@ const PickersSpecificRange = ({ popperPlacement }: { popperPlacement: ReactDateP
           minDate={new Date()}
           maxDate={addDays(new Date(), 5)}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           customInput={<CustomInput label='Specific Date Range' />}
         />
       </div>
@@ -1472,7 +1472,7 @@ const PickersSpecificRange = ({ popperPlacement }: { popperPlacement: ReactDateP
           id='specific-time'
           dateFormat='MM/dd/yyyy h:mm aa'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setTime(date)}
+          onChange={(date: Date | null) => setTime(date)}
           minTime={setHours(setMinutes(new Date(), 0), 17)}
           maxTime={setHours(setMinutes(new Date(), 30), 20)}
           customInput={<CustomInput label='Specific Time' />}
@@ -1496,7 +1496,7 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -1504,7 +1504,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersMonthYear = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersMonthYear = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [year, setYear] = useState<DateType>(new Date())
   const [month, setMonth] = useState<DateType>(new Date())
@@ -1519,7 +1519,7 @@ const PickersMonthYear = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           showMonthYearPicker
           dateFormat='MM/yyyy'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setMonth(date)}
+          onChange={(date: Date | null) => setMonth(date)}
           customInput={<CustomInput label='Month Picker' />}
         />
       </div>
@@ -1530,7 +1530,7 @@ const PickersMonthYear = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           id='year-picker'
           dateFormat='MM/yyyy'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setYear(date)}
+          onChange={(date: Date | null) => setYear(date)}
           customInput={<CustomInput label='Year Picker' />}
         />
       </div>
@@ -1541,7 +1541,7 @@ const PickersMonthYear = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           showQuarterYearPicker
           dateFormat='yyyy, QQQ'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setQuarter(date)}
+          onChange={(date: Date | null) => setQuarter(date)}
           customInput={<CustomInput label='Quarter Picker' />}
         />
       </div>
@@ -1566,9 +1566,9 @@ import Box from '@mui/material/Box'
 import CustomTextField from 'src/@core/components/mui/text-field'
 
 // ** Third Party Imports
-import format from 'date-fns/format'
-import addDays from 'date-fns/addDays'
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import { format } from 'date-fns'
+import { addDays } from 'date-fns'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -1579,7 +1579,7 @@ interface PickerProps {
   start: Date | number
 }
 
-const PickersRange = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersRange = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [startDate, setStartDate] = useState<DateType>(new Date())
   const [endDate, setEndDate] = useState<DateType>(addDays(new Date(), 15))
@@ -1662,7 +1662,7 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -1670,7 +1670,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersTime = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersTime = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [time, setTime] = useState<DateType>(new Date())
   const [dateTime, setDateTime] = useState<DateType>(new Date())
@@ -1686,7 +1686,7 @@ const PickersTime = ({ popperPlacement }: { popperPlacement: ReactDatePickerProp
           dateFormat='h:mm aa'
           id='time-only-picker'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setTime(date)}
+          onChange={(date: Date | null) => setTime(date)}
           customInput={<CustomInput label='Time Only' />}
         />
       </div>
@@ -1699,7 +1699,7 @@ const PickersTime = ({ popperPlacement }: { popperPlacement: ReactDatePickerProp
           id='date-time-picker'
           dateFormat='MM/dd/yyyy h:mm aa'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateTime(date)}
+          onChange={(date: Date | null) => setDateTime(date)}
           customInput={<CustomInput label='Date & Time' />}
         />
       </div>

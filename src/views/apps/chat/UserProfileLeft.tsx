@@ -192,7 +192,12 @@ const UserProfileLeft = (props: UserProfileLeftType) => {
                       <ListItemIcon sx={{ mr: 2, color: 'text.primary' }}>
                         <Icon icon='tabler:message-dots' />
                       </ListItemIcon>
-                      <ListItemText primary='Two-step Verification' primaryTypographyProps={{ variant: 'body1' }} />
+                      <ListItemText
+                        primary='Two-step Verification'
+                        slotProps={{
+                          primary: { variant: 'body1' }
+                        }}
+                      />
                     </ListItemButton>
                   </ListItem>
                   <ListItem disablePadding secondaryAction={<Switch defaultChecked />}>
@@ -200,7 +205,12 @@ const UserProfileLeft = (props: UserProfileLeftType) => {
                       <ListItemIcon sx={{ mr: 2, color: 'text.primary' }}>
                         <Icon icon='tabler:bell' />
                       </ListItemIcon>
-                      <ListItemText primary='Notification' primaryTypographyProps={{ variant: 'body1' }} />
+                      <ListItemText
+                        primary='Notification'
+                        slotProps={{
+                          primary: { variant: 'body1' }
+                        }}
+                      />
                     </ListItemButton>
                   </ListItem>
                   <ListItem disablePadding>
@@ -208,7 +218,12 @@ const UserProfileLeft = (props: UserProfileLeftType) => {
                       <ListItemIcon sx={{ mr: 2, color: 'text.primary' }}>
                         <Icon icon='tabler:user-plus' />
                       </ListItemIcon>
-                      <ListItemText primary='Invite Friends' primaryTypographyProps={{ variant: 'body1' }} />
+                      <ListItemText
+                        primary='Invite Friends'
+                        slotProps={{
+                          primary: { variant: 'body1' }
+                        }}
+                      />
                     </ListItemButton>
                   </ListItem>
                   <ListItem disablePadding>
@@ -216,7 +231,12 @@ const UserProfileLeft = (props: UserProfileLeftType) => {
                       <ListItemIcon sx={{ mr: 2, color: 'text.primary' }}>
                         <Icon icon='tabler:trash' />
                       </ListItemIcon>
-                      <ListItemText primary='Delete Account' primaryTypographyProps={{ variant: 'body1' }} />
+                      <ListItemText
+                        primary='Delete Account'
+                        slotProps={{
+                          primary: { variant: 'body1' }
+                        }}
+                      />
                     </ListItemButton>
                   </ListItem>
                 </List>

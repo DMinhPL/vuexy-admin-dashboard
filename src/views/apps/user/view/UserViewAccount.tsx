@@ -41,10 +41,10 @@ const Timeline = styled(MuiTimeline)<TimelineProps>({
 const UserViewAccount = ({ invoiceData }: Props) => {
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <UsersProjectListTable />
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader
             title='User Activity Timeline'
@@ -184,7 +184,7 @@ const UserViewAccount = ({ invoiceData }: Props) => {
         </Card>
       </Grid>
 
-      <Grid item xs={12}>
+      <Grid size={12}>
         <UsersInvoiceListTable invoiceData={invoiceData} />
       </Grid>
     </Grid>

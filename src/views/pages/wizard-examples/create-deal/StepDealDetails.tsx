@@ -17,7 +17,7 @@ import CustomChip from 'src/@core/components/mui/chip'
 import CustomTextField from 'src/@core/components/mui/text-field'
 
 // ** Third Party Imports
-import format from 'date-fns/format'
+import { format } from 'date-fns'
 import DatePicker from 'react-datepicker'
 
 // ** Types
@@ -68,13 +68,28 @@ const StepDealDetails = () => {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CustomTextField fullWidth label='Deal Title' placeholder='Black Friday sale, 25% off' />
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CustomTextField fullWidth label='Deal Code' placeholder='25PEROFF' />
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CustomTextField
           fullWidth
           multiline
@@ -84,7 +99,12 @@ const StepDealDetails = () => {
           placeholder='To sell or distribute something as a business deal'
         />
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CustomTextField
           select
           fullWidth
@@ -114,7 +134,12 @@ const StepDealDetails = () => {
           <MenuItem value='any'>Cart needs one or more of the selected Downloads</MenuItem>
         </CustomTextField>
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <DatePicker
           selectsRange
           endDate={endDate}
@@ -128,7 +153,12 @@ const StepDealDetails = () => {
           }
         />
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <FormControl component='fieldset'>
           <FormLabel
             component='legend'

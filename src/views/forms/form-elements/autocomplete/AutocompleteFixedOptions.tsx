@@ -34,11 +34,11 @@ const AutocompleteFixedOptions = () => {
       onChange={(event, newValue) => {
         setValue([...fixedOptions, ...newValue.filter(option => fixedOptions.indexOf(option) === -1)])
       }}
-      renderTags={(tagValue, getTagProps) =>
+      renderValue={(tagValue, getItemProps) =>
         tagValue.map((option, index) => (
           <Chip
             label={option.title}
-            {...(getTagProps({ index }) as {})}
+            {...(getItemProps({ index }) as {})}
             disabled={fixedOptions.indexOf(option) !== -1}
             key={index}
           />

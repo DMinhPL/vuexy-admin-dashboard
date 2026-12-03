@@ -49,7 +49,7 @@ const BasicCustomCheckbox = () => {
           selected={selected}
           handleChange={handleChange}
           name='custom-checkbox-basic'
-          gridProps={{ sm: 6, xs: 12 }}
+          gridProps={{ size: { sm: 6, xs: 12 } }}
         />
       ))}
     </Grid>
@@ -112,7 +112,7 @@ const CustomCheckboxWithImages = () => {
           selected={selected}
           name='custom-checkbox-img'
           handleChange={handleChange}
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
         />
       ))}
     </Grid>
@@ -185,7 +185,7 @@ const CustomCheckboxWithIcons = () => {
           icon={icons[index].icon}
           handleChange={handleChange}
           name='custom-checkbox-icons'
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
           iconProps={icons[index].iconProps}
         />
       ))}
@@ -248,7 +248,7 @@ const BasicCustomRadio = () => {
           selected={selected}
           name='custom-radios-basic'
           handleChange={handleChange}
-          gridProps={{ sm: 6, xs: 12 }}
+          gridProps={{ size: { sm: 6, xs: 12 } }}
         />
       ))}
     </Grid>
@@ -320,7 +320,7 @@ const CustomRadioWithIcons = () => {
           icon={icons[index].icon}
           name='custom-radios-icons'
           handleChange={handleChange}
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
           iconProps={icons[index].iconProps}
         />
       ))}
@@ -383,7 +383,7 @@ const CustomRadioWithImages = () => {
           selected={selected}
           name='custom-radios-img'
           handleChange={handleChange}
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
         />
       ))}
     </Grid>
@@ -449,7 +449,7 @@ const BasicCustomCheckbox = () => {
           selected={selected}
           handleChange={handleChange}
           name='custom-checkbox-basic'
-          gridProps={{ sm: 6, xs: 12 }}
+          gridProps={{ size: { sm: 6, xs: 12 } }}
         />
       ))}
     </Grid>
@@ -530,7 +530,7 @@ const CustomCheckboxWithIcons = () => {
           icon={icons[index].icon}
           handleChange={handleChange}
           name='custom-checkbox-icons'
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
           iconProps={icons[index].iconProps}
         />
       ))}
@@ -597,7 +597,7 @@ const CustomCheckboxWithImages = () => {
           selected={selected}
           name='custom-checkbox-img'
           handleChange={handleChange}
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
         />
       ))}
     </Grid>
@@ -678,7 +678,7 @@ const CustomRadioWithIcons = () => {
           icon={icons[index].icon}
           name='custom-radios-icons'
           handleChange={handleChange}
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
           iconProps={icons[index].iconProps}
         />
       ))}
@@ -745,7 +745,7 @@ const BasicCustomRadio = () => {
           selected={selected}
           name='custom-radios-basic'
           handleChange={handleChange}
-          gridProps={{ sm: 6, xs: 12 }}
+          gridProps={{ size: { sm: 6, xs: 12 } }}
         />
       ))}
     </Grid>
@@ -811,7 +811,7 @@ const CustomRadioWithImages = () => {
           selected={selected}
           name='custom-radios-img'
           handleChange={handleChange}
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
         />
       ))}
     </Grid>

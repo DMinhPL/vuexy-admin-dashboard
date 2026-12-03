@@ -99,9 +99,10 @@ const DialogReferEarn = () => {
         maxWidth='md'
         scroll='body'
         onClose={() => setShow(false)}
-        TransitionComponent={Transition}
-        onBackdropClick={() => setShow(false)}
         sx={{ '& .MuiDialog-paper': { overflow: 'visible' } }}
+        slots={{
+          transition: Transition
+        }}
       >
         <DialogContent
           sx={{
@@ -122,7 +123,12 @@ const DialogReferEarn = () => {
             </Typography>
           </Box>
           <Grid container spacing={6} sx={{ mt: 4, textAlign: 'center' }}>
-            <Grid item md={4} xs={12}>
+            <Grid
+              size={{
+                md: 4,
+                xs: 12
+              }}
+            >
               <Box sx={{ display: 'flex', alignItems: 'center', flexDirection: 'column' }}>
                 <CustomAvatar
                   skin='light'
@@ -138,7 +144,12 @@ const DialogReferEarn = () => {
                 <Typography sx={{ color: 'text.secondary' }}>Send your referral link to your friend</Typography>
               </Box>
             </Grid>
-            <Grid item md={4} xs={12}>
+            <Grid
+              size={{
+                md: 4,
+                xs: 12
+              }}
+            >
               <Box sx={{ display: 'flex', alignItems: 'center', flexDirection: 'column' }}>
                 <CustomAvatar
                   skin='light'
@@ -154,7 +165,12 @@ const DialogReferEarn = () => {
                 <Typography sx={{ color: 'text.secondary' }}>Let them register to our services</Typography>
               </Box>
             </Grid>
-            <Grid item md={4} xs={12}>
+            <Grid
+              size={{
+                md: 4,
+                xs: 12
+              }}
+            >
               <Box sx={{ display: 'flex', alignItems: 'center', flexDirection: 'column' }}>
                 <CustomAvatar
                   skin='light'

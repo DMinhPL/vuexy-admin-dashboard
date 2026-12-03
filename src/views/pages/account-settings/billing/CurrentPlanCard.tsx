@@ -79,7 +79,12 @@ const CurrentPlanCard = ({ data }: { data: PricingPlanType[] }) => {
         <CardHeader title='Current Plan' />
         <CardContent>
           <Grid container spacing={6}>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <Box sx={{ mb: 4 }}>
                 <Typography sx={{ mb: 1.5, fontWeight: 500 }}>Your Current Plan is Basic</Typography>
                 <Typography sx={{ color: 'text.secondary' }}>A simple start for everyone</Typography>
@@ -98,7 +103,12 @@ const CurrentPlanCard = ({ data }: { data: PricingPlanType[] }) => {
                 <Typography sx={{ color: 'text.secondary' }}>Standard plan for small to medium businesses</Typography>
               </div>
             </Grid>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <Alert severity='warning' icon={false} sx={{ mb: 4 }}>
                 <AlertTitle sx={{ fontWeight: 500 }}>We need your attention!</AlertTitle>
                 Your plan requires update
@@ -115,7 +125,7 @@ const CurrentPlanCard = ({ data }: { data: PricingPlanType[] }) => {
                 </Typography>
               </div>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Box sx={{ gap: 4, display: 'flex', flexWrap: 'wrap' }}>
                 <Button variant='contained' onClick={() => setOpenPricingDialog(true)}>
                   Upgrade Plan
@@ -212,7 +222,6 @@ const CurrentPlanCard = ({ data }: { data: PricingPlanType[] }) => {
         maxWidth='lg'
         open={openPricingDialog}
         onClose={() => setOpenPricingDialog(false)}
-        onBackdropClick={() => setOpenPricingDialog(false)}
         sx={{ '& .MuiDialog-paper': { overflow: 'visible' } }}
       >
         <DialogContent

@@ -48,7 +48,7 @@ const CardHorizontalRatings = () => {
   return (
     <Card>
       <Grid container spacing={6}>
-        <StyledGrid1 item xs={12} md={6} lg={7}>
+        <StyledGrid1 size={{ xs: 12, md: 6, lg: 7 }}>
           <CardContent>
             <Typography variant='h5' sx={{ mb: 2 }}>
               Stumptown Roasters
@@ -67,7 +67,7 @@ const CardHorizontalRatings = () => {
             <Button>Reviews</Button>
           </CardActions>
         </StyledGrid1>
-        <StyledGrid2 item xs={12} md={6} lg={5}>
+        <StyledGrid2 size={{ xs: 12, md: 6, lg: 5 }}>
           <CardContent sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <Img alt='Stumptown Roasters' src='/images/cards/analog-clock.jpg' />
           </CardContent>

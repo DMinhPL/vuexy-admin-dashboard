@@ -46,18 +46,19 @@ const CardMobile = () => {
   return (
     <Card>
       <Grid container spacing={6}>
-        <StyledGrid item md={5} xs={12}>
+        <StyledGrid size={{ xs: 12, md: 5 }}>
           <CardContent sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <img width={137} height={176} alt='Apple iPhone 11 Pro' src='/images/cards/iPhone-11-pro.png' />
           </CardContent>
         </StyledGrid>
         <Grid
-          item
-          xs={12}
-          md={7}
           sx={{
             pt: ['0 !important', '0 !important', '1.5rem !important'],
             pl: ['1.5rem !important', '1.5rem !important', '0 !important']
+          }}
+          size={{
+            xs: 12,
+            md: 7
           }}
         >
           <CardContent>
@@ -95,8 +96,10 @@ const CardMobile = () => {
                 id='long-menu'
                 anchorEl={anchorEl}
                 onClose={handleClose}
-                MenuListProps={{
-                  'aria-labelledby': 'long-button'
+                slotProps={{
+                  list: {
+                    'aria-labelledby': 'long-button'
+                  }
                 }}
               >
                 <MenuItem onClick={handleClose}>

@@ -42,7 +42,7 @@ const Editors = () => {
           }
           subtitle={<Typography sx={{ color: 'text.secondary' }}>A Wysiwyg Built on ReactJS and DraftJS</Typography>}
         />
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             sx={{ overflow: 'visible' }}
             title='Controlled Wysiwyg Editor'
@@ -54,7 +54,7 @@ const Editors = () => {
             <EditorControlled />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             sx={{ overflow: 'visible' }}
             title='Uncontrolled Wysiwyg Editor'

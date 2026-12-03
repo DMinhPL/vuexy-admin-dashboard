@@ -78,9 +78,10 @@ const DialogEditUserInfo = () => {
         maxWidth='md'
         scroll='body'
         onClose={() => setShow(false)}
-        TransitionComponent={Transition}
-        onBackdropClick={() => setShow(false)}
         sx={{ '& .MuiDialog-paper': { overflow: 'visible' } }}
+        slots={{
+          transition: Transition
+        }}
       >
         <DialogContent
           sx={{
@@ -101,16 +102,31 @@ const DialogEditUserInfo = () => {
             </Typography>
           </Box>
           <Grid container spacing={6}>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField fullWidth defaultValue='Oliver' label='First Name' placeholder='John' />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField fullWidth defaultValue='Queen' label='Last Name' placeholder='Doe' />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField fullWidth defaultValue='oliverQueen' label='Username' placeholder='johnDoe' />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Billing Email'
@@ -118,7 +134,12 @@ const DialogEditUserInfo = () => {
                 defaultValue='oliverQueen@email.com'
               />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField select defaultValue='Status' fullWidth id='status-select' label='Status'>
                 <MenuItem value='Status'>Status</MenuItem>
                 <MenuItem value='Active'>Active</MenuItem>
@@ -126,13 +147,28 @@ const DialogEditUserInfo = () => {
                 <MenuItem value='Suspended'>Suspended</MenuItem>
               </CustomTextField>
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField fullWidth label='Tax ID' placeholder='Tax-7490' defaultValue='Tax-8894' />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField fullWidth label='Contact' placeholder='+ 123 456 7890' defaultValue='+1 609 933 4422' />
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField
                 select
                 fullWidth
@@ -157,7 +193,12 @@ const DialogEditUserInfo = () => {
                 <MenuItem value='Hindi'>Hindi</MenuItem>
               </CustomTextField>
             </Grid>
-            <Grid item sm={6} xs={12}>
+            <Grid
+              size={{
+                sm: 6,
+                xs: 12
+              }}
+            >
               <CustomTextField
                 select
                 fullWidth
@@ -174,7 +215,7 @@ const DialogEditUserInfo = () => {
                 <MenuItem value='US'>US</MenuItem>
               </CustomTextField>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <FormControlLabel
                 control={<Switch defaultChecked />}
                 label='Make this default shipping address'

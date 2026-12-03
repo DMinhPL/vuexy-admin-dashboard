@@ -154,8 +154,10 @@ function EnhancedTableHead(props: EnhancedTableProps) {
           <Checkbox
             onChange={onSelectAllClick}
             checked={rowCount > 0 && numSelected === rowCount}
-            inputProps={{ 'aria-label': 'select all desserts' }}
             indeterminate={numSelected > 0 && numSelected < rowCount}
+            slotProps={{
+              input: { 'aria-label': 'select all desserts' }
+            }}
           />
         </TableCell>
         {headCells.map(headCell => (
@@ -304,7 +306,12 @@ const EnhancedTable = () => {
                     onClick={event => handleClick(event, row.name)}
                   >
                     <TableCell padding='checkbox'>
-                      <Checkbox checked={isItemSelected} inputProps={{ 'aria-labelledby': labelId }} />
+                      <Checkbox
+                        checked={isItemSelected}
+                        slotProps={{
+                          input: { 'aria-labelledby': labelId }
+                        }}
+                      />
                     </TableCell>
                     <TableCell component='th' id={labelId} scope='row' padding='none'>
                       {row.name}

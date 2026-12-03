@@ -42,7 +42,13 @@ const ReactHotToasts = () => {
           </Typography>
         }
       />
-      <Grid item xs={12} sm={6} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 4
+        }}
+      >
         <CardSnippet
           title=''
           code={{
@@ -53,7 +59,13 @@ const ReactHotToasts = () => {
           <ToastBlank />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 4
+        }}
+      >
         <CardSnippet
           title=''
           code={{
@@ -64,7 +76,13 @@ const ReactHotToasts = () => {
           <ToastMultiLine />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 4
+        }}
+      >
         <CardSnippet
           title=''
           code={{
@@ -75,7 +93,13 @@ const ReactHotToasts = () => {
           <ToastSuccess />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 4
+        }}
+      >
         <CardSnippet
           title=''
           code={{
@@ -86,7 +110,13 @@ const ReactHotToasts = () => {
           <ToastError />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 4
+        }}
+      >
         <CardSnippet
           title=''
           code={{
@@ -97,7 +127,13 @@ const ReactHotToasts = () => {
           <ToastPromise />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 4
+        }}
+      >
         <CardSnippet
           title=''
           code={{
@@ -108,7 +144,13 @@ const ReactHotToasts = () => {
           <ToastEmoji />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 4
+        }}
+      >
         <CardSnippet
           title=''
           code={{
@@ -119,7 +161,13 @@ const ReactHotToasts = () => {
           <ToastThemed />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 4
+        }}
+      >
         <CardSnippet
           title=''
           code={{
@@ -130,7 +178,13 @@ const ReactHotToasts = () => {
           <ToastCustom />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} sm={6} md={4}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6,
+          md: 4
+        }}
+      >
         <CardSnippet
           title=''
           code={{

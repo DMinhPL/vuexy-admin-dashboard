@@ -30,7 +30,7 @@ import * as source from 'src/views/forms/form-elements/autocomplete/Autocomplete
 const Autocomplete = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Custom'
           code={{
@@ -47,7 +47,7 @@ const Autocomplete = () => {
           <AutocompleteCustom />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Variants'
           code={{
@@ -63,7 +63,7 @@ const Autocomplete = () => {
           <AutocompleteVariants />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Controlled and Uncontrolled'
           code={{
@@ -78,7 +78,7 @@ const Autocomplete = () => {
           <AutocompleteControlledUncontrolled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Autocomplete Props'
           code={{
@@ -92,7 +92,12 @@ const Autocomplete = () => {
           <AutocompleteProps />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Country Select'
           code={{
@@ -104,7 +109,12 @@ const Autocomplete = () => {
           <AutocompleteCountry />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Free Solo'
           code={{
@@ -118,7 +128,12 @@ const Autocomplete = () => {
           <AutocompleteFreeSolo />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Creatable'
           code={{
@@ -130,7 +145,12 @@ const Autocomplete = () => {
           <AutocompleteCreatable />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Grouped'
           code={{
@@ -144,7 +164,12 @@ const Autocomplete = () => {
           <AutocompleteGrouped />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Disabled Options'
           code={{
@@ -158,7 +183,12 @@ const Autocomplete = () => {
           <AutocompleteDisabledOptions />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Asynchronous Request'
           code={{
@@ -170,7 +200,7 @@ const Autocomplete = () => {
           <AutocompleteAsynchronousRequest />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Multiple Values'
           code={{
@@ -184,7 +214,12 @@ const Autocomplete = () => {
           <AutocompleteMultipleValues />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Fixed Options'
           code={{
@@ -196,7 +231,12 @@ const Autocomplete = () => {
           <AutocompleteFixedOptions />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Checkboxes'
           code={{
@@ -210,7 +250,12 @@ const Autocomplete = () => {
           <AutocompleteCheckboxes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Limit Tags'
           code={{
@@ -224,7 +269,12 @@ const Autocomplete = () => {
           <AutocompleteLimitTags />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Medium Size'
           code={{
@@ -238,7 +288,12 @@ const Autocomplete = () => {
           <AutocompleteMediumSize />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Custom Input'
           code={{
@@ -252,7 +307,12 @@ const Autocomplete = () => {
           <AutocompleteCustomInput />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Custom Filter'
           code={{

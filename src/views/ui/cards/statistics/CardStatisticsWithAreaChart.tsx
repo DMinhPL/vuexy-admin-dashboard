@@ -10,7 +10,14 @@ import CardStatsWithAreaChart from 'src/@core/components/card-statistics/card-st
 const CardStatisticsWithAreaChart = ({ data }: { data: CardStatsWithAreaChartProps[] }) => {
   const renderData = data
     ? data.map((item: CardStatsWithAreaChartProps, index: number) => (
-        <Grid item xs={12} sm={6} md={3} key={index}>
+        <Grid
+          key={index}
+          size={{
+            xs: 12,
+            sm: 6,
+            md: 3
+          }}
+        >
           <CardStatsWithAreaChart {...item} />
         </Grid>
       ))

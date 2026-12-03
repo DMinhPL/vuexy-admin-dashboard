@@ -65,7 +65,7 @@ const CustomCheckboxWithIcons = () => {
           icon={icons[index].icon}
           handleChange={handleChange}
           name='custom-checkbox-icons'
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
           iconProps={icons[index].iconProps}
         />
       ))}

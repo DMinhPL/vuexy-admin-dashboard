@@ -59,8 +59,10 @@ const SnackbarControlSlideDirection = () => {
         onClose={handleClose}
         message='I love snacks'
         autoHideDuration={3000}
-        TransitionComponent={transition}
         key={transition ? transition.name : ''}
+        slots={{
+          transition: transition
+        }}
       />
     </Fragment>
   )

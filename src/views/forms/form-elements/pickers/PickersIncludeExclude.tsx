@@ -5,11 +5,11 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import addDays from 'date-fns/addDays'
-import subDays from 'date-fns/subDays'
-import setHours from 'date-fns/setHours'
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
-import setMinutes from 'date-fns/setMinutes'
+import { addDays } from 'date-fns'
+import { subDays } from 'date-fns'
+import { setHours } from 'date-fns'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
+import { setMinutes } from 'date-fns'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -17,7 +17,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [date, setDate] = useState<DateType>(new Date())
   const [dateExclude, setDateExclude] = useState<DateType>(new Date())
@@ -31,7 +31,7 @@ const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: ReactDate
           selected={date}
           id='include-dates'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           customInput={<CustomInput label='Include Dates' />}
           includeDates={[new Date(), addDays(new Date(), 1)]}
         />
@@ -41,7 +41,7 @@ const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: ReactDate
           id='exclude-dates'
           selected={dateExclude}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateExclude(date)}
+          onChange={(date: Date | null) => setDateExclude(date)}
           customInput={<CustomInput label='Exclude Dates' />}
           excludeDates={[subDays(new Date(), 1), subDays(new Date(), 2)]}
         />
@@ -53,7 +53,7 @@ const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: ReactDate
           id='include-time'
           dateFormat='MM/dd/yyyy h:mm aa'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setTime(date)}
+          onChange={(date: Date | null) => setTime(date)}
           customInput={<CustomInput label='Include Time' />}
           includeTimes={[
             setHours(setMinutes(new Date(), 0), 17),
@@ -70,7 +70,7 @@ const PickersIncludeExclude = ({ popperPlacement }: { popperPlacement: ReactDate
           selected={timeExclude}
           dateFormat='MM/dd/yyyy h:mm aa'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setTimeExclude(date)}
+          onChange={(date: Date | null) => setTimeExclude(date)}
           customInput={<CustomInput label='Exclude Time' />}
           excludeTimes={[
             setHours(setMinutes(new Date(), 0), 17),

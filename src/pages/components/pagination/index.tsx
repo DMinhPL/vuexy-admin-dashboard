@@ -32,7 +32,12 @@ const GridContainer = styled(Grid)<GridProps>(({ theme }) => ({
 const Pagination = () => {
   return (
     <GridContainer container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Simple Pagination'
           code={{
@@ -47,7 +52,12 @@ const Pagination = () => {
           <PaginationSimple />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Outlined Pagination'
           code={{
@@ -61,7 +71,12 @@ const Pagination = () => {
           <PaginationOutlined />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Disabled Pagination'
           code={{
@@ -75,7 +90,12 @@ const Pagination = () => {
           <PaginationDisabled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Rounded Pagination'
           code={{
@@ -89,7 +109,12 @@ const Pagination = () => {
           <PaginationRounded />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Sizes'
           code={{
@@ -103,7 +128,12 @@ const Pagination = () => {
           <PaginationSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Buttons'
           code={{
@@ -119,7 +149,7 @@ const Pagination = () => {
           <PaginationButtons />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Controlled Pagination'
           code={{
@@ -133,7 +163,7 @@ const Pagination = () => {
           <PaginationControlled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Pagination Ranges'
           code={{

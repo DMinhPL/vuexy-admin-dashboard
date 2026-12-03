@@ -33,7 +33,7 @@ const OptionsWrapper = styled(Box)<BoxProps>(() => ({
 const EditActions = ({ id, toggleSendInvoiceDrawer, toggleAddPaymentDrawer }: Props) => {
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardContent>
             <Button fullWidth variant='contained' onClick={toggleSendInvoiceDrawer} sx={{ mb: 2, '& svg': { mr: 2 } }}>
@@ -56,7 +56,7 @@ const EditActions = ({ id, toggleSendInvoiceDrawer, toggleAddPaymentDrawer }: Pr
         </Card>
       </Grid>
 
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CustomTextField
           select
           fullWidth

@@ -32,7 +32,13 @@ const InvoiceAdd = ({ apiClientData, invoiceNumber }: InferGetStaticPropsType<ty
   return (
     <DatePickerWrapper sx={{ '& .react-datepicker-wrapper': { width: 'auto' } }}>
       <Grid container spacing={6}>
-        <Grid item xl={9} md={8} xs={12}>
+        <Grid
+          size={{
+            xl: 9,
+            md: 8,
+            xs: 12
+          }}
+        >
           <AddCard
             clients={clients}
             invoiceNumber={invoiceNumber}
@@ -41,7 +47,13 @@ const InvoiceAdd = ({ apiClientData, invoiceNumber }: InferGetStaticPropsType<ty
             toggleAddCustomerDrawer={toggleAddCustomerDrawer}
           />
         </Grid>
-        <Grid item xl={3} md={4} xs={12}>
+        <Grid
+          size={{
+            xl: 3,
+            md: 4,
+            xs: 12
+          }}
+        >
           <AddActions />
         </Grid>
       </Grid>

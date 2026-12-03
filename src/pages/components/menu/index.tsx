@@ -20,7 +20,12 @@ import * as source from 'src/views/components/menu/MenuSourceCode'
 const Menus = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Simple Menu'
           code={{
@@ -35,7 +40,12 @@ const Menus = () => {
           <MenuBasic />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Selected Menu'
           code={{
@@ -50,7 +60,12 @@ const Menus = () => {
           <MenuSelected />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='MenuList Composition'
           code={{
@@ -65,7 +80,12 @@ const Menus = () => {
           <MenuComposition />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Customized Menu'
           code={{
@@ -79,7 +99,12 @@ const Menus = () => {
           <MenuCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Max Height Menu'
           code={{
@@ -88,12 +113,17 @@ const Menus = () => {
           }}
         >
           <Typography sx={{ mb: 4 }}>
-            Use <code>PaperProps</code> prop and use <code>style</code> property to set the height of the menu.
+            Use <code>slotProps.paper</code> prop and use <code>style</code> property to set the height of the menu.
           </Typography>
           <MenuMaxHeight />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Change Transition'
           code={{
@@ -107,7 +137,7 @@ const Menus = () => {
           <MenuTransition />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Context Menu'
           code={{

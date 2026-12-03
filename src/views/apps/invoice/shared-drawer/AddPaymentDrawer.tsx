@@ -66,7 +66,7 @@ const EditInvoiceDrawer = ({ open, toggle }: Props) => {
             color: 'text.primary',
             backgroundColor: 'action.selected',
             '&:hover': {
-              backgroundColor: theme => `rgba(${theme.palette.customColors.main}, 0.16)`
+              backgroundColor: theme => `rgba(${theme.palette.customColors.mainRgb}, 0.16)`
             }
           }}
         >
@@ -99,7 +99,7 @@ const EditInvoiceDrawer = ({ open, toggle }: Props) => {
               selected={date}
               id='invoice-payment-date'
               customInput={<CustomInput />}
-              onChange={(date: Date) => setDate(date)}
+              onChange={(date: Date | null) => setDate(date)}
             />
           </DatePickerWrapper>
         </Box>

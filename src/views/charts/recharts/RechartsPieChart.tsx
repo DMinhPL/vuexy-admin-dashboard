@@ -6,19 +6,10 @@ import Typography from '@mui/material/Typography'
 import CardContent from '@mui/material/CardContent'
 
 // ** Third Party Imports
-import { Tooltip, PieChart, Pie, Cell, ResponsiveContainer } from 'recharts'
+import { Tooltip, PieChart, Pie, Cell, ResponsiveContainer, PieLabelRenderProps } from 'recharts'
 
 // ** Icon Imports
 import Icon from 'src/@core/components/icon'
-
-interface LabelProp {
-  cx: number
-  cy: number
-  percent: number
-  midAngle: number
-  innerRadius: number
-  outerRadius: number
-}
 
 const data = [
   { name: 'R&D', value: 50, color: '#00d4bd' },
@@ -28,9 +19,14 @@ const data = [
 ]
 
 const RADIAN = Math.PI / 180
-const renderCustomizedLabel = (props: LabelProp) => {
-  // ** Props
-  const { cx, cy, midAngle, innerRadius, outerRadius, percent } = props
+const renderCustomizedLabel = (props: PieLabelRenderProps) => {
+  // ** Props (recharts v3 types these loosely, so coerce to numbers)
+  const cx = Number(props.cx)
+  const cy = Number(props.cy)
+  const midAngle = Number(props.midAngle ?? 0)
+  const innerRadius = Number(props.innerRadius)
+  const outerRadius = Number(props.outerRadius)
+  const percent = Number(props.percent ?? 0)
 
   const radius = innerRadius + (outerRadius - innerRadius) * 0.5
   const x = cx + radius * Math.cos(-midAngle * RADIAN)
@@ -49,7 +45,9 @@ const RechartsPieChart = () => {
       <CardHeader
         title='Expense Ratio'
         subheader='Spending on various categories'
-        subheaderTypographyProps={{ sx: { color: theme => `${theme.palette.text.disabled} !important` } }}
+        slotProps={{
+          subheader: { sx: { color: theme => `${theme.palette.text.disabled} !important` } }
+        }}
       />
       <CardContent>
         <Box sx={{ height: 350 }}>

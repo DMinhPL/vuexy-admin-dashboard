@@ -74,7 +74,7 @@ const Icons = () => {
   const renderIconGrids = () => {
     return icons.map((icon, index) => {
       return (
-        <Grid item key={index}>
+        <Grid key={index}>
           <Tooltip arrow title={icon} placement='top'>
             <Card>
               <CardContent sx={{ display: 'flex', p: theme => `${theme.spacing(5)} !important` }}>
@@ -99,12 +99,12 @@ const Icons = () => {
         }
         subtitle={<Typography sx={{ color: 'text.secondary' }}>Modern unified SVG framework</Typography>}
       />
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Grid container spacing={6}>
           {renderIconGrids()}
         </Grid>
       </Grid>
-      <Grid item xs={12} sx={{ textAlign: 'center' }}>
+      <Grid sx={{ textAlign: 'center' }} size={12}>
         <Button
           target='_blank'
           rel='noreferrer'

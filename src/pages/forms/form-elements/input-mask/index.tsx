@@ -40,7 +40,7 @@ const InputMask = () => {
             <Typography sx={{ color: 'text.secondary' }}>Format input text content when you are typing</Typography>
           }
         />
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Input Masks'
             code={{

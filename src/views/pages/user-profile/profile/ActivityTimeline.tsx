@@ -35,7 +35,6 @@ const ActivityTimeline = () => {
       <CardHeader
         title='Activity Timeline'
         sx={{ '& .MuiCardHeader-avatar': { mr: 3 } }}
-        titleTypographyProps={{ sx: { color: 'text.primary' } }}
         avatar={<Icon fontSize='1.25rem' icon='tabler:list-details' />}
         action={
           <OptionsMenu
@@ -43,6 +42,9 @@ const ActivityTimeline = () => {
             options={['Share timeline', 'Suggest edits', { divider: true }, 'Report bug']}
           />
         }
+        slotProps={{
+          title: { sx: { color: 'text.primary' } }
+        }}
       />
       <CardContent>
         <Timeline>

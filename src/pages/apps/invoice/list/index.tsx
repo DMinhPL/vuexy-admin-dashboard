@@ -22,7 +22,7 @@ import { DataGrid, GridColDef, GridRowId } from '@mui/x-data-grid'
 import Icon from 'src/@core/components/icon'
 
 // ** Third Party Imports
-import format from 'date-fns/format'
+import { format } from 'date-fns'
 import DatePicker from 'react-datepicker'
 
 // ** Store & Actions Imports
@@ -307,12 +307,17 @@ const InvoiceList = () => {
   return (
     <DatePickerWrapper>
       <Grid container spacing={6}>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card>
             <CardHeader title='Filters' />
             <CardContent>
               <Grid container spacing={6}>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     select
                     fullWidth
@@ -328,7 +333,12 @@ const InvoiceList = () => {
                     <MenuItem value='sent'>Sent</MenuItem>
                   </CustomTextField>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <DatePicker
                     isClearable
                     selectsRange
@@ -354,7 +364,7 @@ const InvoiceList = () => {
             </CardContent>
           </Card>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card>
             <TableHeader value={value} selectedRows={selectedRows} handleFilter={handleFilter} />
             <DataGrid
@@ -368,7 +378,13 @@ const InvoiceList = () => {
               pageSizeOptions={[10, 25, 50]}
               paginationModel={paginationModel}
               onPaginationModelChange={setPaginationModel}
-              onRowSelectionModelChange={rows => setSelectedRows(rows)}
+              onRowSelectionModelChange={model =>
+                setSelectedRows(
+                  model.type === 'include'
+                    ? Array.from(model.ids)
+                    : store.data.map((row: InvoiceType) => row.id).filter((id: GridRowId) => !model.ids.has(id))
+                )
+              }
             />
           </Card>
         </Grid>

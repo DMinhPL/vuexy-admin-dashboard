@@ -23,7 +23,12 @@ import * as source from 'src/views/forms/form-elements/text-field/TextFieldSourc
 const TextFields = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Custom'
           code={{
@@ -37,7 +42,12 @@ const TextFields = () => {
           <TextFieldCustom />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Variants'
           code={{
@@ -52,7 +62,7 @@ const TextFields = () => {
           <TextFieldVariant />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Form Props'
           code={{
@@ -68,7 +78,12 @@ const TextFields = () => {
           <TextFieldFormProps />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Controlled and Uncontrolled'
           code={{
@@ -83,7 +98,12 @@ const TextFields = () => {
           <TextFieldControlledUncontrolled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Sizes'
           code={{
@@ -97,7 +117,7 @@ const TextFields = () => {
           <TextFieldSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Color'
           code={{
@@ -112,7 +132,7 @@ const TextFields = () => {
           <TextFieldColor />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Icons'
           code={{
@@ -124,7 +144,7 @@ const TextFields = () => {
           <TextFieldIcons />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Input Adornment'
           code={{
@@ -139,7 +159,7 @@ const TextFields = () => {
           <TextFieldInputAdornment />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Layout'
           code={{
@@ -158,7 +178,7 @@ const TextFields = () => {
           <TextFieldLayout />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Validation'
           code={{

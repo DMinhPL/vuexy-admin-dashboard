@@ -90,7 +90,7 @@ const FormValidationSchema = () => {
       <CardContent>
         <form onSubmit={handleSubmit(onSubmit)}>
           <Grid container spacing={5}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Controller
                 name='firstName'
                 control={control}
@@ -109,7 +109,7 @@ const FormValidationSchema = () => {
                 )}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Controller
                 name='lastName'
                 control={control}
@@ -128,7 +128,7 @@ const FormValidationSchema = () => {
                 )}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Controller
                 name='email'
                 control={control}
@@ -148,7 +148,7 @@ const FormValidationSchema = () => {
                 )}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Controller
                 name='password'
                 control={control}
@@ -182,7 +182,7 @@ const FormValidationSchema = () => {
               />
             </Grid>
 
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Button type='submit' variant='contained'>
                 Submit
               </Button>

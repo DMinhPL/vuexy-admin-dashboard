@@ -71,7 +71,7 @@ const ChartJS = () => {
           }
           subtitle={<Typography sx={{ color: 'text.secondary' }}>React wrapper for Chart.js</Typography>}
         />
-        <Grid item xs={12}>
+        <Grid size={12}>
           <ChartjsLineChart
             white={whiteColor}
             labelColor={labelColor}
@@ -82,10 +82,20 @@ const ChartJS = () => {
             warning={lineChartWarning}
           />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <ChartjsRadarChart labelColor={labelColor} legendColor={legendColor} borderColor={borderColor} />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <ChartjsPolarAreaChart
             yellow={yellowColor}
             info={polarChartInfo}
@@ -96,7 +106,7 @@ const ChartJS = () => {
             warning={polarChartWarning}
           />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <ChartjsBubbleChart
             yellow={yellowColor}
             primary={primaryColor}
@@ -104,7 +114,7 @@ const ChartJS = () => {
             borderColor={borderColor}
           />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <ChartjsScatterChart
             primary={primaryColor}
             labelColor={labelColor}
@@ -114,7 +124,7 @@ const ChartJS = () => {
             warning={scatterChartWarning}
           />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <ChartjsAreaChart
             white={whiteColor}
             blue={areaChartBlue}
@@ -125,10 +135,20 @@ const ChartJS = () => {
             greyLight={areaChartGreyLight}
           />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <ChartjsBarChart yellow={barChartYellow} labelColor={labelColor} borderColor={borderColor} />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <ChartjsHorizontalBarChart
             labelColor={labelColor}
             info={horizontalBarInfo}

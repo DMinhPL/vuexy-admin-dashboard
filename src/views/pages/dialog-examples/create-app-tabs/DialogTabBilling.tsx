@@ -47,12 +47,12 @@ const TabBilling = () => {
 
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12} sx={{ pt: theme => ['0 !important', `${theme.spacing(6)} !important`] }}>
+      <Grid sx={{ pt: theme => ['0 !important', `${theme.spacing(6)} !important`] }} size={12}>
         <CardWrapper sx={{ '& .rccs': { m: '0 auto', display: { xs: 'none', sm: 'block' } } }}>
           <Cards cvc={cvc} focused={focus} expiry={expiry} name={name} number={cardNumber} />
         </CardWrapper>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CustomTextField
           fullWidth
           name='number'
@@ -65,7 +65,12 @@ const TabBilling = () => {
           onFocus={e => setFocus(e.target.name as Focused)}
         />
       </Grid>
-      <Grid item xs={12} sm={6}>
+      <Grid
+        size={{
+          xs: 12,
+          sm: 6
+        }}
+      >
         <CustomTextField
           fullWidth
           name='name'
@@ -78,7 +83,12 @@ const TabBilling = () => {
           onFocus={e => setFocus(e.target.name as Focused)}
         />
       </Grid>
-      <Grid item xs={6} sm={3}>
+      <Grid
+        size={{
+          xs: 6,
+          sm: 3
+        }}
+      >
         <CustomTextField
           fullWidth
           name='expiry'
@@ -91,7 +101,12 @@ const TabBilling = () => {
           onFocus={e => setFocus(e.target.name as Focused)}
         />
       </Grid>
-      <Grid item xs={6} sm={3}>
+      <Grid
+        size={{
+          xs: 6,
+          sm: 3
+        }}
+      >
         <CustomTextField
           fullWidth
           name='cvc'
@@ -104,7 +119,7 @@ const TabBilling = () => {
           placeholder={Payment.fns.cardType(cardNumber) === 'amex' ? '1234' : '123'}
         />
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <FormControlLabel
           control={<Switch defaultChecked />}
           label='Save Card for future billing?'

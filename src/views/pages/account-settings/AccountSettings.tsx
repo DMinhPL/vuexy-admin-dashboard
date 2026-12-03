@@ -89,10 +89,10 @@ const AccountSettings = ({ tab, apiPricingPlanData }: { tab: string; apiPricingP
 
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <TabContext value={activeTab}>
           <Grid container spacing={6}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <TabList
                 variant='scrollable'
                 scrollButtons='auto'
@@ -146,7 +146,7 @@ const AccountSettings = ({ tab, apiPricingPlanData }: { tab: string; apiPricingP
                 />
               </TabList>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               {isLoading ? (
                 <Box sx={{ mt: 6, display: 'flex', alignItems: 'center', flexDirection: 'column' }}>
                   <CircularProgress sx={{ mb: 4 }} />

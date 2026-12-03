@@ -94,7 +94,7 @@ const columns: GridColDef[] = [
     minWidth: 120,
     headerName: 'Date',
     field: 'start_date',
-    valueGetter: params => new Date(params.value),
+    valueGetter: value => new Date(value),
     renderCell: (params: GridRenderCellParams) => (
       <Typography variant='body2' sx={{ color: 'text.primary' }}>
         {params.row.start_date}
@@ -176,6 +176,7 @@ const TableColumns = () => {
         columns={columns}
         pageSizeOptions={[7, 10, 25, 50]}
         paginationModel={paginationModel}
+        showToolbar
         slots={{ toolbar: QuickSearchToolbar }}
         onPaginationModelChange={setPaginationModel}
         rows={filteredData.length ? filteredData : data}

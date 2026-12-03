@@ -121,7 +121,7 @@ const StepDealType = () => {
   return (
     <>
       <Grid container sx={{ mb: 6 }} spacing={4}>
-        <Grid item xs={12} sx={{ mb: 2 }}>
+        <Grid sx={{ mb: 2 }} size={12}>
           <ImgWrapper>
             <img width={650} alt='illustration' src={`/images/pages/create-deal-type-${theme.palette.mode}.png`} />
           </ImgWrapper>
@@ -133,14 +133,19 @@ const StepDealType = () => {
             icon={icons[index].icon}
             selected={selectedRadio}
             name='custom-radios-deal'
-            gridProps={{ sm: 4, xs: 12 }}
+            gridProps={{ size: { sm: 4, xs: 12 } }}
             handleChange={handleRadioChange}
             iconProps={icons[index].iconProps}
           />
         ))}
       </Grid>
       <Grid container spacing={4}>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField
             fullWidth
             type='number'
@@ -149,7 +154,12 @@ const StepDealType = () => {
             helperText='Enter the discount percentage. 10 = 10%'
           />
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField
             select
             fullWidth

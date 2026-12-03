@@ -27,7 +27,7 @@ const OptionsWrapper = styled(Box)<BoxProps>(() => ({
 const AddActions = () => {
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardContent>
             <Button fullWidth variant='contained' sx={{ mb: 2, '& svg': { mr: 2 } }}>
@@ -50,7 +50,7 @@ const AddActions = () => {
           </CardContent>
         </Card>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CustomTextField
           select
           fullWidth

@@ -15,7 +15,12 @@ import * as source from 'src/views/components/timeline/TimelineSourceCode'
 const TreeView = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Timeline Filled'
           code={{
@@ -26,7 +31,12 @@ const TreeView = () => {
           <TimelineFilled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Timeline Outlined'
           code={{
@@ -37,7 +47,7 @@ const TreeView = () => {
           <TimelineOutlined />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Timeline Center With Icons'
           code={{

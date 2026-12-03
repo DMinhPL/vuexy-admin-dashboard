@@ -24,14 +24,29 @@ const StepPersonalDetails = ({ handleNext, handlePrev }: { [key: string]: () => 
       </Box>
 
       <Grid container spacing={5}>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField fullWidth placeholder='john' label='First Name' />
         </Grid>
 
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField fullWidth label='Last Name' placeholder='Doe' />
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField
             fullWidth
             label='Mobile'
@@ -41,21 +56,36 @@ const StepPersonalDetails = ({ handleNext, handlePrev }: { [key: string]: () => 
             }}
           />
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField fullWidth type='number' label='Pincode' placeholder='689421' />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <FormControl fullWidth>
             <CustomTextField fullWidth label='Address' placeholder='7777, Mendez Plains, Florida' />
           </FormControl>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CustomTextField fullWidth label='Landmark' placeholder='Mendez Plains' />
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField fullWidth label='City' placeholder='Miami' />
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField select fullWidth label='State' defaultValue='New York'>
             <MenuItem value='New York'>New York</MenuItem>
             <MenuItem value='California'>California</MenuItem>
@@ -64,7 +94,7 @@ const StepPersonalDetails = ({ handleNext, handlePrev }: { [key: string]: () => 
             <MenuItem value='Texas'>Texas</MenuItem>
           </CustomTextField>
         </Grid>
-        <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(6)} !important` }}>
+        <Grid sx={{ pt: theme => `${theme.spacing(6)} !important` }} size={12}>
           <Box sx={{ display: 'flex', justifyContent: 'space-between' }}>
             <Button color='secondary' variant='tonal' onClick={handlePrev} sx={{ '& svg': { mr: 2 } }}>
               <Icon fontSize='1.125rem' icon='tabler:arrow-left' />

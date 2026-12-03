@@ -33,7 +33,11 @@ const AutocompleteCreatable = () => {
       sx={{ width: 250 }}
       options={top100Films}
       id='autocomplete-free-solo-with-text'
-      renderOption={(props, option) => <li {...props}>{option.title}</li>}
+      renderOption={({ key, ...props }, option) => (
+        <li key={key} {...props}>
+          {option.title}
+        </li>
+      )}
       renderInput={params => <CustomTextField {...params} label='Free solo with text demo' />}
       getOptionLabel={option => {
         if (typeof option === 'string') {

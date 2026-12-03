@@ -18,68 +18,110 @@ const TypographyTexts = () => {
       <CardHeader title='Texts' />
       <CardContent>
         <Grid container spacing={6}>
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>subtitle1</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='subtitle1' sx={{ mb: 2 }}>
               Cupcake ipsum dolor sit amet chocolate bar pastry sesame snaps.
             </Typography>
             <Typography variant='body2'>font-size: 16px / line-height: 28px / font-weight: 400</Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>subtitle2</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='subtitle2' sx={{ mb: 2 }}>
               Cupcake ipsum dolor sit amet chocolate bar pastry sesame snaps.
             </Typography>
             <Typography variant='body2'>font-size: 14px / line-height: 18px / font-weight: 500</Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>body1</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography sx={{ mb: 2 }}>Cupcake ipsum dolor sit amet chocolate bar pastry sesame snaps.</Typography>
             <Typography variant='body2'>font-size: 15px / line-height: 22px / font-weight: 400</Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>body2</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='body2' sx={{ mb: 2 }}>
               Cupcake ipsum dolor sit amet chocolate bar pastry sesame snaps.
             </Typography>
             <Typography variant='body2'>font-size: 13px / line-height: 20px / font-weight: 400</Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>button</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='button'>Button Text</Typography>
             <Typography variant='body2' sx={{ mt: 2 }}>
               font-size: 15px / line-height: 18px / font-weight: 500 / letter-spacing: 0.43px
             </Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>caption</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='caption'>Cupcake ipsum dolor sit amet chocolate bar pastry sesame snaps.</Typography>
             <Typography variant='body2' sx={{ mt: 2 }}>
               font-size: 11px / line-height: 14px / font-weight: 400
             </Typography>
           </DemoGrid>
 
-          <Grid item xs={12} sm={2} sx={{ display: 'flex', alignItems: 'center' }}>
+          <Grid
+            sx={{ display: 'flex', alignItems: 'center' }}
+            size={{
+              xs: 12,
+              sm: 2
+            }}
+          >
             <Typography>overline</Typography>
           </Grid>
-          <DemoGrid item xs={12} sm={10}>
+          <DemoGrid size={{ xs: 12, sm: 10 }}>
             <Typography variant='overline'>Cupcake ipsum dolor sit amet chocolate bar pastry sesame snaps.</Typography>
             <Typography variant='body2' sx={{ mt: 1 }}>
               font-size: 12px / line-height: 32px / font-weight: 400 / text-transform: uppercase

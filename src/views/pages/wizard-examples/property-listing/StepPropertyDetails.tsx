@@ -93,20 +93,30 @@ const StepPropertyDetails = () => {
             icon={icons[index].icon}
             selected={selectedRadio}
             name='custom-radios-property'
-            gridProps={{ sm: 6, xs: 12 }}
+            gridProps={{ size: { sm: 6, xs: 12 } }}
             handleChange={handleRadioChange}
             iconProps={icons[index].iconProps}
           />
         ))}
       </Grid>
       <Grid container spacing={4}>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField select fullWidth defaultValue='' label='Property Type'>
             <MenuItem value='Residential'>Residential</MenuItem>
             <MenuItem value='Commercial'>Commercial</MenuItem>
           </CustomTextField>
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField
             fullWidth
             type='number'
@@ -115,7 +125,12 @@ const StepPropertyDetails = () => {
             aria-describedby='validation-zip-code'
           />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField select fullWidth label='Country' defaultValue='UK' SelectProps={{ displayEmpty: true }}>
             <MenuItem value='UK'>UK</MenuItem>
             <MenuItem value='USA'>USA</MenuItem>
@@ -124,16 +139,31 @@ const StepPropertyDetails = () => {
             <MenuItem value='Germany'>Germany</MenuItem>
           </CustomTextField>
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField fullWidth label='State' placeholder='California' />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField fullWidth label='City' placeholder='Los Angeles' />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CustomTextField fullWidth label='Landmark' placeholder='Nr. Hard Rock Cafe' />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CustomTextField fullWidth multiline minRows={2} label='Address' placeholder='12, Business Park' />
         </Grid>
       </Grid>

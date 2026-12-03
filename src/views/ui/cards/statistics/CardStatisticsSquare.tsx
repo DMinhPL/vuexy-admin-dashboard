@@ -10,7 +10,7 @@ import CardStatsSquare from 'src/@core/components/card-statistics/card-stats-squ
 const CardStatisticsSquare = ({ data }: { data: CardStatsSquareProps[] }) => {
   const renderData = data
     ? data.map((item: CardStatsSquareProps, index: number) => (
-        <Grid item xs={6} key={index}>
+        <Grid key={index} size={6}>
           <CardStatsSquare {...item} />
         </Grid>
       ))

@@ -172,7 +172,13 @@ const AddCard = (props: Props) => {
     <Card>
       <CardContent sx={{ p: [`${theme.spacing(6)} !important`, `${theme.spacing(10)} !important`] }}>
         <Grid container>
-          <Grid item xl={6} xs={12} sx={{ mb: { xl: 0, xs: 4 } }}>
+          <Grid
+            sx={{ mb: { xl: 0, xs: 4 } }}
+            size={{
+              xl: 6,
+              xs: 12
+            }}
+          >
             <Box sx={{ display: 'flex', flexDirection: 'column' }}>
               <Box sx={{ mb: 6, display: 'flex', alignItems: 'center' }}>
                 <svg width={34} viewBox='0 0 32 22' fill='none' xmlns='http://www.w3.org/2000/svg'>
@@ -214,7 +220,12 @@ const AddCard = (props: Props) => {
               </div>
             </Box>
           </Grid>
-          <Grid item xl={6} xs={12}>
+          <Grid
+            size={{
+              xl: 6,
+              xs: 12
+            }}
+          >
             <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: { xl: 'flex-end', xs: 'flex-start' } }}>
               <Box sx={{ mb: 3, display: 'flex', alignItems: 'center' }}>
                 <Typography variant='h4' sx={{ mr: 2, width: '105px' }}>
@@ -236,7 +247,7 @@ const AddCard = (props: Props) => {
                   id='issue-date'
                   selected={issueDate}
                   customInput={<CustomInput />}
-                  onChange={(date: Date) => setIssueDate(date)}
+                  onChange={(date: Date | null) => setIssueDate(date)}
                 />
               </Box>
               <Box sx={{ display: 'flex', alignItems: 'center' }}>
@@ -245,7 +256,7 @@ const AddCard = (props: Props) => {
                   id='due-date'
                   selected={dueDate}
                   customInput={<CustomInput />}
-                  onChange={(date: Date) => setDueDate(date)}
+                  onChange={(date: Date | null) => setDueDate(date)}
                 />
               </Box>
             </Box>
@@ -257,7 +268,13 @@ const AddCard = (props: Props) => {
 
       <CardContent sx={{ p: [`${theme.spacing(6)} !important`, `${theme.spacing(10)} !important`] }}>
         <Grid container>
-          <Grid item xs={12} sm={6} sx={{ mb: { lg: 0, xs: 4 } }}>
+          <Grid
+            sx={{ mb: { lg: 0, xs: 4 } }}
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <Typography variant='h6' sx={{ mb: 6 }}>
               Invoice To:
             </Typography>
@@ -292,7 +309,13 @@ const AddCard = (props: Props) => {
               </>
             ) : null}
           </Grid>
-          <Grid item xs={12} sm={6} sx={{ display: 'flex', justifyContent: ['flex-start', 'flex-end'] }}>
+          <Grid
+            sx={{ display: 'flex', justifyContent: ['flex-start', 'flex-end'] }}
+            size={{
+              xs: 12,
+              sm: 6
+            }}
+          >
             <div>
               <Typography variant='h6' sx={{ mb: 6 }}>
                 Bill To:
@@ -358,9 +381,16 @@ const AddCard = (props: Props) => {
             return (
               <Tag key={i} className='repeater-wrapper' {...(i !== 0 ? { in: true } : {})}>
                 <Grid container>
-                  <RepeatingContent item xs={12}>
+                  <RepeatingContent size={{ xs: 12 }}>
                     <Grid container sx={{ py: 4, width: '100%', pr: { lg: 0, xs: 4 } }}>
-                      <Grid item lg={6} md={5} xs={12} sx={{ px: 4, my: { lg: 0, xs: 4 } }}>
+                      <Grid
+                        sx={{ px: 4, my: { lg: 0, xs: 4 } }}
+                        size={{
+                          lg: 6,
+                          md: 5,
+                          xs: 12
+                        }}
+                      >
                         <Typography className='col-title' sx={{ mb: { md: 2, xs: 0 }, color: 'text.secondary' }}>
                           Item
                         </Typography>
@@ -378,7 +408,14 @@ const AddCard = (props: Props) => {
                           defaultValue='Customization & Bug Fixes'
                         />
                       </Grid>
-                      <Grid item lg={2} md={3} xs={12} sx={{ px: 4, my: { lg: 0, xs: 4 } }}>
+                      <Grid
+                        sx={{ px: 4, my: { lg: 0, xs: 4 } }}
+                        size={{
+                          lg: 2,
+                          md: 3,
+                          xs: 12
+                        }}
+                      >
                         <Typography className='col-title' sx={{ mb: { md: 2, xs: 0 }, color: 'text.secondary' }}>
                           Cost
                         </Typography>
@@ -399,7 +436,14 @@ const AddCard = (props: Props) => {
                           </Tooltip>
                         </Box>
                       </Grid>
-                      <Grid item lg={2} md={2} xs={12} sx={{ px: 4, my: { lg: 0, xs: 4 } }}>
+                      <Grid
+                        sx={{ px: 4, my: { lg: 0, xs: 4 } }}
+                        size={{
+                          lg: 2,
+                          md: 2,
+                          xs: 12
+                        }}
+                      >
                         <Typography className='col-title' sx={{ mb: { md: 2, xs: 0 }, color: 'text.secondary' }}>
                           Hours
                         </Typography>
@@ -410,7 +454,14 @@ const AddCard = (props: Props) => {
                           InputProps={{ inputProps: { min: 0 } }}
                         />
                       </Grid>
-                      <Grid item lg={2} md={1} xs={12} sx={{ px: 4, my: { lg: 0 }, mt: 2 }}>
+                      <Grid
+                        sx={{ px: 4, my: { lg: 0 }, mt: 2 }}
+                        size={{
+                          lg: 2,
+                          md: 1,
+                          xs: 12
+                        }}
+                      >
                         <Typography className='col-title' sx={{ mb: { md: 2, xs: 0 }, color: 'text.secondary' }}>
                           Price
                         </Typography>
@@ -430,7 +481,7 @@ const AddCard = (props: Props) => {
         </Repeater>
 
         <Grid container sx={{ mt: 4 }}>
-          <Grid item xs={12} sx={{ px: 0 }}>
+          <Grid sx={{ px: 0 }} size={12}>
             <Button variant='contained' onClick={() => setCount(count + 1)}>
               Add Item
             </Button>
@@ -441,7 +492,14 @@ const AddCard = (props: Props) => {
       <Divider />
       <CardContent sx={{ p: [`${theme.spacing(6)} !important`, `${theme.spacing(10)} !important`] }}>
         <Grid container>
-          <Grid item xs={12} sm={7} lg={6} sx={{ order: { sm: 1, xs: 2 } }}>
+          <Grid
+            sx={{ order: { sm: 1, xs: 2 } }}
+            size={{
+              xs: 12,
+              sm: 7,
+              lg: 6
+            }}
+          >
             <Box sx={{ mb: 4, display: 'flex', alignItems: 'center' }}>
               <Typography variant='body2' sx={{ mr: 2, fontWeight: 600, lineHeight: 'normal' }}>
                 Salesperson:
@@ -451,11 +509,12 @@ const AddCard = (props: Props) => {
             <CustomTextField fullWidth placeholder='Thanks for your business' />
           </Grid>
           <Grid
-            item
-            xs={12}
-            sm={5}
-            lg={6}
             sx={{ mb: { sm: 0, xs: 4 }, order: { sm: 2, xs: 1 }, display: 'flex', justifyContent: 'flex-end' }}
+            size={{
+              xs: 12,
+              sm: 5,
+              lg: 6
+            }}
           >
             <Box sx={{ minWidth: 150, '& > *': { width: '100%' } }}>
               <CalcWrapper>

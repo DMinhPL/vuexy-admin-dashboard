@@ -24,7 +24,14 @@ const HelpCenterLandingKnowledgeBase = ({ categories }: { categories: HelpCenter
           .reduce((partialSum, a) => partialSum + a, 0)
 
         return (
-          <Grid item xs={12} sm={6} md={4} key={category.slug}>
+          <Grid
+            key={category.slug}
+            size={{
+              xs: 12,
+              sm: 6,
+              md: 4
+            }}
+          >
             <Box
               sx={{
                 p: 6,

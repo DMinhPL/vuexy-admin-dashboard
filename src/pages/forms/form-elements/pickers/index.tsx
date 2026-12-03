@@ -8,7 +8,7 @@ import { useTheme } from '@mui/material/styles'
 import Typography from '@mui/material/Typography'
 
 // ** Third Party Imports
-import { ReactDatePickerProps } from 'react-datepicker'
+import { DatePickerProps } from 'react-datepicker'
 
 // ** Custom Components Imports
 import PageHeader from 'src/@core/components/page-header'
@@ -43,7 +43,7 @@ const ReactDatePicker = () => {
   // ** Hook
   const theme = useTheme()
   const { direction } = theme
-  const popperPlacement: ReactDatePickerProps['popperPlacement'] = direction === 'ltr' ? 'bottom-start' : 'bottom-end'
+  const popperPlacement: DatePickerProps['popperPlacement'] = direction === 'ltr' ? 'bottom-start' : 'bottom-end'
 
   return (
     <DatePickerWrapper>
@@ -62,17 +62,17 @@ const ReactDatePicker = () => {
             </Typography>
           }
         />
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet title='Date Pickers' code={{ tsx: source.PickersBasicTSXCode, jsx: source.PickersBasicJSXCode }}>
             <PickersBasic popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet title='Time Pickers' code={{ tsx: source.PickersTimeTSXCode, jsx: source.PickersTimeJSXCode }}>
             <PickersTime popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Min & Max Pickers'
             code={{ tsx: source.PickersMinMaxTSXCode, jsx: source.PickersMinMaxJSXCode }}
@@ -80,7 +80,7 @@ const ReactDatePicker = () => {
             <PickersMinMax popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Date Range Pickers'
             code={{ tsx: source.PickersRangeTSXCode, jsx: source.PickersRangeJSXCode }}
@@ -88,7 +88,7 @@ const ReactDatePicker = () => {
             <PickersRange popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Specific Range'
             code={{ tsx: source.PickersSpecificRangeTSXCode, jsx: source.PickersSpecificRangeJSXCode }}
@@ -96,7 +96,7 @@ const ReactDatePicker = () => {
             <PickersSpecificRange popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Callbacks'
             code={{ tsx: source.PickersCallbacksTSXCode, jsx: source.PickersCallbacksJSXCode }}
@@ -104,7 +104,7 @@ const ReactDatePicker = () => {
             <PickersCallbacks popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Customization'
             code={{ tsx: source.PickersCustomizationTSXCode, jsx: source.PickersCustomizationJSXCode }}
@@ -112,7 +112,7 @@ const ReactDatePicker = () => {
             <PickersCustomization popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Include Exclude'
             code={{ tsx: source.PickersIncludeExcludeTSXCode, jsx: source.PickersIncludeExcludeJSXCode }}
@@ -120,12 +120,12 @@ const ReactDatePicker = () => {
             <PickersIncludeExclude popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet title='Locale' code={{ tsx: source.PickersLocaleTSXCode, jsx: source.PickersLocaleJSXCode }}>
             <PickersLocale popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Month & Year Dropdowns'
             code={{ tsx: source.PickersMonthYearDropdownsTSXCode, jsx: source.PickersMonthYearDropdownsJSXCode }}
@@ -133,7 +133,7 @@ const ReactDatePicker = () => {
             <PickersMonthYearDropdowns popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet
             title='Month, Year & Quarter'
             code={{ tsx: source.PickersMonthYearQuarterTSXCode, jsx: source.PickersMonthYearQuarterJSXCode }}
@@ -141,7 +141,7 @@ const ReactDatePicker = () => {
             <PickersMonthYearQuarter popperPlacement={popperPlacement} />
           </CardSnippet>
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardSnippet title='Options' code={{ tsx: source.PickersOptionsTSXCode, jsx: source.PickersOptionsJSXCode }}>
             <PickersOptions popperPlacement={popperPlacement} />
           </CardSnippet>

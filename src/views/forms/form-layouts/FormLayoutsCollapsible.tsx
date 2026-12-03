@@ -100,25 +100,55 @@ const FormLayoutsCollapsible = () => {
         <Divider sx={{ m: '0 !important' }} />
         <AccordionDetails>
           <Grid container spacing={5}>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth label='Full Name' placeholder='Leonard Carter' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth type='number' label='Phone No.' placeholder='123-456-7890' />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField multiline rows={3} fullWidth label='Address' placeholder='1456, Liberty Street' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth type='number' label='ZIP Code' placeholder='10005' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth label='Landmark' placeholder='Nr. Wall Street' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField fullWidth label='City' placeholder='New York' />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField select fullWidth label='Country' id='form-layouts-collapsible-select' defaultValue=''>
                 <MenuItem value='UK'>UK</MenuItem>
                 <MenuItem value='USA'>USA</MenuItem>
@@ -126,7 +156,7 @@ const FormLayoutsCollapsible = () => {
                 <MenuItem value='Germany'>Germany</MenuItem>
               </CustomTextField>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <FormControl>
                 <FormLabel>Address Type</FormLabel>
                 <RadioGroup
@@ -164,8 +194,10 @@ const FormLayoutsCollapsible = () => {
               value='standard'
               checked={option === 'standard'}
               name='form-layouts-collapsible-options-radio'
-              inputProps={{ 'aria-label': 'Standard Delivery' }}
               sx={{ mr: 2, ml: -2.5, mt: -2.5, alignItems: 'flex-start' }}
+              slotProps={{
+                input: { 'aria-label': 'Standard Delivery' }
+              }}
             />
             <Box sx={{ width: '100%' }}>
               <Box sx={{ mb: 2, display: 'flex', justifyContent: 'space-between' }}>
@@ -183,8 +215,10 @@ const FormLayoutsCollapsible = () => {
               value='express'
               checked={option === 'express'}
               name='form-layouts-collapsible-options-radio'
-              inputProps={{ 'aria-label': 'Express Delivery' }}
               sx={{ mr: 2, ml: -2.5, mt: -2.5, alignItems: 'flex-start' }}
+              slotProps={{
+                input: { 'aria-label': 'Express Delivery' }
+              }}
             />
             <Box sx={{ width: '100%' }}>
               <Box sx={{ mb: 2, display: 'flex', justifyContent: 'space-between' }}>
@@ -202,8 +236,10 @@ const FormLayoutsCollapsible = () => {
               value='overnight'
               checked={option === 'overnight'}
               name='form-layouts-collapsible-options-radio'
-              inputProps={{ 'aria-label': 'Overnight Delivery' }}
               sx={{ mr: 2, ml: -2.5, mt: -2.5, alignItems: 'flex-start' }}
+              slotProps={{
+                input: { 'aria-label': 'Overnight Delivery' }
+              }}
             />
             <Box sx={{ width: '100%' }}>
               <Box sx={{ mb: 2, display: 'flex', justifyContent: 'space-between' }}>
@@ -229,9 +265,9 @@ const FormLayoutsCollapsible = () => {
         <Divider sx={{ m: '0 !important' }} />
         <AccordionDetails>
           <Grid container spacing={5}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Grid container spacing={6}>
-                <Grid item xs={12}>
+                <Grid size={12}>
                   <RadioGroup
                     row
                     value={paymentMethod}
@@ -244,16 +280,23 @@ const FormLayoutsCollapsible = () => {
                   </RadioGroup>
                 </Grid>
                 {paymentMethod === 'card' ? (
-                  <Grid item xs={12}>
+                  <Grid size={12}>
                     <Grid container spacing={6}>
-                      <Grid item xs={12}>
+                      <Grid size={12}>
                         <CardWrapper>
                           <Cards cvc={cvc} focused={focus as Focused} expiry={expiry} name={name} number={cardNumber} />
                         </CardWrapper>
                       </Grid>
-                      <Grid item xs={12} md={8} xl={6} sx={{ mt: 2 }}>
+                      <Grid
+                        sx={{ mt: 2 }}
+                        size={{
+                          xs: 12,
+                          md: 8,
+                          xl: 6
+                        }}
+                      >
                         <Grid container spacing={6}>
-                          <Grid item xs={12}>
+                          <Grid size={12}>
                             <CustomTextField
                               fullWidth
                               name='number'
@@ -266,7 +309,7 @@ const FormLayoutsCollapsible = () => {
                               onFocus={e => setFocus(e.target.name)}
                             />
                           </Grid>
-                          <Grid item xs={12}>
+                          <Grid size={12}>
                             <CustomTextField
                               fullWidth
                               name='name'
@@ -279,7 +322,7 @@ const FormLayoutsCollapsible = () => {
                               onChange={e => setName(e.target.value)}
                             />
                           </Grid>
-                          <Grid item xs={6}>
+                          <Grid size={6}>
                             <CustomTextField
                               fullWidth
                               name='expiry'
@@ -293,7 +336,7 @@ const FormLayoutsCollapsible = () => {
                               onFocus={e => setFocus(e.target.name)}
                             />
                           </Grid>
-                          <Grid item xs={6}>
+                          <Grid size={6}>
                             <CustomTextField
                               fullWidth
                               name='cvc'

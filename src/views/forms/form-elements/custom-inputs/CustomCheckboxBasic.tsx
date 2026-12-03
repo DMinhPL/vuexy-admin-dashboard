@@ -50,7 +50,7 @@ const BasicCustomCheckbox = () => {
           selected={selected}
           handleChange={handleChange}
           name='custom-checkbox-basic'
-          gridProps={{ sm: 6, xs: 12 }}
+          gridProps={{ size: { sm: 6, xs: 12 } }}
         />
       ))}
     </Grid>

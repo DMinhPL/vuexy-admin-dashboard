@@ -17,15 +17,16 @@ const CustomAutocomplete = forwardRef(
     ref: any
   ) => {
     return (
-      // eslint-disable-next-line lines-around-comment
-      // @ts-expect-error - AutocompleteProps is not compatible with PaperProps
       <Autocomplete
         {...props}
         ref={ref}
-        PaperComponent={props => <Paper {...props} className='custom-autocomplete-paper' />}
+        slots={{
+          ...props.slots,
+          paper: props => <Paper {...props} className='custom-autocomplete-paper' />
+        }}
       />
     )
   }
-) as typeof Autocomplete
+) as unknown as typeof Autocomplete
 
 export default CustomAutocomplete

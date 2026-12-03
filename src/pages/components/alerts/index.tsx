@@ -19,7 +19,12 @@ import * as source from 'src/views/components/alerts/AlertsSourceCode'
 const Alerts = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Basic'
           code={{
@@ -34,7 +39,12 @@ const Alerts = () => {
           <AlertsBasic />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Outlined'
           code={{
@@ -48,7 +58,12 @@ const Alerts = () => {
           <AlertsOutlined />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Filled'
           code={{
@@ -62,7 +77,12 @@ const Alerts = () => {
           <AlertsFilled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Action'
           code={{
@@ -78,7 +98,12 @@ const Alerts = () => {
           <AlertsActions />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Description'
           code={{
@@ -92,7 +117,12 @@ const Alerts = () => {
           <AlertsDescription />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Dismissible'
           code={{

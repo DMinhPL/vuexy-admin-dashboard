@@ -95,16 +95,23 @@ const TabConnections = () => {
   return (
     <Grid container spacing={6}>
       {/* Connected Accounts Cards */}
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
           <CardHeader
             title='Connected Accounts'
-            titleTypographyProps={{ sx: { mb: 1 } }}
             subheader={
               <Typography sx={{ color: 'text.secondary' }}>
                 Display content from your connected accounts on your site
               </Typography>
             }
+            slotProps={{
+              title: { sx: { mb: 1 } }
+            }}
           />
           <CardContent>
             {connectedAccountsArr.map(account => {
@@ -138,16 +145,23 @@ const TabConnections = () => {
         </Card>
       </Grid>
       {/* Social Accounts Cards */}
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Card>
           <CardHeader
             title='Social Accounts'
-            titleTypographyProps={{ sx: { mb: 1 } }}
             subheader={
               <Typography sx={{ color: 'text.secondary' }}>
                 Display content from social accounts on your site
               </Typography>
             }
+            slotProps={{
+              title: { sx: { mb: 1 } }
+            }}
           />
           <CardContent>
             {socialAccountsArr.map(account => {

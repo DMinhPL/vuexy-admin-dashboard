@@ -56,7 +56,6 @@ const TabNotifications = () => {
     <Card>
       <CardHeader
         title='Recent Devices'
-        titleTypographyProps={{ sx: { mb: 1 } }}
         subheader={
           <Typography sx={{ color: 'text.secondary', display: 'flex' }}>
             We need permission from your browser to show notifications.{' '}
@@ -65,6 +64,9 @@ const TabNotifications = () => {
             </Typography>
           </Typography>
         }
+        slotProps={{
+          title: { sx: { mb: 1 } }
+        }}
       />
       <CardContent>
         <TableContainer sx={{ borderRadius: '6px !important', border: theme => `1px solid ${theme.palette.divider}` }}>
@@ -107,13 +109,19 @@ const TabNotifications = () => {
       <CardContent>
         <Typography sx={{ mb: 4, color: 'text.secondary' }}>When should we send you notifications?</Typography>
         <Grid container spacing={4}>
-          <Grid item xs={12} sm={6} md={4}>
+          <Grid
+            size={{
+              xs: 12,
+              sm: 6,
+              md: 4
+            }}
+          >
             <CustomTextField select fullWidth defaultValue='online'>
               <MenuItem value='online'>Only when I'm online</MenuItem>
               <MenuItem value='anytime'>Anytime</MenuItem>
             </CustomTextField>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Button variant='contained' sx={{ mr: 3 }}>
               Save Changes
             </Button>

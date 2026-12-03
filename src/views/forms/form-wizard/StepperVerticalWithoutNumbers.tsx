@@ -71,7 +71,11 @@ const StepperVerticalWithoutNumbers = () => {
             {steps.map((step, index) => {
               return (
                 <Step key={index} className={clsx({ active: activeStep === index })}>
-                  <StepLabel StepIconComponent={StepperCustomDot}>
+                  <StepLabel
+                    slots={{
+                      stepIcon: StepperCustomDot
+                    }}
+                  >
                     <div className='step-label'>
                       <div>
                         <Typography className='step-title'>{step.title}</Typography>

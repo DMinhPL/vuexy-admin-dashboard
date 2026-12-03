@@ -43,16 +43,36 @@ const StepPropertyFeatures = () => {
 
   return (
     <Grid container spacing={4}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField fullWidth label='Bedrooms' placeholder='3' />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField fullWidth label='Floor No' placeholder='12' />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField fullWidth label='Bathroom' placeholder='4' />
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CustomTextField select fullWidth id='demo-simple-select' label='Furnished Status' defaultValue=''>
           <MenuItem value='Fully Furnished'>Fully Furnished</MenuItem>
           <MenuItem value='Furnished'>Furnished</MenuItem>
@@ -60,7 +80,7 @@ const StepPropertyFeatures = () => {
           <MenuItem value='UnFurnished'>UnFurnished</MenuItem>
         </CustomTextField>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CustomTextField
           select
           fullWidth
@@ -85,7 +105,12 @@ const StepPropertyFeatures = () => {
           ))}
         </CustomTextField>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <FormControl>
           <FormLabel id='common-area-radio' sx={{ fontSize: theme => theme.typography.body2.fontSize }}>
             Common Area?
@@ -96,7 +121,12 @@ const StepPropertyFeatures = () => {
           </RadioGroup>
         </FormControl>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <FormControl>
           <FormLabel id='gated-radio' sx={{ fontSize: theme => theme.typography.body2.fontSize }}>
             Is a gated colony?

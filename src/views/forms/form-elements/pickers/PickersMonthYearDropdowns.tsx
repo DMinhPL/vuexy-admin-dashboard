@@ -5,7 +5,7 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -13,11 +13,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersMonthYearDropdowns = ({
-  popperPlacement
-}: {
-  popperPlacement: ReactDatePickerProps['popperPlacement']
-}) => {
+const PickersMonthYearDropdowns = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [year, setYear] = useState<DateType>(new Date())
   const [month, setMonth] = useState<DateType>(new Date())
@@ -32,7 +28,7 @@ const PickersMonthYearDropdowns = ({
           id='month-dropdown'
           placeholderText='MM-DD-YYYY'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setMonth(date)}
+          onChange={(date: Date | null) => setMonth(date)}
           customInput={<CustomInput label='Month Dropdown' />}
         />
       </div>
@@ -43,7 +39,7 @@ const PickersMonthYearDropdowns = ({
           id='year-dropdown'
           placeholderText='MM-DD-YYYY'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setYear(date)}
+          onChange={(date: Date | null) => setYear(date)}
           customInput={<CustomInput label='Year Dropdown' />}
         />
       </div>
@@ -55,7 +51,7 @@ const PickersMonthYearDropdowns = ({
           id='month-year-dropdown'
           placeholderText='MM-DD-YYYY'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setMonthYear(date)}
+          onChange={(date: Date | null) => setMonthYear(date)}
           customInput={<CustomInput label='Month & Year Dropdown' />}
         />
       </div>

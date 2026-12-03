@@ -19,7 +19,14 @@ const HelpCenterLandingArticlesOverview = (props: Props) => {
     if (articles && articles.length) {
       return articles.map(article => {
         return (
-          <Grid item xs={12} sm={6} md={4} key={article.slug}>
+          <Grid
+            key={article.slug}
+            size={{
+              xs: 12,
+              sm: 6,
+              md: 4
+            }}
+          >
             <Box
               sx={{
                 p: 6,

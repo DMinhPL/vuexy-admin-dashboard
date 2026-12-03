@@ -164,7 +164,12 @@ const StepperCustomVertical = () => {
       case 0:
         return (
           <Fragment>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Username'
@@ -173,7 +178,12 @@ const StepperCustomVertical = () => {
                 onChange={e => setUsername(e.target.value)}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 type='email'
@@ -183,7 +193,12 @@ const StepperCustomVertical = () => {
                 onChange={e => setEmail(e.target.value)}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Password'
@@ -207,7 +222,12 @@ const StepperCustomVertical = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 value={state.password2}
@@ -236,7 +256,12 @@ const StepperCustomVertical = () => {
       case 1:
         return (
           <Fragment key={step}>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 value={firstName}
@@ -245,7 +270,12 @@ const StepperCustomVertical = () => {
                 onChange={e => setFirstName(e.target.value)}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 value={lastName}
@@ -254,7 +284,12 @@ const StepperCustomVertical = () => {
                 onChange={e => setLastName(e.target.value)}
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 select
                 fullWidth
@@ -269,7 +304,12 @@ const StepperCustomVertical = () => {
                 <MenuItem value='Germany'>Germany</MenuItem>
               </CustomTextField>
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 select
                 fullWidth
@@ -295,7 +335,12 @@ const StepperCustomVertical = () => {
       case 2:
         return (
           <Fragment key={step}>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Twitter'
@@ -304,7 +349,12 @@ const StepperCustomVertical = () => {
                 placeholder='https://twitter.com/carterLeonard'
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Facebook'
@@ -313,7 +363,12 @@ const StepperCustomVertical = () => {
                 placeholder='https://facebook.com/carterLeonard'
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='Google+'
@@ -322,7 +377,12 @@ const StepperCustomVertical = () => {
                 placeholder='https://plus.google.com/carterLeonard'
               />
             </Grid>
-            <Grid item xs={12} sm={6}>
+            <Grid
+              size={{
+                xs: 12,
+                sm: 6
+              }}
+            >
               <CustomTextField
                 fullWidth
                 label='LinkedIn'
@@ -354,7 +414,7 @@ const StepperCustomVertical = () => {
       return (
         <form onSubmit={e => e.preventDefault()}>
           <Grid container spacing={5}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Typography variant='body2' sx={{ fontWeight: 600, color: 'text.primary' }}>
                 {steps[activeStep].title}
               </Typography>
@@ -363,7 +423,7 @@ const StepperCustomVertical = () => {
               </Typography>
             </Grid>
             {getStepContent(activeStep)}
-            <Grid item xs={12} sx={{ display: 'flex', justifyContent: 'space-between' }}>
+            <Grid sx={{ display: 'flex', justifyContent: 'space-between' }} size={12}>
               <Button variant='tonal' color='secondary' disabled={activeStep === 0} onClick={handleBack}>
                 Back
               </Button>
@@ -392,7 +452,11 @@ const StepperCustomVertical = () => {
 
               return (
                 <Step key={index}>
-                  <StepLabel StepIconComponent={StepperCustomDot}>
+                  <StepLabel
+                    slots={{
+                      stepIcon: StepperCustomDot
+                    }}
+                  >
                     <div className='step-label'>
                       <RenderAvatar
                         variant='rounded'

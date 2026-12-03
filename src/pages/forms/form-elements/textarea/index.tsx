@@ -15,7 +15,7 @@ import * as source from 'src/views/forms/form-elements/textarea/TextareaSourceCo
 const Textarea = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Custom'
           code={{
@@ -30,7 +30,7 @@ const Textarea = () => {
           <TextareaCustom />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Variants'
           code={{

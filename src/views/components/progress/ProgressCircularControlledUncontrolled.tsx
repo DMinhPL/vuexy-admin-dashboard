@@ -23,7 +23,12 @@ const ProgressCircularControlledUncontrolled = () => {
 
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Typography sx={{ fontWeight: 500 }}>Uncontrolled Progress</Typography>
         <div className='demo-space-x'>
           <CircularProgress variant='determinate' value={25} />
@@ -32,7 +37,12 @@ const ProgressCircularControlledUncontrolled = () => {
           <CircularProgress variant='determinate' value={100} />
         </div>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Typography sx={{ fontWeight: 500, mb: 4 }}>Controlled Progress</Typography>
         <CircularProgress variant='determinate' value={progress} />
       </Grid>

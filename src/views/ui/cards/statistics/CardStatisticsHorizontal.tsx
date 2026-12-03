@@ -10,7 +10,14 @@ import CardStatsHorizontal from 'src/@core/components/card-statistics/card-stats
 const CardStatisticsHorizontal = ({ data }: { data: CardStatsHorizontalProps[] }) => {
   const renderData = data
     ? data.map((item: CardStatsHorizontalProps, index: number) => (
-        <Grid item xs={12} sm={6} md={3} key={index}>
+        <Grid
+          key={index}
+          size={{
+            xs: 12,
+            sm: 6,
+            md: 3
+          }}
+        >
           <CardStatsHorizontal {...item} />
         </Grid>
       ))

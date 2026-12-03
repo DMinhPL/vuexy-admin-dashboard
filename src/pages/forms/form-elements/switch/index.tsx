@@ -20,7 +20,7 @@ import * as source from 'src/views/forms/form-elements/switch/SwitchesSourceCode
 const Switches = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Basic Switches'
           code={{
@@ -31,7 +31,12 @@ const Switches = () => {
           <SwitchesBasic />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Controlled and Uncontrolled'
           code={{
@@ -46,7 +51,12 @@ const Switches = () => {
           <SwitchesControlledUncontrolled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Label Placement'
           code={{
@@ -61,7 +71,12 @@ const Switches = () => {
           <SwitchesLabelPlacement />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Colors'
           code={{
@@ -75,7 +90,12 @@ const Switches = () => {
           <SwitchesColors />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Customized Switches'
           code={{
@@ -89,7 +109,12 @@ const Switches = () => {
           <SwitchesCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Sizes'
           code={{
@@ -103,7 +128,12 @@ const Switches = () => {
           <SwitchesSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Standalone Switches'
           code={{

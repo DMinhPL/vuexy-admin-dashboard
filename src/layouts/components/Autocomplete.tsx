@@ -321,7 +321,13 @@ const DefaultSuggestions = ({ setOpenDialog }: DefaultSuggestionsProps) => {
   return (
     <Grid container spacing={6} sx={{ ml: 0 }}>
       {defaultSuggestionsData.map((item, index) => (
-        <Grid item xs={12} sm={6} key={index}>
+        <Grid
+          key={index}
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <Typography component='p' variant='overline' sx={{ lineHeight: 1.25, color: 'text.disabled' }}>
             {item.category}
           </Typography>
@@ -496,31 +502,34 @@ const AutocompleteComponent = ({ hidden, settings }: Props) => {
                           }
                         }
                       }}
-                      InputProps={{
-                        ...params.InputProps,
-                        sx: { p: `${theme.spacing(3.75, 6)} !important`, '&.Mui-focused': { boxShadow: 0 } },
-                        startAdornment: (
-                          <InputAdornment position='start' sx={{ color: 'text.primary' }}>
-                            <Icon fontSize='1.5rem' icon='tabler:search' />
-                          </InputAdornment>
-                        ),
-                        endAdornment: (
-                          <InputAdornment
-                            position='end'
-                            onClick={() => setOpenDialog(false)}
-                            sx={{ display: 'flex', cursor: 'pointer', alignItems: 'center' }}
-                          >
-                            {!hidden ? <Typography sx={{ mr: 2.5, color: 'text.disabled' }}>[esc]</Typography> : null}
-                            <IconButton size='small' sx={{ p: 1 }}>
-                              <Icon icon='tabler:x' fontSize='1.25rem' />
-                            </IconButton>
-                          </InputAdornment>
-                        )
+                      slotProps={{
+                        ...params.slotProps,
+                        input: {
+                          ...params.slotProps.input,
+                          sx: { p: `${theme.spacing(3.75, 6)} !important`, '&.Mui-focused': { boxShadow: 0 } },
+                          startAdornment: (
+                            <InputAdornment position='start' sx={{ color: 'text.primary' }}>
+                              <Icon fontSize='1.5rem' icon='tabler:search' />
+                            </InputAdornment>
+                          ),
+                          endAdornment: (
+                            <InputAdornment
+                              position='end'
+                              onClick={() => setOpenDialog(false)}
+                              sx={{ display: 'flex', cursor: 'pointer', alignItems: 'center' }}
+                            >
+                              {!hidden ? <Typography sx={{ mr: 2.5, color: 'text.disabled' }}>[esc]</Typography> : null}
+                              <IconButton size='small' sx={{ p: 1 }}>
+                                <Icon icon='tabler:x' fontSize='1.25rem' />
+                              </IconButton>
+                            </InputAdornment>
+                          )
+                        }
                       }}
                     />
                   )
                 }}
-                renderOption={(props, option: AppBarSearchType | unknown) => {
+                renderOption={({ key, ...props }, option: AppBarSearchType | unknown) => {
                   return searchValue.length ? (
                     <ListItem
                       {...props}

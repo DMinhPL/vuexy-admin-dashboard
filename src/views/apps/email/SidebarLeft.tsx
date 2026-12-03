@@ -141,9 +141,11 @@ const SidebarLeft = (props: MailSidebarType) => {
               </ListItemIcon>
               <ListItemText
                 primary='Inbox'
-                primaryTypographyProps={{
-                  noWrap: true,
-                  sx: { fontWeight: 500, ...(activeInboxCondition && { color: 'primary.main' }) }
+                slotProps={{
+                  primary: {
+                    noWrap: true,
+                    sx: { fontWeight: 500, ...(activeInboxCondition && { color: 'primary.main' }) }
+                  }
                 }}
               />
               {RenderBadge('inbox', 'primary')}
@@ -166,9 +168,11 @@ const SidebarLeft = (props: MailSidebarType) => {
               </ListItemIcon>
               <ListItemText
                 primary='Sent'
-                primaryTypographyProps={{
-                  noWrap: true,
-                  sx: { fontWeight: 500, ...(handleActiveItem('folder', 'sent') && { color: 'primary.main' }) }
+                slotProps={{
+                  primary: {
+                    noWrap: true,
+                    sx: { fontWeight: 500, ...(handleActiveItem('folder', 'sent') && { color: 'primary.main' }) }
+                  }
                 }}
               />
             </ListItemStyled>
@@ -190,9 +194,11 @@ const SidebarLeft = (props: MailSidebarType) => {
               </ListItemIcon>
               <ListItemText
                 primary='Draft'
-                primaryTypographyProps={{
-                  noWrap: true,
-                  sx: { fontWeight: 500, ...(handleActiveItem('folder', 'draft') && { color: 'primary.main' }) }
+                slotProps={{
+                  primary: {
+                    noWrap: true,
+                    sx: { fontWeight: 500, ...(handleActiveItem('folder', 'draft') && { color: 'primary.main' }) }
+                  }
                 }}
               />
               {RenderBadge('draft', 'warning')}
@@ -215,9 +221,11 @@ const SidebarLeft = (props: MailSidebarType) => {
               </ListItemIcon>
               <ListItemText
                 primary='Starred'
-                primaryTypographyProps={{
-                  noWrap: true,
-                  sx: { fontWeight: 500, ...(handleActiveItem('folder', 'starred') && { color: 'primary.main' }) }
+                slotProps={{
+                  primary: {
+                    noWrap: true,
+                    sx: { fontWeight: 500, ...(handleActiveItem('folder', 'starred') && { color: 'primary.main' }) }
+                  }
                 }}
               />
             </ListItemStyled>
@@ -239,9 +247,11 @@ const SidebarLeft = (props: MailSidebarType) => {
               </ListItemIcon>
               <ListItemText
                 primary='Spam'
-                primaryTypographyProps={{
-                  noWrap: true,
-                  sx: { fontWeight: 500, ...(handleActiveItem('folder', 'spam') && { color: 'primary.main' }) }
+                slotProps={{
+                  primary: {
+                    noWrap: true,
+                    sx: { fontWeight: 500, ...(handleActiveItem('folder', 'spam') && { color: 'primary.main' }) }
+                  }
                 }}
               />
               {RenderBadge('spam', 'error')}
@@ -264,9 +274,11 @@ const SidebarLeft = (props: MailSidebarType) => {
               </ListItemIcon>
               <ListItemText
                 primary='Trash'
-                primaryTypographyProps={{
-                  noWrap: true,
-                  sx: { fontWeight: 500, ...(handleActiveItem('folder', 'trash') && { color: 'primary.main' }) }
+                slotProps={{
+                  primary: {
+                    noWrap: true,
+                    sx: { fontWeight: 500, ...(handleActiveItem('folder', 'trash') && { color: 'primary.main' }) }
+                  }
                 }}
               />
             </ListItemStyled>
@@ -292,9 +304,11 @@ const SidebarLeft = (props: MailSidebarType) => {
               </ListItemIcon>
               <ListItemText
                 primary='Personal'
-                primaryTypographyProps={{
-                  noWrap: true,
-                  sx: { fontWeight: 500, ...(handleActiveItem('label', 'personal') && { color: 'primary.main' }) }
+                slotProps={{
+                  primary: {
+                    noWrap: true,
+                    sx: { fontWeight: 500, ...(handleActiveItem('label', 'personal') && { color: 'primary.main' }) }
+                  }
                 }}
               />
             </ListItemStyled>
@@ -312,9 +326,11 @@ const SidebarLeft = (props: MailSidebarType) => {
               </ListItemIcon>
               <ListItemText
                 primary='Company'
-                primaryTypographyProps={{
-                  noWrap: true,
-                  sx: { fontWeight: 500, ...(handleActiveItem('label', 'company') && { color: 'primary.main' }) }
+                slotProps={{
+                  primary: {
+                    noWrap: true,
+                    sx: { fontWeight: 500, ...(handleActiveItem('label', 'company') && { color: 'primary.main' }) }
+                  }
                 }}
               />
             </ListItemStyled>
@@ -332,9 +348,11 @@ const SidebarLeft = (props: MailSidebarType) => {
               </ListItemIcon>
               <ListItemText
                 primary='Important'
-                primaryTypographyProps={{
-                  noWrap: true,
-                  sx: { fontWeight: 500, ...(handleActiveItem('label', 'important') && { color: 'primary.main' }) }
+                slotProps={{
+                  primary: {
+                    noWrap: true,
+                    sx: { fontWeight: 500, ...(handleActiveItem('label', 'important') && { color: 'primary.main' }) }
+                  }
                 }}
               />
             </ListItemStyled>
@@ -352,9 +370,11 @@ const SidebarLeft = (props: MailSidebarType) => {
               </ListItemIcon>
               <ListItemText
                 primary='Private'
-                primaryTypographyProps={{
-                  noWrap: true,
-                  sx: { fontWeight: 500, ...(handleActiveItem('label', 'private') && { color: 'primary.main' }) }
+                slotProps={{
+                  primary: {
+                    noWrap: true,
+                    sx: { fontWeight: 500, ...(handleActiveItem('label', 'private') && { color: 'primary.main' }) }
+                  }
                 }}
               />
             </ListItemStyled>

@@ -50,7 +50,8 @@ const schema = yup.object().shape({
   email: yup.string().email().required(),
   company: yup.string().required(),
   contact: yup.string().min(10).max(10).required(),
-  address: yup.string().max(120).required()
+  address: yup.string().max(120).required(),
+  country: yup.string().required()
 })
 
 const AddNewCustomer = ({ open, toggle, setSelectedClient, clients, setClients }: Props) => {
@@ -108,7 +109,7 @@ const AddNewCustomer = ({ open, toggle, setSelectedClient, clients, setClients }
             color: 'text.primary',
             backgroundColor: 'action.selected',
             '&:hover': {
-              backgroundColor: theme => `rgba(${theme.palette.customColors.main}, 0.16)`
+              backgroundColor: theme => `rgba(${theme.palette.customColors.mainRgb}, 0.16)`
             }
           }}
         >

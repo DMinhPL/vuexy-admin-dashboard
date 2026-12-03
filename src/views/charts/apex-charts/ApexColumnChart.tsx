@@ -12,7 +12,7 @@ import InputAdornment from '@mui/material/InputAdornment'
 import CustomTextField from 'src/@core/components/mui/text-field'
 
 // ** Third Party Imports
-import format from 'date-fns/format'
+import { format } from 'date-fns'
 import { ApexOptions } from 'apexcharts'
 import DatePicker from 'react-datepicker'
 

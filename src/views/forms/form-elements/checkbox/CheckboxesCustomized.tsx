@@ -55,8 +55,10 @@ const BpCheckbox = (props: CheckboxProps) => {
       color='default'
       icon={<BpIcon />}
       checkedIcon={<BpCheckedIcon />}
-      inputProps={{ 'aria-label': 'Checkbox demo' }}
       sx={{ '&:hover': { backgroundColor: 'transparent' } }}
+      slotProps={{
+        input: { 'aria-label': 'Checkbox demo' }
+      }}
     />
   )
 }

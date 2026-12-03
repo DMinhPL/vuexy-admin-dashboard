@@ -14,9 +14,9 @@ import InputAdornment from '@mui/material/InputAdornment'
 import CustomTextField from 'src/@core/components/mui/text-field'
 
 // ** Third Party Imports
-import format from 'date-fns/format'
+import { format } from 'date-fns'
 import DatePicker from 'react-datepicker'
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, TooltipProps } from 'recharts'
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, TooltipContentProps } from 'recharts'
 
 // ** Icon Imports
 import Icon from 'src/@core/components/icon'
@@ -106,7 +106,7 @@ const data = [
   }
 ]
 
-const CustomTooltip = (data: TooltipProps<any, any>) => {
+const CustomTooltip = (data: TooltipContentProps<any, any>) => {
   const { active, payload } = data
 
   if (active && payload) {

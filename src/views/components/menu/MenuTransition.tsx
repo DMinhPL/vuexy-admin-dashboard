@@ -30,7 +30,9 @@ const MenuTransition = () => {
         anchorEl={anchorEl}
         onClose={handleClose}
         open={Boolean(anchorEl)}
-        TransitionComponent={Fade}
+        slots={{
+          transition: Fade
+        }}
       >
         <MenuItem onClick={handleClose}>Profile</MenuItem>
         <MenuItem onClick={handleClose}>My account</MenuItem>

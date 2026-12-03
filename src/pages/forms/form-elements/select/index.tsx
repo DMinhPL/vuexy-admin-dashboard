@@ -22,7 +22,7 @@ import * as source from 'src/views/forms/form-elements/select/SelectSourceCode'
 const Selects = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Custom'
           code={{
@@ -43,7 +43,12 @@ const Selects = () => {
           <SelectCustom />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Variants'
           code={{
@@ -59,7 +64,12 @@ const Selects = () => {
           <SelectVariants />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Native Select'
           code={{
@@ -74,7 +84,7 @@ const Selects = () => {
           <SelectNative />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Select Props'
           code={{
@@ -90,7 +100,12 @@ const Selects = () => {
           <SelectProps />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Controlled and Uncontrolled'
           code={{
@@ -106,7 +121,12 @@ const Selects = () => {
           <SelectControlledUncontrolled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Sizes'
           code={{
@@ -121,7 +141,12 @@ const Selects = () => {
           <SelectSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Multiple Select'
           code={{
@@ -136,9 +161,14 @@ const Selects = () => {
           <SelectMultiple />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <Grid container spacing={6}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <CardSnippet
               title='Select with Dialog'
               code={{
@@ -149,7 +179,7 @@ const Selects = () => {
               <SelectWithDialog />
             </CardSnippet>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <CardSnippet
               title='Grouping'
               code={{

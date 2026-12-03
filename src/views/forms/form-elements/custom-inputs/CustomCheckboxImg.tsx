@@ -50,7 +50,7 @@ const CustomCheckboxWithImages = () => {
           selected={selected}
           name='custom-checkbox-img'
           handleChange={handleChange}
-          gridProps={{ sm: 4, xs: 12 }}
+          gridProps={{ size: { sm: 4, xs: 12 } }}
         />
       ))}
     </Grid>

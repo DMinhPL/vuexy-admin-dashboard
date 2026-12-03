@@ -157,18 +157,18 @@ const StepBillingDetails = ({ handlePrev }: { handlePrev: () => void }) => {
             data={data[index]}
             selected={selectedRadio}
             name='custom-radios-plan'
-            gridProps={{ sm: 4, xs: 12 }}
+            gridProps={{ size: { sm: 4, xs: 12 } }}
             handleChange={handleRadioChange}
           />
         ))}
 
-        <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(6)} !important` }}>
+        <Grid sx={{ pt: theme => `${theme.spacing(6)} !important` }} size={12}>
           <Typography variant='h3' sx={{ mb: 1.5 }}>
             Payment Information
           </Typography>
           <Typography sx={{ color: 'text.secondary' }}>Enter your card information</Typography>
         </Grid>
-        <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(6)} !important` }}>
+        <Grid sx={{ pt: theme => `${theme.spacing(6)} !important` }} size={12}>
           <FormControl fullWidth>
             <CustomTextField
               fullWidth
@@ -181,7 +181,12 @@ const StepBillingDetails = ({ handlePrev }: { handlePrev: () => void }) => {
             />
           </FormControl>
         </Grid>
-        <Grid item xs={12} sm={6}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6
+          }}
+        >
           <CustomTextField
             fullWidth
             name='name'
@@ -192,7 +197,12 @@ const StepBillingDetails = ({ handlePrev }: { handlePrev: () => void }) => {
             onChange={e => setName(e.target.value)}
           />
         </Grid>
-        <Grid item xs={6} sm={3}>
+        <Grid
+          size={{
+            xs: 6,
+            sm: 3
+          }}
+        >
           <CustomTextField
             fullWidth
             name='expiry'
@@ -203,7 +213,12 @@ const StepBillingDetails = ({ handlePrev }: { handlePrev: () => void }) => {
             inputProps={{ maxLength: '5' }}
           />
         </Grid>
-        <Grid item xs={6} sm={3}>
+        <Grid
+          size={{
+            xs: 6,
+            sm: 3
+          }}
+        >
           <CustomTextField
             fullWidth
             name='cvc'
@@ -225,7 +240,7 @@ const StepBillingDetails = ({ handlePrev }: { handlePrev: () => void }) => {
             }}
           />
         </Grid>
-        <Grid item xs={12} sx={{ pt: theme => `${theme.spacing(6)} !important` }}>
+        <Grid sx={{ pt: theme => `${theme.spacing(6)} !important` }} size={12}>
           <Box sx={{ display: 'flex', justifyContent: 'space-between' }}>
             <Button color='secondary' variant='tonal' onClick={handlePrev} sx={{ '& svg': { mr: 2 } }}>
               <Icon fontSize='1.125rem' icon='tabler:arrow-left' />

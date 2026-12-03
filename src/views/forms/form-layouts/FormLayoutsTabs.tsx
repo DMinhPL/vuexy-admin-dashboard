@@ -94,13 +94,28 @@ const FormLayoutsTabs = () => {
           <CardContent>
             <TabPanel sx={{ p: 0 }} value='personal-info'>
               <Grid container spacing={5}>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth label='First Name' placeholder='Leonard' />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth label='Last Name' placeholder='Carter' />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField select fullWidth label='Country' id='form-layouts-tabs-select' defaultValue=''>
                     <MenuItem value='UK'>UK</MenuItem>
                     <MenuItem value='USA'>USA</MenuItem>
@@ -108,7 +123,12 @@ const FormLayoutsTabs = () => {
                     <MenuItem value='Germany'>Germany</MenuItem>
                   </CustomTextField>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     select
                     fullWidth
@@ -130,7 +150,12 @@ const FormLayoutsTabs = () => {
                     <MenuItem value='Arabic'>Arabic</MenuItem>
                   </CustomTextField>
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <DatePicker
                     selected={date}
                     showYearDropdown
@@ -138,10 +163,15 @@ const FormLayoutsTabs = () => {
                     id='form-layouts-tabs-date'
                     placeholderText='MM-DD-YYYY'
                     customInput={<CustomInput />}
-                    onChange={(date: Date) => setDate(date)}
+                    onChange={(date: Date | null) => setDate(date)}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth type='number' label='Phone No.' placeholder='123-456-7890' />
                 </Grid>
               </Grid>
@@ -149,13 +179,28 @@ const FormLayoutsTabs = () => {
 
             <TabPanel sx={{ p: 0 }} value='account-details'>
               <Grid container spacing={5}>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth label='Username' placeholder='carterLeonard' />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth type='email' label='Email' placeholder='carterleonard@gmail.com' />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     label='Password'
@@ -179,7 +224,12 @@ const FormLayoutsTabs = () => {
                     }}
                   />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField
                     fullWidth
                     value={values.password2}
@@ -208,22 +258,52 @@ const FormLayoutsTabs = () => {
 
             <TabPanel sx={{ p: 0 }} value='social-links'>
               <Grid container spacing={5}>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth label='Twitter' placeholder='https://twitter.com/carterLeonard' />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth label='Facebook' placeholder='https://facebook.com/carterLeonard' />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth label='Google+' placeholder='https://plus.google.com/carterLeonard' />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth label='LinkedIn' placeholder='https://linkedin.com/carterLeonard' />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth label='Instagram' placeholder='https://instagram.com/carterLeonard' />
                 </Grid>
-                <Grid item xs={12} sm={6}>
+                <Grid
+                  size={{
+                    xs: 12,
+                    sm: 6
+                  }}
+                >
                   <CustomTextField fullWidth label='Quora' placeholder='https://quora.com/carterLeonard' />
                 </Grid>
               </Grid>

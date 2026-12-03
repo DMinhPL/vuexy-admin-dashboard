@@ -5,7 +5,7 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
@@ -13,7 +13,7 @@ import CustomInput from './PickersCustomInput'
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
 
-const PickersBasic = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersBasic = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [date, setDate] = useState<DateType>(new Date())
 
@@ -24,7 +24,7 @@ const PickersBasic = ({ popperPlacement }: { popperPlacement: ReactDatePickerPro
           selected={date}
           id='basic-input'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           placeholderText='Click to select a date'
           customInput={<CustomInput label='Basic' />}
         />
@@ -35,7 +35,7 @@ const PickersBasic = ({ popperPlacement }: { popperPlacement: ReactDatePickerPro
           selected={date}
           id='disabled-input'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           placeholderText='Click to select a date'
           customInput={<CustomInput label='Disabled' />}
         />
@@ -46,7 +46,7 @@ const PickersBasic = ({ popperPlacement }: { popperPlacement: ReactDatePickerPro
           selected={date}
           id='read-only-input'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDate(date)}
+          onChange={(date: Date | null) => setDate(date)}
           placeholderText='Click to select a date'
           customInput={<CustomInput readOnly label='Readonly' />}
         />

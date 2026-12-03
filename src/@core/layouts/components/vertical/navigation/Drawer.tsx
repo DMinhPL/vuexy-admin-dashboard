@@ -1,5 +1,5 @@
 // ** MUI Imports
-import { styled } from '@mui/material/styles'
+import { styled, Theme } from '@mui/material/styles'
 import MuiSwipeableDrawer, { SwipeableDrawerProps } from '@mui/material/SwipeableDrawer'
 
 // ** Type Import
@@ -92,28 +92,37 @@ const Drawer = (props: Props) => {
   if (navMenuProps && navMenuProps.sx) {
     userNavMenuStyle = navMenuProps.sx
   }
-  if (navMenuProps && navMenuProps.PaperProps && navMenuProps.PaperProps.sx) {
-    userNavMenuPaperStyle = navMenuProps.PaperProps.sx
+  // MUI v9: `PaperProps` was replaced by `slotProps.paper` (legacy `PaperProps` still accepted from user config)
+  const userPaperProps: { [key: string]: any } = {
+    ...(navMenuProps as any)?.PaperProps,
+    ...(navMenuProps as any)?.slotProps?.paper
   }
-  const userNavMenuProps = Object.assign({}, navMenuProps)
+  if (userPaperProps.sx) {
+    userNavMenuPaperStyle = userPaperProps.sx
+  }
+  const userNavMenuProps: { [key: string]: any } = Object.assign({}, navMenuProps)
   delete userNavMenuProps.sx
   delete userNavMenuProps.PaperProps
+  delete userNavMenuProps.slotProps
 
   return (
     <SwipeableDrawer
       className='layout-vertical-nav'
       variant={hidden ? 'temporary' : 'permanent'}
       {...(hidden ? { ...MobileDrawerProps } : { ...DesktopDrawerProps })}
-      PaperProps={{
-        sx: {
-          backgroundColor: 'background.paper',
-          ...(!hidden && skin !== 'bordered' && { boxShadow: 2 }),
-          width: navCollapsed && !navHover ? collapsedNavWidth : navWidth,
-          borderRight: theme =>
-            navigationBorderWidth === 0 ? 0 : `${navigationBorderWidth}px solid ${theme.palette.divider}`,
-          ...userNavMenuPaperStyle
-        },
-        ...navMenuProps?.PaperProps
+      slotProps={{
+        ...(navMenuProps as any)?.slotProps,
+        paper: {
+          ...userPaperProps,
+          sx: {
+            backgroundColor: 'background.paper',
+            ...(!hidden && skin !== 'bordered' && { boxShadow: 2 }),
+            width: navCollapsed && !navHover ? collapsedNavWidth : navWidth,
+            borderRight: (theme: Theme) =>
+              navigationBorderWidth === 0 ? 0 : `${navigationBorderWidth}px solid ${theme.palette.divider}`,
+            ...userNavMenuPaperStyle
+          }
+        }
       }}
       sx={{
         width: navCollapsed ? collapsedNavWidth : navWidth,

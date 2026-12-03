@@ -26,7 +26,7 @@ const LinkStyled = styled(Link)(({ theme }) => ({
 const Misc = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <Card>
           <CardHeader title='More Components' />
           <CardContent>

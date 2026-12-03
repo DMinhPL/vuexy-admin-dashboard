@@ -172,9 +172,14 @@ const PaymentMethodCard = () => {
         <CardHeader title='Payment Method' />
         <CardContent>
           <Grid container spacing={6}>
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <Grid container spacing={5}>
-                <Grid item xs={12}>
+                <Grid size={12}>
                   <FormControl>
                     <RadioGroup
                       row
@@ -200,14 +205,14 @@ const PaymentMethodCard = () => {
                 </Grid>
                 {paymentMethod === 'card' ? (
                   <>
-                    <Grid item xs={12}>
+                    <Grid size={12}>
                       <CreditCardWrapper>
                         <CardWrapper>
                           <Cards cvc={cvc} focused={focus} expiry={expiry} name={name} number={cardNumber} />
                         </CardWrapper>
                       </CreditCardWrapper>
                     </Grid>
-                    <Grid item xs={12}>
+                    <Grid size={12}>
                       <FormControl fullWidth>
                         <CustomTextField
                           fullWidth
@@ -222,7 +227,12 @@ const PaymentMethodCard = () => {
                         />
                       </FormControl>
                     </Grid>
-                    <Grid item xs={12} sm={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 6
+                      }}
+                    >
                       <CustomTextField
                         fullWidth
                         name='name'
@@ -235,7 +245,12 @@ const PaymentMethodCard = () => {
                         onFocus={e => setFocus(e.target.name as Focused)}
                       />
                     </Grid>
-                    <Grid item xs={6} sm={3}>
+                    <Grid
+                      size={{
+                        xs: 6,
+                        sm: 3
+                      }}
+                    >
                       <CustomTextField
                         fullWidth
                         name='expiry'
@@ -248,7 +263,12 @@ const PaymentMethodCard = () => {
                         onFocus={e => setFocus(e.target.name as Focused)}
                       />
                     </Grid>
-                    <Grid item xs={6} sm={3}>
+                    <Grid
+                      size={{
+                        xs: 6,
+                        sm: 3
+                      }}
+                    >
                       <CustomTextField
                         fullWidth
                         name='cvc'
@@ -261,7 +281,7 @@ const PaymentMethodCard = () => {
                         placeholder={Payment.fns.cardType(cardNumber) === 'amex' ? '1234' : '123'}
                       />
                     </Grid>
-                    <Grid item xs={12}>
+                    <Grid size={12}>
                       <FormControlLabel
                         control={<Switch defaultChecked />}
                         label='Save Card for future billing?'
@@ -273,7 +293,12 @@ const PaymentMethodCard = () => {
               </Grid>
             </Grid>
 
-            <Grid item xs={12} md={6}>
+            <Grid
+              size={{
+                xs: 12,
+                md: 6
+              }}
+            >
               <Typography variant='h6' sx={{ mb: 4 }}>
                 My Cards
               </Typography>
@@ -326,7 +351,7 @@ const PaymentMethodCard = () => {
               ))}
             </Grid>
 
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Button type='submit' variant='contained' sx={{ mr: 4 }}>
                 Save Changes
               </Button>
@@ -371,7 +396,7 @@ const PaymentMethodCard = () => {
           {selectedCard !== null && (
             <form>
               <Grid container spacing={6}>
-                <Grid item xs={12}>
+                <Grid size={12}>
                   <CardWrapper sx={{ '& .rccs': { m: '0 auto' } }}>
                     <Cards
                       cvc={selectedCard.cvc}
@@ -382,9 +407,9 @@ const PaymentMethodCard = () => {
                     />
                   </CardWrapper>
                 </Grid>
-                <Grid item xs={12}>
+                <Grid size={12}>
                   <Grid container spacing={6}>
-                    <Grid item xs={12}>
+                    <Grid size={12}>
                       <CustomTextField
                         fullWidth
                         autoComplete='off'
@@ -397,7 +422,12 @@ const PaymentMethodCard = () => {
                         onFocus={e => setSelectedCard({ ...selectedCard, focus: e.target.name as Focused })}
                       />
                     </Grid>
-                    <Grid item xs={12} sm={8}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 8
+                      }}
+                    >
                       <CustomTextField
                         fullWidth
                         name='nameDialog'
@@ -410,7 +440,12 @@ const PaymentMethodCard = () => {
                         onFocus={e => setSelectedCard({ ...selectedCard, focus: e.target.name as Focused })}
                       />
                     </Grid>
-                    <Grid item xs={12} sm={4}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 4
+                      }}
+                    >
                       <CustomTextField
                         fullWidth
                         label='Expiry'
@@ -423,7 +458,12 @@ const PaymentMethodCard = () => {
                         onFocus={e => setSelectedCard({ ...selectedCard, focus: e.target.name as Focused })}
                       />
                     </Grid>
-                    <Grid item xs={12} sm={8}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 8
+                      }}
+                    >
                       <CustomTextField
                         select
                         fullWidth
@@ -436,7 +476,12 @@ const PaymentMethodCard = () => {
                         <MenuItem value='Active'>Active</MenuItem>
                       </CustomTextField>
                     </Grid>
-                    <Grid item xs={12} sm={4}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 4
+                      }}
+                    >
                       <CustomTextField
                         fullWidth
                         label='CVC'
@@ -449,7 +494,7 @@ const PaymentMethodCard = () => {
                         placeholder={Payment.fns.cardType(selectedCard.cardNumber) === 'amex' ? '1234' : '123'}
                       />
                     </Grid>
-                    <Grid item xs={12}>
+                    <Grid size={12}>
                       <FormControlLabel
                         control={<Switch defaultChecked />}
                         label='Save Card for future billing?'

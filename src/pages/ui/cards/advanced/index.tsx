@@ -23,43 +23,116 @@ const CardsAdvanced = () => {
   return (
     <KeenSliderWrapper>
       <Grid container spacing={6}>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardMonthlyCampaignState />
         </Grid>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardActiveProjects />
         </Grid>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardSourceVisits />
         </Grid>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardSalesByCountries />
         </Grid>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardEarningReports />
         </Grid>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardBrowserStates />
         </Grid>
-        <Grid item xs={12} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            lg: 4
+          }}
+        >
           <CardOrders />
         </Grid>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardTransactions />
         </Grid>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardPopularProducts />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CardLastTransaction />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CardActivityTimeline />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CardWebsiteAnalyticsSlider />
         </Grid>
-        <Grid item xs={12} md={6}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6
+          }}
+        >
           <CardCongratulationsJohn />
         </Grid>
       </Grid>

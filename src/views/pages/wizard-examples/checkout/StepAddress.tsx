@@ -234,7 +234,12 @@ const StepAddress = ({ handleNext }: { handleNext: () => void }) => {
 
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12} lg={8}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 8
+        }}
+      >
         <Typography sx={{ mb: 4 }} variant='h6'>
           Select your preferable address
         </Typography>
@@ -245,7 +250,7 @@ const StepAddress = ({ handleNext }: { handleNext: () => void }) => {
               data={data[index]}
               name='custom-radios-address'
               selected={selectedBasicRadio}
-              gridProps={{ sm: 6, xs: 12 }}
+              gridProps={{ size: { sm: 6, xs: 12 } }}
               handleChange={handleBasicRadioChange}
             />
           ))}
@@ -264,14 +269,19 @@ const StepAddress = ({ handleNext }: { handleNext: () => void }) => {
               icon={icons[index].icon}
               selected={selectedIconRadio}
               name='custom-radios-delivery'
-              gridProps={{ sm: 4, xs: 12 }}
+              gridProps={{ size: { sm: 4, xs: 12 } }}
               iconProps={icons[index].iconProps}
               handleChange={handleIconRadioChange}
             />
           ))}
         </Grid>
       </Grid>
-      <Grid item xs={12} lg={4}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 4
+        }}
+      >
         <Box sx={{ mb: 4, borderRadius: 1, border: theme => `1px solid ${theme.palette.divider}` }}>
           <CardContent>
             <Typography sx={{ mb: 4 }} variant='h6'>

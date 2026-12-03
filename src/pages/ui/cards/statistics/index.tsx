@@ -36,55 +36,143 @@ const CardStatistics = ({ apiData }: InferGetStaticPropsType<typeof getStaticPro
   return (
     <ApexChartWrapper>
       <Grid container spacing={6}>
-        <Grid item xs={12} md={8}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 8
+          }}
+        >
           <CardStatisticsStatistics />
         </Grid>
-        <Grid item xs={12} md={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 4
+          }}
+        >
           <CardStatisticsSquare data={apiData.statsSquare} />
         </Grid>
-        <Grid item xs={6} md={4} lg={2}>
+        <Grid
+          size={{
+            xs: 6,
+            md: 4,
+            lg: 2
+          }}
+        >
           <CardStatisticsOrder />
         </Grid>
-        <Grid item xs={6} md={4} lg={2}>
+        <Grid
+          size={{
+            xs: 6,
+            md: 4,
+            lg: 2
+          }}
+        >
           <CardStatisticsSales />
         </Grid>
-        <Grid item xs={6} md={4} lg={2}>
+        <Grid
+          size={{
+            xs: 6,
+            md: 4,
+            lg: 2
+          }}
+        >
           <CardStatisticsProfit />
         </Grid>
-        <Grid item xs={6} md={4} lg={2}>
+        <Grid
+          size={{
+            xs: 6,
+            md: 4,
+            lg: 2
+          }}
+        >
           <CardStatisticsSessions />
         </Grid>
-        <Grid item xs={6} md={4} lg={2}>
+        <Grid
+          size={{
+            xs: 6,
+            md: 4,
+            lg: 2
+          }}
+        >
           <CardStatisticsExpenses />
         </Grid>
-        <Grid item xs={6} md={4} lg={2}>
+        <Grid
+          size={{
+            xs: 6,
+            md: 4,
+            lg: 2
+          }}
+        >
           <CardStatisticsImpression />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardStatisticsHorizontal data={apiData.statsHorizontal} />
         </Grid>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <CardStatisticsWithAreaChart data={apiData.statsWithAreaChart} />
         </Grid>
-        <Grid item xs={12} sm={6} lg={3}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            lg: 3
+          }}
+        >
           <CardStatisticsAverageDailySales />
         </Grid>
-        <Grid item xs={12} sm={6} lg={3}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            lg: 3
+          }}
+        >
           <CardStatisticsOrderVisits />
         </Grid>
-        <Grid item xs={12} sm={6} lg={3}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            lg: 3
+          }}
+        >
           <CardStatisticsAvgDailyTraffic />
         </Grid>
-        <Grid item xs={12} sm={6} lg={3}>
+        <Grid
+          size={{
+            xs: 12,
+            sm: 6,
+            lg: 3
+          }}
+        >
           <CardStatisticsSubscribersOrders />
         </Grid>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardStatisticsVertical data={apiData.statsVertical} />
         </Grid>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardStatisticsRevenueGrowth />
         </Grid>
-        <Grid item xs={12} md={6} lg={4}>
+        <Grid
+          size={{
+            xs: 12,
+            md: 6,
+            lg: 4
+          }}
+        >
           <CardStatisticsGeneratedLeads />
         </Grid>
       </Grid>

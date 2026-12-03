@@ -5,7 +5,7 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -13,7 +13,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersOptions = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [dateOpen, setDateOpen] = useState<DateType>(null)
   const [dateClear, setDateClear] = useState<DateType>(new Date())
@@ -36,7 +36,7 @@ const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerP
           selected={dateClear}
           popperPlacement={popperPlacement}
           customInput={<CustomInput label='Clear' />}
-          onChange={(date: Date) => setDateClear(date)}
+          onChange={(date: Date | null) => setDateClear(date)}
         />
       </div>
       <div>
@@ -46,7 +46,7 @@ const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerP
           id='picker-week-num'
           selected={dateWeekNum}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateWeekNum(date)}
+          onChange={(date: Date | null) => setDateWeekNum(date)}
           customInput={<CustomInput label='Week Numbers' />}
         />
       </div>
@@ -56,7 +56,7 @@ const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerP
           selected={dateFilter}
           filterDate={isWeekday}
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateFilter(date)}
+          onChange={(date: Date | null) => setDateFilter(date)}
           customInput={<CustomInput label='Filter Dates' />}
         />
       </div>
@@ -68,7 +68,7 @@ const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerP
           id='picker-open-date'
           popperPlacement={popperPlacement}
           openToDate={new Date('1993/09/28')}
-          onChange={(date: Date) => setDateOpen(date)}
+          onChange={(date: Date | null) => setDateOpen(date)}
           customInput={<CustomInput label='Open To Date' />}
         />
       </div>
@@ -78,7 +78,7 @@ const PickersOptions = ({ popperPlacement }: { popperPlacement: ReactDatePickerP
           selected={dateTodayBtn}
           id='picker-date-today-btn'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setDateTodayBtn(date)}
+          onChange={(date: Date | null) => setDateTodayBtn(date)}
           customInput={<CustomInput label='Date Today Button' />}
         />
       </div>

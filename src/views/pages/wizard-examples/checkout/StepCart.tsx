@@ -70,7 +70,12 @@ const StepCart = ({ handleNext }: { handleNext: () => void }) => {
 
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12} lg={8}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 8
+        }}
+      >
         <Alert severity='success' icon={<Icon icon='tabler:bookmarks' />} sx={{ mb: 4 }}>
           <AlertTitle>Available Offers</AlertTitle>
           <div>
@@ -94,7 +99,12 @@ const StepCart = ({ handleNext }: { handleNext: () => void }) => {
               <Icon icon='tabler:x' fontSize={20} />
             </IconButton>
             <Grid container>
-              <Grid item xs={12} md={8}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 8
+                }}
+              >
                 <ListItemText primary='Google - Google Home - White' />
                 <Box sx={{ display: 'flex', alignItems: 'center' }}>
                   <Typography sx={{ mr: 2, color: 'text.disabled' }}>Sold By:</Typography>
@@ -111,7 +121,13 @@ const StepCart = ({ handleNext }: { handleNext: () => void }) => {
                 <Rating name='google-nest-rating' value={4} readOnly sx={{ mb: 5.5 }} />
                 <CustomTextField type='number' defaultValue='1' sx={{ maxWidth: 100, display: 'block' }} />
               </Grid>
-              <Grid item xs={12} md={4} sx={{ mt: [6, 6, 8] }}>
+              <Grid
+                sx={{ mt: [6, 6, 8] }}
+                size={{
+                  xs: 12,
+                  md: 4
+                }}
+              >
                 <Box
                   sx={{
                     gap: 3,
@@ -141,7 +157,12 @@ const StepCart = ({ handleNext }: { handleNext: () => void }) => {
               <Icon icon='tabler:x' fontSize={20} />
             </IconButton>
             <Grid container>
-              <Grid item xs={12} md={8}>
+              <Grid
+                size={{
+                  xs: 12,
+                  md: 8
+                }}
+              >
                 <ListItemText primary='Apple iPhone 11 (64GB, Black)' />
                 <Box sx={{ display: 'flex', alignItems: 'center' }}>
                   <Typography sx={{ mr: 2, color: 'text.disabled' }}>Sold By:</Typography>
@@ -158,7 +179,13 @@ const StepCart = ({ handleNext }: { handleNext: () => void }) => {
                 <Rating name='iphone-11-rating' value={4} readOnly sx={{ mb: 5.5 }} />
                 <CustomTextField type='number' defaultValue='1' sx={{ maxWidth: 100, display: 'block' }} />
               </Grid>
-              <Grid item xs={12} md={4} sx={{ mt: [6, 6, 8] }}>
+              <Grid
+                sx={{ mt: [6, 6, 8] }}
+                size={{
+                  xs: 12,
+                  md: 4
+                }}
+              >
                 <Box
                   sx={{
                     gap: 3,
@@ -204,7 +231,12 @@ const StepCart = ({ handleNext }: { handleNext: () => void }) => {
           <Icon icon={theme.direction === 'ltr' ? 'tabler:chevron-right' : 'tabler:chevron-left'} />
         </Box>
       </Grid>
-      <Grid item xs={12} lg={4}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 4
+        }}
+      >
         <Box sx={{ mb: 4, borderRadius: 1, border: theme => `1px solid ${theme.palette.divider}` }}>
           <CardContent>
             <Typography sx={{ mb: 4 }} variant='h6'>

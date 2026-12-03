@@ -19,7 +19,7 @@ const FormLayoutsIcons = () => {
       <CardContent>
         <form onSubmit={e => e.preventDefault()}>
           <Grid container spacing={5}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField
                 fullWidth
                 label='Full Name'
@@ -33,7 +33,7 @@ const FormLayoutsIcons = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField
                 fullWidth
                 type='email'
@@ -49,7 +49,7 @@ const FormLayoutsIcons = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField
                 fullWidth
                 type='number'
@@ -64,7 +64,7 @@ const FormLayoutsIcons = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <CustomTextField
                 fullWidth
                 multiline
@@ -81,7 +81,7 @@ const FormLayoutsIcons = () => {
                 }}
               />
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Button type='submit' variant='contained'>
                 Submit
               </Button>

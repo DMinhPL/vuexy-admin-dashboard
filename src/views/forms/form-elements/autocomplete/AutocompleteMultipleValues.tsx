@@ -32,9 +32,9 @@ const AutocompleteMultipleValues = () => {
         renderInput={params => (
           <CustomTextField {...params} variant='filled' label='freeSolo' placeholder='Favorites' />
         )}
-        renderTags={(value: string[], getTagProps) =>
+        renderValue={(value: string[], getItemProps) =>
           value.map((option: string, index: number) => (
-            <Chip label={option} {...(getTagProps({ index }) as {})} key={index} />
+            <Chip label={option} {...(getItemProps({ index }) as {})} key={index} />
           ))
         }
       />

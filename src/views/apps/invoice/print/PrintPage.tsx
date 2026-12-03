@@ -76,7 +76,7 @@ const InvoicePrint = ({ id }: InvoiceLayoutProps) => {
     return (
       <Box sx={{ p: 12, pb: 6 }}>
         <Grid container>
-          <Grid item xs={8} sx={{ mb: { sm: 0, xs: 4 } }}>
+          <Grid sx={{ mb: { sm: 0, xs: 4 } }} size={8}>
             <Box sx={{ display: 'flex', flexDirection: 'column' }}>
               <Box sx={{ mb: 6, display: 'flex', alignItems: 'center' }}>
                 <svg width={34} viewBox='0 0 32 22' fill='none' xmlns='http://www.w3.org/2000/svg'>
@@ -118,7 +118,7 @@ const InvoicePrint = ({ id }: InvoiceLayoutProps) => {
               </div>
             </Box>
           </Grid>
-          <Grid item xs={4}>
+          <Grid size={4}>
             <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: { sm: 'flex-end', xs: 'flex-start' } }}>
               <Typography variant='h4' sx={{ mb: 2 }}>
                 {`Invoice #${invoice.id}`}
@@ -138,7 +138,13 @@ const InvoicePrint = ({ id }: InvoiceLayoutProps) => {
         <Divider sx={{ my: theme => `${theme.spacing(6)} !important` }} />
 
         <Grid container>
-          <Grid item xs={7} md={8} sx={{ mb: { lg: 0, xs: 4 } }}>
+          <Grid
+            sx={{ mb: { lg: 0, xs: 4 } }}
+            size={{
+              xs: 7,
+              md: 8
+            }}
+          >
             <Typography variant='h6' sx={{ mb: 3.5, fontWeight: 600 }}>
               Invoice To:
             </Typography>
@@ -148,7 +154,12 @@ const InvoicePrint = ({ id }: InvoiceLayoutProps) => {
             <Typography sx={{ mb: 2, color: 'text.secondary' }}>{invoice.contact}</Typography>
             <Typography sx={{ mb: 2, color: 'text.secondary' }}>{invoice.companyEmail}</Typography>
           </Grid>
-          <Grid item xs={5} md={4}>
+          <Grid
+            size={{
+              xs: 5,
+              md: 4
+            }}
+          >
             <Typography variant='h6' sx={{ mb: 3.5, fontWeight: 600 }}>
               Bill To:
             </Typography>
@@ -233,7 +244,13 @@ const InvoicePrint = ({ id }: InvoiceLayoutProps) => {
         </Table>
 
         <Grid container>
-          <Grid item xs={8} sm={7} lg={9}>
+          <Grid
+            size={{
+              xs: 8,
+              sm: 7,
+              lg: 9
+            }}
+          >
             <Box sx={{ mb: 2, display: 'flex', alignItems: 'center' }}>
               <Typography sx={{ mr: 2, fontWeight: 500, color: 'text.secondary' }}>Salesperson:</Typography>
               <Typography sx={{ color: 'text.secondary' }}>Tommy Shelby</Typography>
@@ -241,7 +258,13 @@ const InvoicePrint = ({ id }: InvoiceLayoutProps) => {
 
             <Typography sx={{ color: 'text.secondary' }}>Thanks for your business</Typography>
           </Grid>
-          <Grid item xs={4} sm={5} lg={3}>
+          <Grid
+            size={{
+              xs: 4,
+              sm: 5,
+              lg: 3
+            }}
+          >
             <CalcWrapper>
               <Typography sx={{ color: 'text.secondary' }}>Subtotal:</Typography>
               <Typography sx={{ fontWeight: 500, color: 'text.secondary' }}>$1800</Typography>
@@ -273,7 +296,7 @@ const InvoicePrint = ({ id }: InvoiceLayoutProps) => {
     return (
       <Box sx={{ p: 5 }}>
         <Grid container spacing={6}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Alert severity='error'>
               Invoice with the id: {id} does not exist. Please check the list of invoices:{' '}
               <Link href='/apps/invoice/list'>Invoice List</Link>

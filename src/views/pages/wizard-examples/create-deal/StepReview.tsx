@@ -16,9 +16,15 @@ import CustomChip from 'src/@core/components/mui/chip'
 const ReviewComplete = () => {
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12} lg={6} xl={7}>
+      <Grid
+        size={{
+          xs: 12,
+          lg: 6,
+          xl: 7
+        }}
+      >
         <Grid container spacing={2}>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <Typography variant='h4' sx={{ mb: 4 }}>
               Almost done! 🚀
             </Typography>
@@ -26,7 +32,7 @@ const ReviewComplete = () => {
               Confirm your deal details information and submit to create it.
             </Typography>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <TableContainer>
               <Table>
                 <TableBody
@@ -94,17 +100,18 @@ const ReviewComplete = () => {
               </Table>
             </TableContainer>
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <FormControlLabel control={<Switch />} label='I have confirmed the deal details.' />
           </Grid>
         </Grid>
       </Grid>
       <Grid
-        item
-        lg={6}
-        xl={5}
-        xs={12}
         sx={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'center', '& img': { maxWidth: '100%' } }}
+        size={{
+          lg: 6,
+          xl: 5,
+          xs: 12
+        }}
       >
         <Box
           sx={{

@@ -6,7 +6,16 @@ import Typography from '@mui/material/Typography'
 import CardContent from '@mui/material/CardContent'
 
 // ** Third Party Imports
-import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, TooltipProps } from 'recharts'
+import {
+  LineChart,
+  Line,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  ResponsiveContainer,
+  TooltipContentProps
+} from 'recharts'
 
 // ** Icon Imports
 import Icon from 'src/@core/components/icon'
@@ -36,7 +45,7 @@ const data = [
   { pv: 50, name: '21/12' }
 ]
 
-const CustomTooltip = (props: TooltipProps<any, any>) => {
+const CustomTooltip = (props: TooltipContentProps<any, any>) => {
   // ** Props
   const { active, payload } = props
 
@@ -57,7 +66,6 @@ const RechartsLineChart = ({ direction }: Props) => {
       <CardHeader
         title='Balance'
         subheader='Commercial networks & enterprises'
-        subheaderTypographyProps={{ sx: { color: theme => `${theme.palette.text.disabled} !important` } }}
         sx={{
           flexDirection: ['column', 'row'],
           alignItems: ['flex-start', 'center'],
@@ -82,6 +90,9 @@ const RechartsLineChart = ({ direction }: Props) => {
             />
           </Box>
         }
+        slotProps={{
+          subheader: { sx: { color: theme => `${theme.palette.text.disabled} !important` } }
+        }}
       />
       <CardContent>
         <Box sx={{ height: 350 }}>

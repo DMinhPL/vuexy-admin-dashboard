@@ -15,7 +15,7 @@ import Icon from 'src/@core/components/icon'
 interface Props {
   value: string
   clearSearch: () => void
-  onChange: (e: ChangeEvent) => void
+  onChange: (e: ChangeEvent<HTMLInputElement>) => void
 }
 
 const ServerSideToolbar = (props: Props) => {

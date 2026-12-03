@@ -130,7 +130,7 @@ const ComposePopup = (props: MailComposeType) => {
 
   const renderCustomChips = (
     array: FieldMenuItems[],
-    getTagProps: ({ index }: { index: number }) => {},
+    getItemProps: ({ index }: { index: number }) => {},
     state: FieldMenuItems[],
     setState: (val: FieldMenuItems[]) => void
   ) => {
@@ -139,7 +139,7 @@ const ComposePopup = (props: MailComposeType) => {
         size='small'
         key={item.value}
         label={item.name}
-        {...(getTagProps({ index }) as {})}
+        {...(getItemProps({ index }) as {})}
         deleteIcon={<Icon icon='tabler:x' />}
         onDelete={() => handleMailDelete(item.value, state, setState)}
       />
@@ -256,12 +256,12 @@ const ComposePopup = (props: MailComposeType) => {
             id='email-to-select'
             filterSelectedOptions
             options={menuItemsArr}
-            ListboxComponent={List}
+            slots={{ listbox: List }}
             filterOptions={addNewOption}
             getOptionLabel={option => (option as FieldMenuItems).name as string}
-            renderOption={(props, option) => renderListItem(props, option, emailTo, setEmailTo)}
-            renderTags={(array: FieldMenuItems[], getTagProps) =>
-              renderCustomChips(array, getTagProps, emailTo, setEmailTo)
+            renderOption={({ key, ...props }, option) => renderListItem(props, option, emailTo, setEmailTo)}
+            renderValue={(array, getItemProps) =>
+              renderCustomChips(array as FieldMenuItems[], getItemProps, emailTo, setEmailTo)
             }
             sx={{
               width: '100%',

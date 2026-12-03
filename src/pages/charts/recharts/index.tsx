@@ -50,22 +50,32 @@ const Recharts = () => {
               <Typography sx={{ color: 'text.secondary' }}>Redefined chart library built with React and D3</Typography>
             }
           />
-          <Grid item xs={12}>
+          <Grid size={12}>
             <RechartsLineChart direction={settings.direction} />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <RechartsAreaChart direction={settings.direction} />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <RechartsScatterChart direction={settings.direction} />
           </Grid>
-          <Grid item xs={12}>
+          <Grid size={12}>
             <RechartsBarChart direction={settings.direction} />
           </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <RechartsRadarChart />
           </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            size={{
+              xs: 12,
+              md: 6
+            }}
+          >
             <RechartsPieChart />
           </Grid>
         </Grid>

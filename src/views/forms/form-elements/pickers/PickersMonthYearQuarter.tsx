@@ -5,7 +5,7 @@ import { useState } from 'react'
 import Box from '@mui/material/Box'
 
 // ** Third Party Imports
-import DatePicker, { ReactDatePickerProps } from 'react-datepicker'
+import DatePicker, { DatePickerProps } from 'react-datepicker'
 
 // ** Types
 import { DateType } from 'src/types/forms/reactDatepickerTypes'
@@ -13,7 +13,7 @@ import { DateType } from 'src/types/forms/reactDatepickerTypes'
 // ** Custom Component Imports
 import CustomInput from './PickersCustomInput'
 
-const PickersMonthYear = ({ popperPlacement }: { popperPlacement: ReactDatePickerProps['popperPlacement'] }) => {
+const PickersMonthYear = ({ popperPlacement }: { popperPlacement: DatePickerProps['popperPlacement'] }) => {
   // ** States
   const [year, setYear] = useState<DateType>(new Date())
   const [month, setMonth] = useState<DateType>(new Date())
@@ -28,7 +28,7 @@ const PickersMonthYear = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           showMonthYearPicker
           dateFormat='MM/yyyy'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setMonth(date)}
+          onChange={(date: Date | null) => setMonth(date)}
           customInput={<CustomInput label='Month Picker' />}
         />
       </div>
@@ -39,7 +39,7 @@ const PickersMonthYear = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           id='year-picker'
           dateFormat='MM/yyyy'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setYear(date)}
+          onChange={(date: Date | null) => setYear(date)}
           customInput={<CustomInput label='Year Picker' />}
         />
       </div>
@@ -50,7 +50,7 @@ const PickersMonthYear = ({ popperPlacement }: { popperPlacement: ReactDatePicke
           showQuarterYearPicker
           dateFormat='yyyy, QQQ'
           popperPlacement={popperPlacement}
-          onChange={(date: Date) => setQuarter(date)}
+          onChange={(date: Date | null) => setQuarter(date)}
           customInput={<CustomInput label='Quarter Picker' />}
         />
       </div>

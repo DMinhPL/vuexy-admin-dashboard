@@ -21,7 +21,7 @@ import * as source from 'src/views/forms/form-elements/checkbox/CheckboxesSource
 const Checkboxes = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Basic Checkboxes'
           code={{
@@ -32,7 +32,12 @@ const Checkboxes = () => {
           <CheckboxesBasic />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Controlled and Uncontrolled'
           code={{
@@ -47,7 +52,12 @@ const Checkboxes = () => {
           <CheckboxesControlledUncontrolled />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Colors'
           code={{
@@ -61,7 +71,12 @@ const Checkboxes = () => {
           <CheckboxesColors />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Customized'
           code={{
@@ -75,7 +90,12 @@ const Checkboxes = () => {
           <CheckboxesCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Custom Icons'
           code={{
@@ -90,7 +110,12 @@ const Checkboxes = () => {
           <CheckboxesCustomIcons />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Label Placement'
           code={{
@@ -105,7 +130,12 @@ const Checkboxes = () => {
           <CheckboxesLabelPlacement />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Show Error'
           code={{
@@ -120,7 +150,7 @@ const Checkboxes = () => {
           <CheckboxesShowError />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CardSnippet
           title='Sizes'
           code={{

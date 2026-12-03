@@ -10,7 +10,7 @@ import CardStatsVertical from 'src/@core/components/card-statistics/card-stats-v
 const CardStatisticsVertical = ({ data }: { data: CardStatsVerticalProps[] }) => {
   const renderData = data
     ? data.map((item: CardStatsVerticalProps, index: number) => (
-        <Grid item xs={6} key={index}>
+        <Grid key={index} size={6}>
           <CardStatsVertical {...item} />
         </Grid>
       ))

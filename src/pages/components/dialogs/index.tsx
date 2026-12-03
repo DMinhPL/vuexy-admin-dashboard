@@ -23,7 +23,12 @@ import * as source from 'src/views/components/dialogs/DialogSourceCode'
 const Dialog = () => {
   return (
     <Grid container spacing={6} className='match-height'>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Simple Dialog'
           code={{
@@ -37,7 +42,12 @@ const Dialog = () => {
           <DialogSimple />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Alerts'
           code={{
@@ -51,7 +61,12 @@ const Dialog = () => {
           <DialogAlert />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Transitions'
           code={{
@@ -66,7 +81,12 @@ const Dialog = () => {
           <DialogTransition />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Form Dialog'
           code={{
@@ -78,7 +98,12 @@ const Dialog = () => {
           <DialogForm />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Customized Dialog'
           code={{
@@ -92,7 +117,12 @@ const Dialog = () => {
           <DialogCustomized />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Full Screen Dialog'
           code={{
@@ -106,7 +136,12 @@ const Dialog = () => {
           <DialogFullScreen />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Optional Sizes'
           code={{
@@ -122,7 +157,12 @@ const Dialog = () => {
           <DialogSizes />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Responsive full-screen'
           code={{
@@ -136,7 +176,12 @@ const Dialog = () => {
           <DialogRespoFullScreen />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Confirmation Dialog'
           code={{
@@ -151,7 +196,12 @@ const Dialog = () => {
           <DialogConfirmation />
         </CardSnippet>
       </Grid>
-      <Grid item xs={12} md={6}>
+      <Grid
+        size={{
+          xs: 12,
+          md: 6
+        }}
+      >
         <CardSnippet
           title='Scrolling Long Content'
           code={{

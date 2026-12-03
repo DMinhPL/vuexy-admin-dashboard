@@ -19,7 +19,13 @@ const PricingPlans = (props: Props) => {
   return (
     <Grid container spacing={6}>
       {data?.map((item: PricingPlanType) => (
-        <Grid item xs={12} md={4} key={item.title.toLowerCase()}>
+        <Grid
+          key={item.title.toLowerCase()}
+          size={{
+            xs: 12,
+            md: 4
+          }}
+        >
           <PlanDetails plan={plan} data={item} />
         </Grid>
       ))}

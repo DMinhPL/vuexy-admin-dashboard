@@ -13,19 +13,19 @@ import BillingHistoryTable from 'src/views/pages/account-settings/billing/Billin
 const TabBilling = ({ apiPricingPlanData }: { apiPricingPlanData: PricingPlanType[] }) => {
   return (
     <Grid container spacing={6}>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <CurrentPlanCard data={apiPricingPlanData} />
       </Grid>
 
-      <Grid item xs={12}>
+      <Grid size={12}>
         <PaymentMethodCard />
       </Grid>
 
-      <Grid item xs={12}>
+      <Grid size={12}>
         <BillingAddressCard />
       </Grid>
 
-      <Grid item xs={12}>
+      <Grid size={12}>
         <BillingHistoryTable />
       </Grid>
     </Grid>

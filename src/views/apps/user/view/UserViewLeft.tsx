@@ -106,7 +106,7 @@ const UserViewLeft = () => {
   if (data) {
     return (
       <Grid container spacing={6}>
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card>
             <CardContent sx={{ pt: 13.5, display: 'flex', alignItems: 'center', flexDirection: 'column' }}>
               {data.avatar ? (
@@ -251,7 +251,12 @@ const UserViewLeft = () => {
                 </DialogContentText>
                 <form>
                   <Grid container spacing={6}>
-                    <Grid item xs={12} sm={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 6
+                      }}
+                    >
                       <CustomTextField
                         fullWidth
                         label='Full Name'
@@ -259,7 +264,12 @@ const UserViewLeft = () => {
                         defaultValue={data.fullName}
                       />
                     </Grid>
-                    <Grid item xs={12} sm={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 6
+                      }}
+                    >
                       <CustomTextField
                         fullWidth
                         label='Username'
@@ -268,7 +278,12 @@ const UserViewLeft = () => {
                         InputProps={{ startAdornment: <InputAdornment position='start'>@</InputAdornment> }}
                       />
                     </Grid>
-                    <Grid item xs={12} sm={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 6
+                      }}
+                    >
                       <CustomTextField
                         fullWidth
                         type='email'
@@ -277,17 +292,32 @@ const UserViewLeft = () => {
                         placeholder='john.doe@gmail.com'
                       />
                     </Grid>
-                    <Grid item xs={12} sm={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 6
+                      }}
+                    >
                       <CustomTextField select fullWidth label='Status' defaultValue={data.status}>
                         <MenuItem value='pending'>Pending</MenuItem>
                         <MenuItem value='active'>Active</MenuItem>
                         <MenuItem value='inactive'>Inactive</MenuItem>
                       </CustomTextField>
                     </Grid>
-                    <Grid item xs={12} sm={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 6
+                      }}
+                    >
                       <CustomTextField fullWidth label='TAX ID' defaultValue='Tax-8894' placeholder='Tax-8894' />
                     </Grid>
-                    <Grid item xs={12} sm={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 6
+                      }}
+                    >
                       <CustomTextField
                         fullWidth
                         label='Contact'
@@ -295,7 +325,12 @@ const UserViewLeft = () => {
                         defaultValue={`+1 ${data.contact}`}
                       />
                     </Grid>
-                    <Grid item xs={12} sm={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 6
+                      }}
+                    >
                       <CustomTextField select fullWidth label='Language' defaultValue='English'>
                         <MenuItem value='English'>English</MenuItem>
                         <MenuItem value='Spanish'>Spanish</MenuItem>
@@ -305,7 +340,12 @@ const UserViewLeft = () => {
                         <MenuItem value='German'>German</MenuItem>
                       </CustomTextField>
                     </Grid>
-                    <Grid item xs={12} sm={6}>
+                    <Grid
+                      size={{
+                        xs: 12,
+                        sm: 6
+                      }}
+                    >
                       <CustomTextField select fullWidth label='Country' defaultValue='USA'>
                         <MenuItem value='USA'>USA</MenuItem>
                         <MenuItem value='UK'>UK</MenuItem>
@@ -315,7 +355,7 @@ const UserViewLeft = () => {
                         <MenuItem value='Germany'>Germany</MenuItem>
                       </CustomTextField>
                     </Grid>
-                    <Grid item xs={12}>
+                    <Grid size={12}>
                       <FormControlLabel
                         label='Use as a billing address?'
                         control={<Switch defaultChecked />}
@@ -346,7 +386,7 @@ const UserViewLeft = () => {
           </Card>
         </Grid>
 
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Card>
             <CardContent sx={{ pb: 1, display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between' }}>
               <CustomChip rounded skin='light' size='small' color='primary' label='Popular' />

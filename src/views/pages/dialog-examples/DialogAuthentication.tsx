@@ -96,9 +96,10 @@ const DialogAuthentication = () => {
         maxWidth='md'
         scroll='body'
         onClose={handleClose}
-        onBackdropClick={handleClose}
-        TransitionComponent={Transition}
         sx={{ '& .MuiDialog-paper': { overflow: 'visible' } }}
+        slots={{
+          transition: Transition
+        }}
       >
         <DialogContent
           sx={{
@@ -111,7 +112,7 @@ const DialogAuthentication = () => {
           </CustomCloseButton>
 
           <Grid container spacing={6}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Box sx={{ mb: 4, textAlign: 'center' }}>
                 <Typography variant='h3' sx={{ mb: 3 }}>
                   Select Authentication Method
@@ -121,7 +122,7 @@ const DialogAuthentication = () => {
                 </Typography>
               </Box>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Box
                 onClick={() => setAuthType('app')}
                 sx={{
@@ -157,7 +158,7 @@ const DialogAuthentication = () => {
                 </Box>
               </Box>
             </Grid>
-            <Grid item xs={12}>
+            <Grid size={12}>
               <Box
                 onClick={() => setAuthType('sms')}
                 sx={{
@@ -200,7 +201,7 @@ const DialogAuthentication = () => {
                 </Box>
               </Box>
             </Grid>
-            <Grid item xs={12} sx={{ display: 'flex', justifyContent: 'flex-end' }}>
+            <Grid sx={{ display: 'flex', justifyContent: 'flex-end' }} size={12}>
               <Button
                 variant='contained'
                 endIcon={<Icon icon={arrowIcon} />}
@@ -222,9 +223,10 @@ const DialogAuthentication = () => {
         scroll='body'
         open={showAuthDialog}
         onClose={handleAuthDialogClose}
-        TransitionComponent={Transition}
-        onBackdropClick={handleAuthDialogClose}
         sx={{ '& .MuiDialog-paper': { overflow: 'visible' } }}
+        slots={{
+          transition: Transition
+        }}
       >
         <DialogContent
           sx={{
@@ -237,7 +239,7 @@ const DialogAuthentication = () => {
           </CustomCloseButton>
 
           <Grid container spacing={6}>
-            <Grid item xs={12}>
+            <Grid size={12}>
               {authType === 'sms' ? (
                 <div>
                   <Typography variant='h5'>Verify Your Mobile Number for SMS</Typography>
@@ -252,7 +254,7 @@ const DialogAuthentication = () => {
                     placeholder='123 456 7890'
                   />
                   <Grid container spacing={6}>
-                    <Grid item xs={12} sx={{ display: 'flex', justifyContent: 'flex-end' }}>
+                    <Grid sx={{ display: 'flex', justifyContent: 'flex-end' }} size={12}>
                       <Button variant='tonal' color='secondary' onClick={handleAuthDialogClose} sx={{ mr: 4 }}>
                         Cancel
                       </Button>
@@ -291,7 +293,7 @@ const DialogAuthentication = () => {
                     placeholder='Enter Authentication Code'
                   />
                   <Grid container spacing={6}>
-                    <Grid item xs={12} sx={{ display: 'flex', justifyContent: 'flex-end' }}>
+                    <Grid sx={{ display: 'flex', justifyContent: 'flex-end' }} size={12}>
                       <Button variant='tonal' color='secondary' onClick={handleAuthDialogClose} sx={{ mr: 4 }}>
                         Cancel
                       </Button>
